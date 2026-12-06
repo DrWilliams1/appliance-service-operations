@@ -1,0 +1,50 @@
+{
+  "category_counts": {
+    "dishwasher": 754,
+    "refrigerator": 4815,
+    "washer": 421
+  },
+  "coverage": "Models or model families in these ENERGY STAR datasets at retrieval; all listed markets retained. Not a complete appliance-market census.",
+  "datasets": [
+    {
+      "category": "refrigerator",
+      "dataset": "p5st-her9",
+      "excluded_by_type": {
+        "Chest Freezer": 1,
+        "Compact Cooler": 131,
+        "Cooler": 60,
+        "Upright Freezer": 4
+      },
+      "included_missing_annual_kwh": 0,
+      "included_rows": 4815,
+      "source_rows": 5011
+    },
+    {
+      "category": "dishwasher",
+      "dataset": "q8py-6w3f",
+      "excluded_by_type": {},
+      "included_missing_annual_kwh": 0,
+      "included_rows": 754,
+      "source_rows": 754
+    },
+    {
+      "category": "washer",
+      "dataset": "bghd-e2wd",
+      "excluded_by_type": {},
+      "included_missing_annual_kwh": 0,
+      "included_rows": 421,
+      "source_rows": 421
+    }
+  ],
+  "license_scope": "EPA standard public-domain data terms; source trademarks are not licensed by this project.",
+  "license_url": "https://edg.epa.gov/EPA_Data_License.html",
+  "model_count": 5990,
+  "models_sha256": "eabb49d5d4c9baf72289cd5f4dd83259a3eec1ae83a94ee750b6f4999af607e3",
+  "operational_data": "Customers, technicians, serial numbers, service events, inventory, parts compatibility and prices are not supplied by EPA. Demonstration operations are simulated.",
+  "publisher": "U.S. Environmental Protection Agency",
+  "schema_version": 1,
+  "selection": "All captured rows with required identifiers; exclude Cooler, Compact Cooler, Upright Freezer and Chest Freezer from the refrigeration dataset. Washer intended_market must be Residential.",
+  "sorting": "category, brand.casefold(), model_number, model_id",
+  "source_receipts_sha256": "a62252b97ee4ebe0ea09372cb73ec43e6f4225e16daa04e573ff842b70c429e3",
+  "transformations": "Map source annual-energy field to annual_kwh; retain original brand, model number and numeric strings. Namespace EPA pd_id with dataset ID. Do not expand model wildcards or fill missing energy values."
+}

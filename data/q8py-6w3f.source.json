@@ -1,0 +1,754 @@
+[{"pd_id":"2403644","brand_name":"Fisher&Paykel","model_number":"DW24UNT4X2","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403645","brand_name":"Fisher&Paykel","model_number":"DW24UT4I2","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403733","brand_name":"Asko","model_number":"DFI786*","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403734","brand_name":"Asko","model_number":"DBI786*","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403735","brand_name":"Asko","model_number":"DBI565*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403736","brand_name":"Asko","model_number":"DFI565*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403737","brand_name":"Asko","model_number":"DBI564*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403738","brand_name":"Asko","model_number":"DFI564*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403739","brand_name":"Asko","model_number":"DSD565*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403740","brand_name":"Asko","model_number":"DBI364*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403741","brand_name":"Asko","model_number":"DOD561*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403742","brand_name":"Asko","model_number":"DFI776*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403743","brand_name":"Asko","model_number":"DBI776*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403787","brand_name":"LG","model_number":"LDTH797**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403788","brand_name":"LG","model_number":"LDPH797**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2403789","brand_name":"LG","model_number":"LDPS676**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2404737","brand_name":"LG","model_number":"LDPM676**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2404738","brand_name":"LG","model_number":"SDWD24**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2404962","brand_name":"Midea","model_number":"MDF24P1B**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"* can be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2405735","brand_name":"Hisense","model_number":"HUI66360XCUS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2406458","brand_name":"GE","model_number":"GDT63***R***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2406459","brand_name":"GE","model_number":"GDF55***R***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2406460","brand_name":"GE","model_number":"GDP63***R***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2406461","brand_name":"GE","model_number":"GDT55***R***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2406462","brand_name":"LG","model_number":"LDFC242**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407259","brand_name":"GE","model_number":"GDF53***R***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407260","brand_name":"GE","model_number":"GDF51***R***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407261","brand_name":"GE","model_number":"GDT53***R***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407262","brand_name":"Crosley","model_number":"XDF35***R***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407263","brand_name":"GE","model_number":"GDT53***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407264","brand_name":"LG","model_number":"SDWB24**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407265","brand_name":"SIGNATURE KITCHEN SUITE, SKS","model_number":"SKSDW241**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407446","brand_name":"Fisher&Paykel","model_number":"DW24UNT2X2","annual_energy_use_kwh_year":"224","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407800","brand_name":"GE","model_number":"GDF46***T***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407857","brand_name":"Bosch","model_number":"SHP65CD**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407858","brand_name":"Bosch","model_number":"SHP55CM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407861","brand_name":"Bosch","model_number":"SHP65CM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407862","brand_name":"Bosch","model_number":"SHP65CP**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407863","brand_name":"Bosch","model_number":"SHX65CM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407864","brand_name":"Bosch","model_number":"SHE53CE**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHE53CE**,**-Only cosmetic differences in the units."}
+,{"pd_id":"2407867","brand_name":"Bosch","model_number":"SHE78CM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHP78CF5N"}
+,{"pd_id":"2407868","brand_name":"Bosch","model_number":"SHP78CP**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407869","brand_name":"Bosch","model_number":"SHV78CM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407870","brand_name":"Bosch","model_number":"SHX78CM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407874","brand_name":"Bosch","model_number":"SHP9PCM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2407875","brand_name":"Bosch","model_number":"SHV9PCM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHV9PCM**,1st * - Color Code, 2nd * - Country Code"}
+,{"pd_id":"2407876","brand_name":"Bosch","model_number":"SHX9PCM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHX9PCM**,1st * - Color Code, 2nd * - Country Code"}
+,{"pd_id":"2408032","brand_name":"Gaggenau","model_number":"DF481701*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408033","brand_name":"Gaggenau","model_number":"DF480701*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408137","brand_name":"Bosch","model_number":"SHP78CM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408221","brand_name":"Monogram","model_number":"ZDT98***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408222","brand_name":"Monogram","model_number":"ZDT92***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408223","brand_name":"Cafe","model_number":"CDT87***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408224","brand_name":"GE Profile","model_number":"PDT77***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408225","brand_name":"GE Profile","model_number":"PDT78***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408226","brand_name":"GE","model_number":"GDT22***L***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408227","brand_name":"GE","model_number":"GPT22***L***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408228","brand_name":"GE Profile","model_number":"PDT14***L***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408229","brand_name":"GE","model_number":"GPT14***L***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408230","brand_name":"Haier","model_number":"QDT12***L***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408231","brand_name":"GE","model_number":"UDT16***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408232","brand_name":"GE Profile","model_number":"PDT75***R***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408233","brand_name":"Cafe","model_number":"CDT805**N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408234","brand_name":"Cafe","model_number":"CDT84***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408235","brand_name":"GE","model_number":"DDT70***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408236","brand_name":"GE Profile","model_number":"PDP71***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408237","brand_name":"GE Profile","model_number":"PDP75***R***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408238","brand_name":"GE Profile","model_number":"PDT71***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408239","brand_name":"GE","model_number":"GDP64***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408240","brand_name":"GE","model_number":"GDP66***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408241","brand_name":"GE","model_number":"GDT64***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2408242","brand_name":"GE","model_number":"GDT66***N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2409707","brand_name":"Samsung","model_number":"DW80R995***","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2409708","brand_name":"Samsung","model_number":"DW80B7070**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2409709","brand_name":"Samsung","model_number":"DW80BB7070****","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2409710","brand_name":"Samsung","model_number":"DW80B7071**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2409711","brand_name":"Samsung","model_number":"DW80B6060**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2409712","brand_name":"Samsung","model_number":"DW80B6061**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2448379","brand_name":"Whirlpool","model_number":"WDF332PAM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"2448380","brand_name":"Whirlpool","model_number":"WDF341PAP**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"2448382","brand_name":"Whirlpool","model_number":"WDT531HAP**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"2452908","brand_name":"Zline","model_number":"DW7713-24","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States"}
+,{"pd_id":"2453045","brand_name":"Frigidaire","model_number":"FDSH4501****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"FDSH4501AS,FDSH4501AS"}
+,{"pd_id":"2453046","brand_name":"Electrolux","model_number":"EDSH4944****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"EDSH4944BS,EDSH4944BS"}
+,{"pd_id":"2453102","brand_name":"Samsung","model_number":"DW80CB545*****","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2453103","brand_name":"Samsung","model_number":"DW80CG545*****","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2453104","brand_name":"Samsung","model_number":"DW80CG542*****","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2453105","brand_name":"Samsung","model_number":"DW80CG502*****","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2453134","brand_name":"SPT","model_number":"SD-9254SS","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States"}
+,{"pd_id":"2453135","brand_name":"SPT","model_number":"SD-9254W","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States"}
+,{"pd_id":"2453136","brand_name":"Zline","model_number":"DW7714-18","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States"}
+,{"pd_id":"2453137","brand_name":"Honeywell","model_number":"HDS18SS","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States"}
+,{"pd_id":"2453139","brand_name":"Frigidaire","model_number":"FFBD1831UW","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2453140","brand_name":"Frigidaire","model_number":"FFBD1831US","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2453141","brand_name":"Frigidaire","model_number":"FFBD1831UB","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2453142","brand_name":"Frigidaire","model_number":"FFBD2420UB","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2453143","brand_name":"Frigidaire","model_number":"FFBD2420US","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2453144","brand_name":"Frigidaire","model_number":"FFBD2420UW","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2453240","brand_name":"Bosch","model_number":"SHE5AE7**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"SHE5AEH5N"}
+,{"pd_id":"2453241","brand_name":"Bosch","model_number":"SHV4AEB**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"SHV4AEB**,**-Cosmetic differences only."}
+,{"pd_id":"2453242","brand_name":"Bosch","model_number":"SHE3AEE**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"SHE3AEE**,**-Cosmetic differences only."}
+,{"pd_id":"2460514","brand_name":"JennAir","model_number":"JDPSS244P**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2460515","brand_name":"Whirlpool","model_number":"WDT751SAP**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2460516","brand_name":"KitchenAid","model_number":"KDTM405P***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2460518","brand_name":"JennAir","model_number":"JDPSG244P**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2470862","brand_name":"Midea","model_number":"MDF18A1A**","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2470863","brand_name":"Midea","model_number":"MDF24A2A**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2470869","brand_name":"Seasons","model_number":"SDF24P2A**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2470894","brand_name":"GE Profile","model_number":"PDT71***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2470895","brand_name":"GE Profile","model_number":"PDP71***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2470896","brand_name":"GE","model_number":"GDF67***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2470897","brand_name":"GE","model_number":"GDP67***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2470898","brand_name":"GE","model_number":"GDT67***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2470901","brand_name":"GE","model_number":"GDT65***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2470902","brand_name":"GE","model_number":"GDF65***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2470959","brand_name":"Criterion","model_number":"CDW2FCM*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2470960","brand_name":"OMNImax","model_number":"3719-074","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"2470961","brand_name":"OMNImax","model_number":"3719-075","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"2472612","brand_name":"COSMO","model_number":"COS-DIS6502","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"2472794","brand_name":"Insignia","model_number":"NS-DWRF2*****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2472795","brand_name":"Insignia","model_number":"NS-DWH1***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2472839","brand_name":"LG","model_number":"LDTS555**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2472840","brand_name":"LG","model_number":"LDB454***","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2472841","brand_name":"LG","model_number":"LDF554#**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2472842","brand_name":"LG","model_number":"LDFN454**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2472843","brand_name":"LG","model_number":"LDFN343**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2472844","brand_name":"SIGNATURE KITCHEN SUITE, SKS","model_number":"SKSDW24**P","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2472845","brand_name":"LG","model_number":"ADFD544***","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2472846","brand_name":"LG SIGNATURE","model_number":"LUDP890***","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2473582","brand_name":"ELEMENT","model_number":"ENB6632PE**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2485651","brand_name":"Samsung","model_number":"DW80CG4021**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2485652","brand_name":"Samsung","model_number":"DW80CG4051**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2485653","brand_name":"Zline","model_number":"DWMT-24","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"2485657","brand_name":"Forno","model_number":"FDWBI8067-24S","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2485659","brand_name":"SPT","model_number":"SD-6501**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"* could be from 0 to 9, or from A to Z, or from a to z, or blank"}
+,{"pd_id":"2485660","brand_name":"THORKITCHEN","model_number":"HDW2401SS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"2485661","brand_name":"Insignia","model_number":"NS-DWR3SS1","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2485662","brand_name":"Sharp","model_number":"SDW6757ES","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"2485663","brand_name":"Sharp","model_number":"SDW6767HS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"2485664","brand_name":"Sharp","model_number":"SDW6747GS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"2485665","brand_name":"Crosley","model_number":"CDMH2450**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2503048","brand_name":"Frigidaire","model_number":"FFCD2413****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"FFCD2413UB; FFCD2413US; FFCD2413UW"}
+,{"pd_id":"2503049","brand_name":"Frigidaire","model_number":"FDPH431L****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2503050","brand_name":"Frigidaire","model_number":"FDPC4314****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"FDPC4314AB; FDPC4314AS; FDPC4314AW"}
+,{"pd_id":"2503051","brand_name":"Frigidaire","model_number":"FDPH4316****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"FDPH4316AB; FDPH4316AD; FDPH4316AS; FDPH4316AW"}
+,{"pd_id":"2507598","brand_name":"Danby","model_number":"DDW621WDB","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2507599","brand_name":"Danby","model_number":"DDW631SDB","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2507600","brand_name":"Danby","model_number":"DDW1805EWP","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2507601","brand_name":"Edgestar","model_number":"DWP63**","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2507602","brand_name":"Magic Chef","model_number":"MCSCD6B5","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2507603","brand_name":"Magic Chef","model_number":"MCSCD6W5","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2507604","brand_name":"SPT","model_number":"SD-6513SS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2507605","brand_name":"SPT","model_number":"SD-6513W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2507606","brand_name":"SPT","model_number":"SD-2224**","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2507607","brand_name":"SPT","model_number":"SD-2225**","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2507608","brand_name":"SPT","model_number":"SD-9263SS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2507609","brand_name":"SPT","model_number":"SD-9263W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2507610","brand_name":"BLACK+DECKER","model_number":"BCD6W","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2507611","brand_name":"BLACK+DECKER","model_number":"BPD8W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2507612","brand_name":"BLACK+DECKER","model_number":"BPD8B","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2507681","brand_name":"Samsung","model_number":"DW50T6060**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2507682","brand_name":"Samsung","model_number":"DW60R2014**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2507732","brand_name":"Frigidaire Gallery","model_number":"GDPH4515***A","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"GDPH4515AD,GDPH4515AD; GDPH4515AF,GDPH4515AF"}
+,{"pd_id":"2507733","brand_name":"Frigidaire Gallery","model_number":"GDPP4515***A","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"GDPP4515AF,GDPP4515AF"}
+,{"pd_id":"2507813","brand_name":"Frigidaire Professional","model_number":"PDSH4816****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"PDSH4816AF,PDSH4816AF"}
+,{"pd_id":"2507815","brand_name":"Frigidaire Gallery","model_number":"GDSH4715****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"GDSH4715AD,GDSH4715AD; GDSH4715AF,GDSH4715AF"}
+,{"pd_id":"2507816","brand_name":"Frigidaire Gallery","model_number":"GDSP4715****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"GDSP4715AF,GDSP4715AF"}
+,{"pd_id":"2507819","brand_name":"Frigidaire","model_number":"FDSP4501****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"FDSP4501AS,FDSP4501AS"}
+,{"pd_id":"2507981","brand_name":"Whirlpool","model_number":"WDPS5118P*","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2507982","brand_name":"Whirlpool","model_number":"UDPS5118PP","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2507983","brand_name":"Edgestar","model_number":"BIDW1802**","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States","additional_model_information":"Remark * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2507984","brand_name":"Danby","model_number":"DDW2404EBSS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508267","brand_name":"Midea","model_number":"MDF24P0***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2508268","brand_name":"Midea","model_number":"MDT24H3A***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2508269","brand_name":"Midea","model_number":"MDT24X2A**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2508270","brand_name":"Midea","model_number":"MDF24P3A**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2508271","brand_name":"Midea","model_number":"MDT24P4A**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2508272","brand_name":"Midea","model_number":"MDT24P5A**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2508273","brand_name":"Midea","model_number":"MDT24H2A**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2508274","brand_name":"Midea","model_number":"MDF24P1A**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2508275","brand_name":"Comfee","model_number":"C*14EFSBK1RCM","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2508296","brand_name":"UNIQUE","model_number":"UGP-24CR DW LG","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508297","brand_name":"UNIQUE","model_number":"UGP-24CR DW T","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508298","brand_name":"UNIQUE","model_number":"UGP-24CR DW W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508299","brand_name":"UNIQUE","model_number":"UGP-24CR DW B","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508300","brand_name":"Sharp","model_number":"SDW6506**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2508301","brand_name":"Criterion","model_number":"CDW5TCM*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2508302","brand_name":"Midea","model_number":"MDF24P2B**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"2508367","brand_name":"Miele","model_number":"G 7106 SCU","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508368","brand_name":"Miele","model_number":"G 7156 SCVi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508369","brand_name":"Miele","model_number":"G 7156 SCVi SF","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508370","brand_name":"Miele","model_number":"G 7316 SCU","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508371","brand_name":"Miele","model_number":"G 7366 SCVi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508372","brand_name":"Miele","model_number":"G 7366 SCVi SF","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508373","brand_name":"Miele","model_number":"G 7516 SCi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508374","brand_name":"Miele","model_number":"G 7566 SCVi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508375","brand_name":"Miele","model_number":"G 7566 SCVi SF","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508376","brand_name":"Miele","model_number":"G 7591 SCVi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508377","brand_name":"Miele","model_number":"G 7596 SCVi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508378","brand_name":"Miele","model_number":"G 7916 SCi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508379","brand_name":"Miele","model_number":"G 7966 SCVi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508380","brand_name":"Miele","model_number":"G 7158 SCVi SFP","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508381","brand_name":"Miele","model_number":"G 5216 SCU","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508382","brand_name":"Miele","model_number":"G 5266 SCVi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508383","brand_name":"Miele","model_number":"G 5266 SCVi SF","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508384","brand_name":"Miele","model_number":"G 5266 SCVi SFP","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508385","brand_name":"Miele","model_number":"G 7166 SCVi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508386","brand_name":"Miele","model_number":"G 7166 SCVi SFP","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508387","brand_name":"Miele","model_number":"G 7176 SCVi SF","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508388","brand_name":"Miele","model_number":"G 5268 SCVi SF","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508389","brand_name":"Miele","model_number":"G 5006 U","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508390","brand_name":"Miele","model_number":"G 5006 SCU","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508391","brand_name":"Miele","model_number":"G 5051 SCVi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508392","brand_name":"Miele","model_number":"G 5056 SCVi","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508393","brand_name":"Miele","model_number":"G 5056 SCVi SF","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508394","brand_name":"Miele","model_number":"G 5056 SCVi SFP","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508395","brand_name":"Miele","model_number":"G 5008 SCU","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States"}
+,{"pd_id":"2508396","brand_name":"Miele","model_number":"G 5058 SCVi SFP","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508397","brand_name":"Miele","model_number":"G 5482 SCVi SL","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2508398","brand_name":"Miele","model_number":"G 5892 SCVi SL","annual_energy_use_kwh_year":"200","type":"Standard","markets":"United States"}
+,{"pd_id":"2524861","brand_name":"SIGNATURE KITCHEN SUITE, SKS","model_number":"SKSDW24***","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2524862","brand_name":"LG","model_number":"LDT780#**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2524863","brand_name":"LG","model_number":"LDP679#**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2524864","brand_name":"LG","model_number":"LDP681***","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2544060","brand_name":"Midea","model_number":"MDC22P1***","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2557712","brand_name":"Fisher & Paykel","model_number":"DD24DTX6PX1","annual_energy_use_kwh_year":"202","type":"Standard","markets":"United States, Canada","additional_model_information":"Double drawer tall tub, ss tub, classic, ss color"}
+,{"pd_id":"2557713","brand_name":"Fisher & Paykel","model_number":"DD24DTX6I1","annual_energy_use_kwh_year":"202","type":"Standard","markets":"United States, Canada","additional_model_information":"Double drawer tall tub, ss tub, integrated"}
+,{"pd_id":"2581756","brand_name":"Bertazzoni","model_number":"DW24T3IPV","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2581757","brand_name":"Bertazzoni","model_number":"DW24T3IXV","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2581758","brand_name":"Bertazzoni","model_number":"DW24S3IPV","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2581759","brand_name":"Bertazzoni","model_number":"DW24T2IPB","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2581760","brand_name":"Bertazzoni","model_number":"DW18S2IPV","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2581761","brand_name":"Bertazzoni","model_number":"DW24T2IXB","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2581762","brand_name":"Bertazzoni","model_number":"DW18S2IXV","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2581763","brand_name":"Bertazzoni","model_number":"DW24S2IPB","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2581999","brand_name":"Beko","model_number":"DIT38532","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2582000","brand_name":"Beko","model_number":"DUT36522***","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada","additional_model_information":"DUT36522W,DUT36522W; DUT36522X,DUT36522X"}
+,{"pd_id":"2582001","brand_name":"Beko","model_number":"DDT38532***","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada","additional_model_information":"DDT38532X,DDT38532X; DDT38532XHW,DDT38532XHW; DDT38532XIH,DDT38532XIH"}
+,{"pd_id":"2582002","brand_name":"Beko","model_number":"DDT38532*****","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada","additional_model_information":"DDT38532XIHHW,DDT38532XIHHW"}
+,{"pd_id":"2582147","brand_name":"Beko","model_number":"DIT39434**","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada","additional_model_information":"DIT39434C2,DIT39434C2"}
+,{"pd_id":"2582148","brand_name":"Beko","model_number":"DDT39434*****","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada","additional_model_information":"DDT39434XIHC2,DDT39434XIHC2"}
+,{"pd_id":"2582155","brand_name":"Beko","model_number":"DIT39434","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2582157","brand_name":"Viking Range, LLC","model_number":"FDWU724","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2582158","brand_name":"Beko","model_number":"DDT39434***","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada","additional_model_information":"DDT39434CF,DDT39434CF; DDT39434XC2,DDT39434XC2; DDT39434X,DDT39434X; DDT39434XIH,DDT39434XIH"}
+,{"pd_id":"2582159","brand_name":"Viking Range, LLC","model_number":"VDWU724SS","annual_energy_use_kwh_year":"230","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2583159","brand_name":"Blomberg","model_number":"DWS 51502 ****","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada","additional_model_information":"DWS 51502 FBI,DWS 51502 FBI; DWS 51502 SS,DWS 51502 SS"}
+,{"pd_id":"2583160","brand_name":"Beko","model_number":"DIS25842","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2583161","brand_name":"Summit","model_number":"DW18SS4","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2583162","brand_name":"Beko","model_number":"DDS25842***","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada","additional_model_information":"DDS25842X,DDS25842X"}
+,{"pd_id":"2583303","brand_name":"Beko","model_number":"DIN25401","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2583304","brand_name":"Blomberg","model_number":"DW 51600 ****","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"DW 51600 FBI,DW 51600 FBI; DW 51600 SS,DW 51600 SS"}
+,{"pd_id":"2583305","brand_name":"Blomberg","model_number":"DWT 52600 ****","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"DWT 52600 BIH,DWT 52600 BIH; DWT 52600 SSIH,DWT 52600 SSIH; DWT 52600 WIH,DWT 52600 WIH"}
+,{"pd_id":"2583306","brand_name":"Beko","model_number":"DUT25401***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"DUT25401BHW,DUT25401BHW; DUT25401WHW,DUT25401WHW; DUT25401XHW,DUT25401XHW"}
+,{"pd_id":"2583307","brand_name":"Beko","model_number":"DUT25401**","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"DUT25401B,DUT25401B; DUT25401W,DUT25401W; DUT25401X,DUT25401X"}
+,{"pd_id":"2583308","brand_name":"Blomberg","model_number":"DWT 25504 ****","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"DWT 25504 SS,DWT 25504 SS"}
+,{"pd_id":"2583309","brand_name":"Blomberg","model_number":"DWT 51600 ****","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"DWT 51600 FBI,DWT 51600 FBI; DWT 51600 SS,DWT 51600 SS"}
+,{"pd_id":"2583310","brand_name":"Beko","model_number":"DDN25402*","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"DDN25402W,DDN25402W; DDN25402X,DDN25402X"}
+,{"pd_id":"2583311","brand_name":"Beko","model_number":"DDT25401**","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"DDT25401X,DDT25401X"}
+,{"pd_id":"2583320","brand_name":"Beko","model_number":"DDN25401*","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"DDN25401X,DDN25401X"}
+,{"pd_id":"2583321","brand_name":"Beko","model_number":"DIT25401","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2583322","brand_name":"Summit Professional","model_number":"DW2435SS","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2587142","brand_name":"Beko","model_number":"DUT36520***","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada","additional_model_information":"DUT36520W,DUT36520W; DUT36520X,DUT36520X"}
+,{"pd_id":"2587143","brand_name":"VIKING","model_number":"VDWU324SS","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2587144","brand_name":"FULGOR MILANO","model_number":"F6DWT24SS2","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2587145","brand_name":"Blomberg","model_number":"DWT 52800 ****","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada","additional_model_information":"DWT 52800 SSIH,DWT 52800 SSIH"}
+,{"pd_id":"2587146","brand_name":"Beko","model_number":"DDT38530***","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada","additional_model_information":"DDT38530BX,DDT38530BX; DDT38530X,DDT38530X"}
+,{"pd_id":"2587147","brand_name":"BIG CHILL","model_number":"BC24DW","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2587148","brand_name":"Blomberg","model_number":"DWT 81900 ****","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada","additional_model_information":"DWT 81900 SS,DWT 81900 SS"}
+,{"pd_id":"2587149","brand_name":"VIKING","model_number":"VDWU524SS","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2587151","brand_name":"Blomberg","model_number":"DWT 81800 ****","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada","additional_model_information":"DWT 81800 FBI,DWT 81800 FBI; DWT 81800 SS,DWT 81800 SS; DWT 81800 SSIH,DWT 81800 SSIH"}
+,{"pd_id":"2587152","brand_name":"FULGOR MILANO","model_number":"F6DWT24FI2","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2587153","brand_name":"VIKING","model_number":"FDWU524","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2589937","brand_name":"Fisher & Paykel","model_number":"DD24STX6I1","annual_energy_use_kwh_year":"114","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2589938","brand_name":"Fisher & Paykel","model_number":"DD24STX6PX1","annual_energy_use_kwh_year":"114","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2608331","brand_name":"Midea","model_number":"MDP18B10A***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2624394","brand_name":"Bosch","model_number":"SGX78C55UC","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"SGE78C55UC; SGV78C53UC"}
+,{"pd_id":"2624463","brand_name":"Bosch","model_number":"SGE53C56UC","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"SGE53C52UC; SGE53C55UC; SGV43C53UC"}
+,{"pd_id":"2631713","brand_name":"Beko","model_number":"DDT38532*** WS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"DDT38532XIH WS; DDT38532X WS"}
+,{"pd_id":"2631714","brand_name":"Beko","model_number":"DIT38532 WS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2631716","brand_name":"VIKING","model_number":"VDWU524WSSS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2631718","brand_name":"Blomberg","model_number":"DWT 81900 ***WS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"DWT 81900 SSWS,DWT 81900 SSWS"}
+,{"pd_id":"2631728","brand_name":"Frigidaire","model_number":"FDSP4401***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"FDSP4401AS,FDSP4401AS"}
+,{"pd_id":"2631911","brand_name":"Fisher & Paykel","model_number":"DD24SDFTX9","annual_energy_use_kwh_year":"134","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2631912","brand_name":"Fisher & Paykel","model_number":"DD24SV2T9","annual_energy_use_kwh_year":"134","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2631914","brand_name":"Fisher & Paykel","model_number":"DD24STI9","annual_energy_use_kwh_year":"134","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2631915","brand_name":"Fisher & Paykel","model_number":"DD24SI9","annual_energy_use_kwh_year":"134","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2631916","brand_name":"Fisher & Paykel","model_number":"DD24SAX9","annual_energy_use_kwh_year":"134","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2631918","brand_name":"Fisher & Paykel","model_number":"DD24SCTX9","annual_energy_use_kwh_year":"134","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"2635750","brand_name":"JennAir","model_number":"JDAF5924RM","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2635751","brand_name":"JennAir","model_number":"JDAF5924RX","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2635752","brand_name":"KitchenAid","model_number":"KDTF324PPA","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2635753","brand_name":"KitchenAid","model_number":"KDTF924PPS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2635754","brand_name":"JennAir","model_number":"JDAF5924RL","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2635755","brand_name":"KitchenAid","model_number":"KDTF924PPA","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2635759","brand_name":"Whirlpool","model_number":"WDT550SAP*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2635908","brand_name":"Danby","model_number":"DDW1832ESS","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2636117","brand_name":"Sharp","model_number":"SDW6888**","annual_energy_use_kwh_year":"229","type":"Standard","markets":"United States","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"2642161","brand_name":"Kenmore","model_number":"1458#","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"14582; 14589"}
+,{"pd_id":"2642162","brand_name":"Kenmore","model_number":"1462#","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"14622; 14625; 14629"}
+,{"pd_id":"2642164","brand_name":"Kenmore","model_number":"1464#","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"14642; 14645; 14649"}
+,{"pd_id":"2642165","brand_name":"Kenmore","model_number":"1468#","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"14682; 14685; 14689"}
+,{"pd_id":"2642167","brand_name":"Kenmore","model_number":"1459#","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"14592; 14595; 14599"}
+,{"pd_id":"2642168","brand_name":"Kenmore","model_number":"1463#","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"14632; 14635"}
+,{"pd_id":"2642169","brand_name":"Kenmore","model_number":"1467#","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"14672; 14675; 14679"}
+,{"pd_id":"2642170","brand_name":"Danby","model_number":"DDW18D1ESS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2642171","brand_name":"Danby","model_number":"DDW18D1EB","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2642172","brand_name":"Danby","model_number":"DDW18D1EW","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2649236","brand_name":"Bosch","model_number":"SPE53C56UC","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SPE53C52UC; SPE53C55UC; SPE68C75UC; SPV68C73UC; SPX68C75UC"}
+,{"pd_id":"2649244","brand_name":"Gaggenau","model_number":"DF211701","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"DF210701"}
+,{"pd_id":"2667926","brand_name":"Hamilton Beach","model_number":"HBDW1922","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2668590","brand_name":"Zline","model_number":"DWV-24","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2668591","brand_name":"Zline","model_number":"DWV-18","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2669205","brand_name":"Porter & Charles","model_number":"DWVFI 18","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2669206","brand_name":"Porter & Charles","model_number":"VE-DWVSS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2669207","brand_name":"Porter & Charles","model_number":"VE-DWVFI","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2669208","brand_name":"Porter & Charles","model_number":"DWVFI 82","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670375","brand_name":"Summit","model_number":"ADADW18W","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670376","brand_name":"Summit","model_number":"DW185SSADA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670377","brand_name":"Summit","model_number":"ADADW18SS","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670378","brand_name":"Summit","model_number":"DW184B","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670379","brand_name":"Summit","model_number":"DW183WADA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670380","brand_name":"Summit","model_number":"DW183W","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670381","brand_name":"Summit","model_number":"DW184BADA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670382","brand_name":"Summit","model_number":"DW185SS","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670383","brand_name":"Summit","model_number":"ADADW18B","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670384","brand_name":"Summit","model_number":"DW186NT","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670385","brand_name":"Summit","model_number":"LDW18NTA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670386","brand_name":"Summit","model_number":"DW186NTADA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670387","brand_name":"Summit","model_number":"ADADW18NT","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670388","brand_name":"Summit","model_number":"LDW18BA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670389","brand_name":"Summit","model_number":"LDW18SSA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670390","brand_name":"Summit","model_number":"LDW18WA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670391","brand_name":"Summit","model_number":"DW242W","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670392","brand_name":"Summit","model_number":"ADADW24NT","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670393","brand_name":"Summit","model_number":"ADADW24W","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670394","brand_name":"Summit","model_number":"ADADW24B","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670395","brand_name":"Summit","model_number":"ADADW24SS","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670396","brand_name":"Summit","model_number":"DW243B","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670397","brand_name":"Summit","model_number":"DW244SSADA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670398","brand_name":"Summit","model_number":"DW242WADA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670399","brand_name":"Summit","model_number":"DW243BADA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670400","brand_name":"Summit","model_number":"DW244SS","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670401","brand_name":"Summit","model_number":"LDW24NTA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670402","brand_name":"Summit","model_number":"DW245NT","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670403","brand_name":"Summit","model_number":"DW245NTADA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670404","brand_name":"Summit","model_number":"LDW24BA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670405","brand_name":"Summit","model_number":"LDW24SSA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2670406","brand_name":"Summit","model_number":"LDW24WA","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2679740","brand_name":"Miele","model_number":"G 7186 SCVi","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2679741","brand_name":"Miele","model_number":"G 7186 SCVi SFP","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States"}
+,{"pd_id":"2679742","brand_name":"Miele","model_number":"G 7193 SCVi","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States"}
+,{"pd_id":"2679743","brand_name":"Miele","model_number":"G 7196 SCVi SF","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States"}
+,{"pd_id":"2679744","brand_name":"Miele","model_number":"G 7216 SCU","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2679745","brand_name":"Miele","model_number":"G 7266 SCVi","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2679746","brand_name":"Miele","model_number":"G 7266 SCVi SF","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States"}
+,{"pd_id":"2679747","brand_name":"Miele","model_number":"G 7268 SCVi SFP","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States"}
+,{"pd_id":"2679748","brand_name":"Miele","model_number":"G 7606 SCU","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2679749","brand_name":"Miele","model_number":"G 7656 SCVi","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2679750","brand_name":"Miele","model_number":"G 7656 SCVi SF","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States"}
+,{"pd_id":"2679751","brand_name":"Miele","model_number":"G 7716 SCi","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2679752","brand_name":"Miele","model_number":"G 7766 SCVi","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2679753","brand_name":"Miele","model_number":"G 7766 SCVi SF","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States"}
+,{"pd_id":"2679754","brand_name":"Miele","model_number":"G 7791 SCVi","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States"}
+,{"pd_id":"2679755","brand_name":"Miele","model_number":"G 7796 SCVi","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States"}
+,{"pd_id":"2679756","brand_name":"Miele","model_number":"G 7936 SCi","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2679757","brand_name":"Miele","model_number":"G 7986 SCVi","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2732275","brand_name":"JennAir","model_number":"JDAF3924RX","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2732683","brand_name":"Dacor","model_number":"DDW24G9000AP","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2740435","brand_name":"Equator","model_number":"BB 82","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2740436","brand_name":"Equator","model_number":"WB 82","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2740437","brand_name":"Equator","model_number":"SB 82","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2740438","brand_name":"Equator","model_number":"BBT 2440","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2740439","brand_name":"Equator","model_number":"WBT 2440","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2740440","brand_name":"Equator","model_number":"SBT 2440","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2740441","brand_name":"Equator","model_number":"BB 1840","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2740442","brand_name":"Equator","model_number":"SB 1840","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2740443","brand_name":"Equator","model_number":"WB 1840","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2777609","brand_name":"Kenmore","model_number":"1470#","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"14702; 14705; 14709"}
+,{"pd_id":"2788122","brand_name":"GE Profile","model_number":"PDT755**V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2788123","brand_name":"GE Profile","model_number":"PDP755**V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2788124","brand_name":"Cafe","model_number":"CDT858**V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"2788125","brand_name":"Cafe","model_number":"CDT828**V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3009734","brand_name":"Cafe","model_number":"CDT888**V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3009735","brand_name":"Cafe","model_number":"CDP888**V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3009736","brand_name":"Monogram","model_number":"ZDT925**N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3009737","brand_name":"Monogram","model_number":"ZDT985**N***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3354367","brand_name":"Savalo","model_number":"SDW50012PR","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3354415","brand_name":"AEG","model_number":"F8242FI","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3354416","brand_name":"AEG","model_number":"F8242FI-18","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3354417","brand_name":"AEG","model_number":"F8642FI","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3354418","brand_name":"AEG","model_number":"F8642SS","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3354463","brand_name":"ELEMENT","model_number":"ENB5322HE**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"3354538","brand_name":"BRAMA","model_number":"BRDW2400SS","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3354577","brand_name":"Frigidaire","model_number":"FDSR4501****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"FDSR4501AP"}
+,{"pd_id":"3360715","brand_name":"LG","model_number":"LDPN454**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3360716","brand_name":"LG","model_number":"LDFC353**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3360883","brand_name":"GE Profile","model_number":"PDT795**V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3360884","brand_name":"GE Profile","model_number":"PDP795**V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3387577","brand_name":"Cafe","model_number":"CDD220**W***","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States"}
+,{"pd_id":"3387591","brand_name":"LG","model_number":"LDPH555**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3387721","brand_name":"Danby","model_number":"DDW2400ESS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3387722","brand_name":"Danby","model_number":"DDW2400EW","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3391662","brand_name":"KOOLMORE","model_number":"KM-DW2445-PR","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"3391663","brand_name":"KOOLMORE","model_number":"KM-DW1852-PR","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States"}
+,{"pd_id":"3398254","brand_name":"Hisense","model_number":"HDW63314SS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"3398256","brand_name":"Panasonic","model_number":"NP-6F1FFHCA","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"3398257","brand_name":"Bosch","model_number":"DWHD661EFP","annual_energy_use_kwh_year":"213","type":"Standard","markets":"United States, Canada","additional_model_information":"DWHD661EFM; DWHD661EPR"}
+,{"pd_id":"3414134","brand_name":"FULGOR MILANO","model_number":"F1DWT24FI1","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3414135","brand_name":"FULGOR MILANO","model_number":"F1DWS24FI1","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3414136","brand_name":"FULGOR MILANO","model_number":"F4DWS18FI1","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3414137","brand_name":"FULGOR MILANO","model_number":"F4DWS24FI1","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3414138","brand_name":"FULGOR MILANO","model_number":"F4DWT24FI1","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3414139","brand_name":"FULGOR MILANO","model_number":"F4DWT24SS1","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3414140","brand_name":"FULGOR MILANO","model_number":"F4DWT24DS1","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3414141","brand_name":"FULGOR MILANO","model_number":"F7DWS24FI1","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3414142","brand_name":"FULGOR MILANO","model_number":"F7DWT24FI1","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3414143","brand_name":"FULGOR MILANO","model_number":"F7DWT24SS1","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3417413","brand_name":"LG","model_number":"LDTH555**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3417416","brand_name":"GE","model_number":"GBF655S*P***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417417","brand_name":"GE Profile","model_number":"PBF665S*P***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417418","brand_name":"GE Profile","model_number":"PBP665S*P***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417419","brand_name":"GE Profile","model_number":"PBT865S*P***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417420","brand_name":"GE Adora","model_number":"DBP655S*T***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417421","brand_name":"GE","model_number":"GBF180S*M***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417422","brand_name":"GE","model_number":"GBF412S*M***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417423","brand_name":"GE","model_number":"GBT412S*M***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417424","brand_name":"GE","model_number":"GBF410S*P***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417425","brand_name":"GE","model_number":"GBP420S*P***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417426","brand_name":"GE","model_number":"GBF532S*M***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417427","brand_name":"GE","model_number":"GBP534S*P***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417428","brand_name":"GE","model_number":"GBT632S*M***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417429","brand_name":"GE","model_number":"GBF532S*P***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417430","brand_name":"Moffat","model_number":"MBF420S*P***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417431","brand_name":"Moffat","model_number":"MBF422S*M***","annual_energy_use_kwh_year":"234","type":"Standard","markets":"Canada"}
+,{"pd_id":"3417575","brand_name":"Samsung","model_number":"DW80DG5200**","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"3417576","brand_name":"Samsung","model_number":"DW80DG5500**","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"3417779","brand_name":"Smeg","model_number":"STU8623","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"LSPU8643BL; LSPU8643WH; LSPU8643X; STU8623X"}
+,{"pd_id":"3417781","brand_name":"Smeg","model_number":"STU2FABBL2","annual_energy_use_kwh_year":"224","type":"Standard","markets":"United States, Canada","additional_model_information":"LSPU8653X; STU2FABCR2; STU2FABRD2; STU2FABWH2; STU8633"}
+,{"pd_id":"3417861","brand_name":"Bosch","model_number":"DWHD640EFP","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"DWHD640EFM; DWHD640EPR"}
+,{"pd_id":"3417889","brand_name":"Bosch","model_number":"DWHD660EFP","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"DWHD660EFM; DWHD660EPR"}
+,{"pd_id":"3417905","brand_name":"Midea","model_number":"MDT24H14****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"Remark * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"3417963","brand_name":"Ikea","model_number":"705.910.18","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3418891","brand_name":"Midea","model_number":"WQP6-3602M-US","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"3418892","brand_name":"Midea","model_number":"MDC22P2A**","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"3418893","brand_name":"Midea","model_number":"MDC6S5***","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"3418894","brand_name":"Comfee","model_number":"CDC22P****","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"3419017","brand_name":"Ikea","model_number":"005.876.23","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"3423324","brand_name":"LG","model_number":"LDPH676**","annual_energy_use_kwh_year":"238","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3462875","brand_name":"Moffat","model_number":"MBT42***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"MBT425SGV0WW"}
+,{"pd_id":"3462876","brand_name":"GE","model_number":"UBT41***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"UBT410SGV0BB; UBT410SGV0WW; UBT410SSV0SS"}
+,{"pd_id":"3478049","brand_name":"Amana","model_number":"ADFS2524R**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"ADFS2524RB; ADFS2524RS; ADFS2524RW; ADFS2524RZ"}
+,{"pd_id":"3526766","brand_name":"Smad","model_number":"DDB8-57BSMU(7714D)","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3530994","brand_name":"ELEMENT","model_number":"ENB6631PE**","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"3531101","brand_name":"Ikea","model_number":"RANSBERG 105.911.58","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3531102","brand_name":"Ikea","model_number":"FORNABODA 905.910.17","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3531103","brand_name":"L2","model_number":"LDT24B12A**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"3531190","brand_name":"Fotile","model_number":"SD2F-P5","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada","additional_model_information":"In-Sink Dishwasher,SD2F-P5L"}
+,{"pd_id":"3543363","brand_name":"Frigidaire Gallery","model_number":"GDPH4525****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3543495","brand_name":"Fotile","model_number":"SD2F-P5L","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"3543496","brand_name":"Fotile","model_number":"SD1F-S1","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"3543830","brand_name":"GE Profile","model_number":"PDT70***W***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3550220","brand_name":"THOR KITCHEN","model_number":"DW24X8BA99","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3550221","brand_name":"THOR KITCHEN","model_number":"DW24X8BA00","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3553955","brand_name":"Ikea","model_number":"FL�BODA 305.911.57","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3553956","brand_name":"Frigidaire","model_number":"FDHP4336****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"3555488","brand_name":"Robam","model_number":"WQP14-W652S","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3557059","brand_name":"Sharp","model_number":"SDW4523**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"3619522","brand_name":"Crosley","model_number":"CDBEH351****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"CDBEH351UB; CDBEH351US; CDBEH351UW"}
+,{"pd_id":"3619537","brand_name":"Bosch","model_number":"SHX78CC5UC, SHE78D7***","annual_energy_use_kwh_year":"221","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3619543","brand_name":"Criterion","model_number":"CDW4FCM*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"(Remark: * could be A-Z, a-z, 0-9, - or blank.)"}
+,{"pd_id":"3619544","brand_name":"Criterion","model_number":"CDW7TCM*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"(Remark: * could be A-Z, a-z, 0-9, - or blank.)"}
+,{"pd_id":"3624386","brand_name":"Cove","model_number":"DW2451","annual_energy_use_kwh_year":"231","type":"Standard","markets":"United States, Canada","additional_model_information":"DW2451WS"}
+,{"pd_id":"3624420","brand_name":"Cove","model_number":"DW2451/ADA","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada","additional_model_information":"DW2451WS/ADA"}
+,{"pd_id":"3624427","brand_name":"Honeywell","model_number":"HDS18*","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"3627171","brand_name":"Smeg","model_number":"STU1822","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3627181","brand_name":"Sharp","model_number":"SDW6504M*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"3627182","brand_name":"Sharp","model_number":"SDW6736M*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"3627183","brand_name":"Sharp","model_number":"SDW6726M*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"3627184","brand_name":"Smad","model_number":"DDB**-60T*MU-6502","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"3701843","brand_name":"BLACK+DECKER","model_number":"BCD6SD","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"3706656","brand_name":"Midea","model_number":"MDT24P3C**","annual_energy_use_kwh_year":"229","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"3706791","brand_name":"Hamilton Beach","model_number":"HBDW3208","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"3798910","brand_name":"Samsung","model_number":"DW90F8**0***","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3813026","brand_name":"Hamilton Beach","model_number":"HBDW1922","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3813027","brand_name":"Hamilton Beach","model_number":"HBDW1809-B-WHITE","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3845265","brand_name":"BLACK+DECKER","model_number":"BDW100M*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"3891848","brand_name":"GE","model_number":"GDT565H*Y***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891849","brand_name":"GE","model_number":"GDT585H*Y***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891850","brand_name":"GE","model_number":"GDT595H*Y***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891906","brand_name":"BLACK+DECKER","model_number":"BDW500MHS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891908","brand_name":"BLACK+DECKER","model_number":"BDW300MHS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891910","brand_name":"BLACK+DECKER","model_number":"BDW200M*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"3891960","brand_name":"COSMO","model_number":"COS-DWV24TTR","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"3891964","brand_name":"THOR KITCHEN","model_number":"TDW24C7","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891988","brand_name":"KOSTCH","model_number":"KOS-24DWH03M-B","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891989","brand_name":"KOSTCH","model_number":"KOS-24DWH03M","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891990","brand_name":"KOSTCH","model_number":"KOS-24DWH03M-W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891991","brand_name":"KOSTCH","model_number":"KOS-24DWH03M-R","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891992","brand_name":"KOSTCH","model_number":"KOS-24DWH06H-R","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891993","brand_name":"KOSTCH","model_number":"KOS-24DWH06H","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891994","brand_name":"KOSTCH","model_number":"KOS-24DWH03M-S","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891995","brand_name":"KOSTCH","model_number":"KOS-24DWH06H-B","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891996","brand_name":"KOSTCH","model_number":"KOS-24DWH06H-W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891997","brand_name":"KOSTCH","model_number":"KOS-24DWN03M","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891998","brand_name":"KOSTCH","model_number":"KOS-24DWN03M-B","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3891999","brand_name":"KOSTCH","model_number":"KOS-24DWH06H-S","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3892000","brand_name":"KOSTCH","model_number":"KOS-24DWN03M-R","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3892001","brand_name":"KOSTCH","model_number":"KOS-24DWN03M-S","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3892002","brand_name":"KOSTCH","model_number":"KOS-24DWN03M-W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3892003","brand_name":"KOSTCH","model_number":"KOS-24DWN06H","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3892004","brand_name":"KOSTCH","model_number":"KOS-24DWN06H-B","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3892005","brand_name":"KOSTCH","model_number":"KOS-24DWN06H-R","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3892006","brand_name":"KOSTCH","model_number":"KOS-24DWN06H-S","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3892007","brand_name":"KOSTCH","model_number":"KOS-24DWN06H-W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3892020","brand_name":"Frigidaire","model_number":"FDSH4502****","annual_energy_use_kwh_year":"229","type":"Standard","markets":"United States, Canada","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"3892692","brand_name":"Kenmore","model_number":"405.1478#","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"Remark: # could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"3990076","brand_name":"JennAir","model_number":"JDTS3924S**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"JDTS3924SL; JDTS3924SM; JDTS3924SP"}
+,{"pd_id":"3994147","brand_name":"Westbend","model_number":"WB120BDWVSS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3994148","brand_name":"Avanti","model_number":"DWF24V**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"DWF24V0W,DWF24V0W; DWF24V1B,DWF24V1B; DWF24V3S,DWF24V3S"}
+,{"pd_id":"3994149","brand_name":"Avanti","model_number":"DWT18V3S","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3994150","brand_name":"Avanti","model_number":"DWF18V**","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada","additional_model_information":"DWF18V0W,DWF18V0W; DWF18V1B,DWF18V1B; DWF18V3S,DWF18V3S"}
+,{"pd_id":"3994151","brand_name":"Westbend","model_number":"WB080BDWVSS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"3994456","brand_name":"Bosch","model_number":"SHX78DM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHP78DM**; SHP78DP**; SHV78DM**"}
+,{"pd_id":"3995520","brand_name":"Frigidaire Gallery","model_number":"GDSP471****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"GDSP471TAF"}
+,{"pd_id":"3998552","brand_name":"Loch","model_number":"L1126","annual_energy_use_kwh_year":"80","type":"Compact","markets":"United States"}
+,{"pd_id":"3998737","brand_name":"Honeywell","model_number":"HDS24SS-H","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"3999509","brand_name":"LG","model_number":"SDNTHS72*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4000232","brand_name":"GE Profile","model_number":"PZF560H*W***","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States, Canada"}
+,{"pd_id":"4001275","brand_name":"Vissani","model_number":"VDF24P1B**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"(Remark: * could be A-Z, a-z, 0-9, (0)-(9), - or blank.)"}
+,{"pd_id":"4005674","brand_name":"Bosch","model_number":"SHP65DM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHP65DP**"}
+,{"pd_id":"4005675","brand_name":"Bosch","model_number":"SHP55DM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4008322","brand_name":"Beko","model_number":"BDDDT48340****","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada","additional_model_information":"BDDDT48340EXIH; BDDDT48340X; BDDDT48340XIH"}
+,{"pd_id":"4015918","brand_name":"Smeg","model_number":"DW8600","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4016395","brand_name":"GE Profile","model_number":"PDD415**Y***","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States"}
+,{"pd_id":"4021641","brand_name":"LG","model_number":"LDNTH753*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4021642","brand_name":"LG","model_number":"LDNPH753*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4021643","brand_name":"LG","model_number":"LDNTM545*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4021644","brand_name":"LG","model_number":"LDNPM545*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4046723","brand_name":"Midea","model_number":"MDT24P6***","annual_energy_use_kwh_year":"229","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"4046750","brand_name":"Samsung","model_number":"DW70F83YEU*","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4049663","brand_name":"KitchenAid","model_number":"KDPS324S***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4049664","brand_name":"KitchenAid","model_number":"KDTS324S***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4049665","brand_name":"KitchenAid","model_number":"KDFS324S***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4049666","brand_name":"KitchenAid","model_number":"KDFS424S***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4049667","brand_name":"KitchenAid","model_number":"KDFS224S***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4049668","brand_name":"KitchenAid","model_number":"KDTS224S***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4049670","brand_name":"KitchenAid","model_number":"KDTS424S***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4049671","brand_name":"KitchenAid","model_number":"KDPS424S***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4049685","brand_name":"Samsung","model_number":"DW70F81YEU*","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4052530","brand_name":"GRANDEUR","model_number":"UDBYH655AS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4429179","brand_name":"Bosch","model_number":"SHV41DB3N","annual_energy_use_kwh_year":"213","type":"Standard","markets":"United States, Canada","additional_model_information":"SHV41DB**"}
+,{"pd_id":"4429308","brand_name":"BlueStar","model_number":"BS24DW","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4437443","brand_name":"Frigidaire Gallery","model_number":"GDSH4735**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"GDSH4735AF"}
+,{"pd_id":"4437444","brand_name":"Electrolux","model_number":"EDSP4944**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"EDSP4944CS"}
+,{"pd_id":"4437445","brand_name":"Insignia","model_number":"NS-DWF2******","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"NS-DWF2SS260A; NS-DWF2WH260A"}
+,{"pd_id":"4437578","brand_name":"LG","model_number":"LDNFC33L*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4437579","brand_name":"LG","model_number":"LDNTC326*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4439594","brand_name":"Midea","model_number":"MDB2324P**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"(** denotes cosmetic differences, * could be A-Z, a-z, 0-9, - or blank)"}
+,{"pd_id":"4439727","brand_name":"Asko","model_number":"DBI563******","annual_energy_use_kwh_year":"205","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4439728","brand_name":"Asko","model_number":"DFI563****","annual_energy_use_kwh_year":"205","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4470659","brand_name":"GE","model_number":"GBT50***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"GBT500SGV0WW; GBT500SSV0SS"}
+,{"pd_id":"4470661","brand_name":"GE","model_number":"GBT60***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"GBT600SSV0FS"}
+,{"pd_id":"4470662","brand_name":"GE Profile","model_number":"PBT70***V***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"PBT700SSV0FS"}
+,{"pd_id":"4471341","brand_name":"KitchenAid","model_number":"KDTS434S***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4478482","brand_name":"THOR KITCHEN","model_number":"TDW24PT","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4478483","brand_name":"THOR KITCHEN","model_number":"TDW24PTB","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4478510","brand_name":"EMPAVA","model_number":"EMPV-24BDW50","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4478511","brand_name":"EMPAVA","model_number":"EMPV-24BDW55","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4478512","brand_name":"EMPAVA","model_number":"EMPV-24BDW51","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4478513","brand_name":"EMPAVA","model_number":"EMPV-24BDW54","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4478514","brand_name":"EMPAVA","model_number":"EMPV-24BDW56","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4478515","brand_name":"EMPAVA","model_number":"EMPV-24BDW52","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4478516","brand_name":"EMPAVA","model_number":"EMPV-24BDW53","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4478517","brand_name":"EMPAVA","model_number":"EMPV-24BDW57","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479393","brand_name":"HEYNEMO","model_number":"ZDW002BK-11-HM","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479394","brand_name":"HEYNEMO","model_number":"ZDW002GY-11-HM","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479395","brand_name":"HEYNEMO","model_number":"ZDW001GY-11-HM","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479396","brand_name":"HEYNEMO","model_number":"ZDW001BK-11-HM","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479397","brand_name":"Sunvivi","model_number":"ZDW001GY-11-SV","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479398","brand_name":"HEYNEMO","model_number":"ZDW001SL-11-HM","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479399","brand_name":"HEYNEMO","model_number":"ZDW002SL-11-HM","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479400","brand_name":"Sunvivi","model_number":"ZDW002GY-11-SV","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479401","brand_name":"Sunvivi","model_number":"ZDW002BK-11-SV","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479402","brand_name":"Sunvivi","model_number":"ZDW001SL-11-SV","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479403","brand_name":"Sunvivi","model_number":"ZDW001BK-11-SV","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4479404","brand_name":"Sunvivi","model_number":"ZDW002SL-11-SV","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4481116","brand_name":"Electrolux","model_number":"EDSR4932****","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"* denotes cosmetic differences. * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"4481117","brand_name":"Electrolux","model_number":"EDSR1832****","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"* denotes cosmetic differences. * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"4481205","brand_name":"Beko","model_number":"BDDIT49340","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4481206","brand_name":"Beko","model_number":"BDDDT49340***","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada","additional_model_information":"BDDDT49340X,BDDDT49340X; BDDDT49340XIH,BDDDT49340XIH"}
+,{"pd_id":"4481314","brand_name":"LG","model_number":"LDNTH862*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4481315","brand_name":"LG","model_number":"LDNPH654*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4481316","brand_name":"LG","model_number":"LDNPM654*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4481317","brand_name":"LG","model_number":"LDNPQ445*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4481318","brand_name":"LG","model_number":"LDNPQ44H*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4497585","brand_name":"Bosch","model_number":"SHX78DC**","annual_energy_use_kwh_year":"215","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4497590","brand_name":"Bosch","model_number":"SHP65DC**","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4497638","brand_name":"SPT","model_number":"SD-6505**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"(Remark: * could be A-Z, a-z, 0-9, - or blank.)"}
+,{"pd_id":"4498444","brand_name":"Kenmore","model_number":"KKDW2RGH******","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* indicates a combination of letters, or numbers, or numbers with letters"}
+,{"pd_id":"4498445","brand_name":"Kenmore","model_number":"KKDW2R******","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* indicates a combination of letters, or numbers, or numbers with letters"}
+,{"pd_id":"4498446","brand_name":"Kenmore","model_number":"KKDW2RPH******","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* indicates a combination of letters, or numbers, or numbers with letters"}
+,{"pd_id":"4498447","brand_name":"Kenmore","model_number":"KKDW3RPHLIFT-45SS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* indicates a combination of letters, or numbers, or numbers with letters"}
+,{"pd_id":"4498448","brand_name":"Kenmore","model_number":"KKDW3R******","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* indicates a combination of letters, or numbers, or numbers with letters"}
+,{"pd_id":"4498449","brand_name":"Kenmore","model_number":"KKDW3RPH-49SS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* indicates a combination of letters, or numbers, or numbers with letters"}
+,{"pd_id":"4498450","brand_name":"Kenmore","model_number":"KKDW3RGH******","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* indicates a combination of letters, or numbers, or numbers with letters"}
+,{"pd_id":"4509916","brand_name":"JANSKA","model_number":"JDW-2400","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4509941","brand_name":"Whirlpool","model_number":"WDTF3024S**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4509942","brand_name":"Whirlpool","model_number":"WDTF5024S**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4510442","brand_name":"Crosley","model_number":"GDBWH252S**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"GDBWH252SB,GDBWH252SB; GDBWH252SS,GDBWH252SS; GDBWH252SW,GDBWH252SW"}
+,{"pd_id":"4510561","brand_name":"AVIVA","model_number":"ADBI245SS","annual_energy_use_kwh_year":"239","type":"Standard","markets":"Canada"}
+,{"pd_id":"4511247","brand_name":"Smeg","model_number":"DW8620","annual_energy_use_kwh_year":"235","type":"Standard","markets":"United States, Canada","additional_model_information":"DW8615X"}
+,{"pd_id":"4511248","brand_name":"Smeg","model_number":"DW8630","annual_energy_use_kwh_year":"219","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4512611","brand_name":"Wizard","model_number":"WDBE32M0A*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"4512796","brand_name":"Whirlpool","model_number":"UDPS5118SP","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4512797","brand_name":"Whirlpool","model_number":"WDFS5118SS","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4512837","brand_name":"Beko","model_number":"BDDIT48340","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4513866","brand_name":"Electrolux","model_number":"EDSH4944CS***A","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4513867","brand_name":"Electrolux","model_number":"EDSP4944CS***A","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4514157","brand_name":"GE Profile","model_number":"PDT71***Y***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4514571","brand_name":"Zline","model_number":"DWS3-24","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"4514572","brand_name":"ELLIPSE","model_number":"ELV24**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada","additional_model_information":"Symbol ** denotes cosmetic differences, * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"4514588","brand_name":"UNIQUE","model_number":"UNQ-DW24CT PR","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4515224","brand_name":"Midea","model_number":"MDT24P7***","annual_energy_use_kwh_year":"229","type":"Standard","markets":"United States, Canada","additional_model_information":"Symbol * denotes cosmetic differences, * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"4515271","brand_name":"Bosch","model_number":"DWHD640EFP","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"DWHD640EFM, DWHD640EPR"}
+,{"pd_id":"4515272","brand_name":"Bosch","model_number":"DWHD660EFP","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"DWHD660EFM, DWHD660EPR"}
+,{"pd_id":"4515273","brand_name":"Bosch","model_number":"DWHD661EFP","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"DWHD661EFM; DWHD661EPR"}
+,{"pd_id":"4515274","brand_name":"Bosch","model_number":"SHX78CC5UC","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHE78D7***"}
+,{"pd_id":"4515275","brand_name":"Bosch","model_number":"SHX78DM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHP78DM**, SHP78DP**, SHV78DM**"}
+,{"pd_id":"4515576","brand_name":"Criterion","model_number":"CDW7TCT1S","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4517366","brand_name":"Forno","model_number":"FDWBI8011-24","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4517367","brand_name":"Sharp","model_number":"SDW6735DNS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"4517368","brand_name":"Sharp","model_number":"SDY6735DNS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"4517369","brand_name":"Sharp","model_number":"SDW6748SNS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"4517370","brand_name":"Sharp","model_number":"SDW6768SMS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"4517371","brand_name":"Sharp","model_number":"SDY6748SNS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"4517372","brand_name":"Sharp","model_number":"SDY6768SMS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"4517940","brand_name":"Frigidaire Gallery","model_number":"GDHH4527****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4517941","brand_name":"LG","model_number":"LDNPH85C*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4517942","brand_name":"LG","model_number":"LDNPC44C*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4517943","brand_name":"LG","model_number":"LDNPQ555*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4517979","brand_name":"Bosch","model_number":"SHP55DM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4517980","brand_name":"Bosch","model_number":"SHP65DC**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4517981","brand_name":"Bosch","model_number":"SHV41DB3N","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHV41DB**"}
+,{"pd_id":"4517982","brand_name":"Bosch","model_number":"SHX78DC**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4517983","brand_name":"Bosch","model_number":"SHP65DM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHP65DP**"}
+,{"pd_id":"4519540","brand_name":"Bosch","model_number":"SHE78CM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4519542","brand_name":"Bosch","model_number":"SHP9PCM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4519543","brand_name":"Bosch","model_number":"SHE5AE7**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHE5AEH5N"}
+,{"pd_id":"4519544","brand_name":"Bosch","model_number":"SHV4AEB**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4520250","brand_name":"THOR KITCHEN","model_number":"TDW24C8SL","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4520251","brand_name":"THOR KITCHEN","model_number":"TDW24C7B","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4520252","brand_name":"THOR KITCHEN","model_number":"TDW24C8PR","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4520253","brand_name":"THOR KITCHEN","model_number":"TDW24C7W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4528839","brand_name":"Smeg","model_number":"DW8601X","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4528840","brand_name":"Smeg","model_number":"DW8601","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4528881","brand_name":"Gaggenau","model_number":"DF211701","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4528882","brand_name":"Gaggenau","model_number":"DF210701","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4528883","brand_name":"Gaggenau","model_number":"DF480701*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4528884","brand_name":"Gaggenau","model_number":"DF481701*","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4528885","brand_name":"Bosch","model_number":"SGE53C***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SGE53C52UC; SGE53C55UC; SGE53C56UC"}
+,{"pd_id":"4528886","brand_name":"Bosch","model_number":"SGV43C***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SGV43C53UC"}
+,{"pd_id":"4528887","brand_name":"Bosch","model_number":"SGX78C***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SGX78C55UC"}
+,{"pd_id":"4528889","brand_name":"Bosch","model_number":"SGV78C***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SGV78C53UC"}
+,{"pd_id":"4528890","brand_name":"Bosch","model_number":"SPE53C***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SPE53C52UC; SPE53C55UC; SPE53C56UC"}
+,{"pd_id":"4528891","brand_name":"Bosch","model_number":"SPX68C***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SPX68C75UC"}
+,{"pd_id":"4528892","brand_name":"Bosch","model_number":"SPV68C***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SPV68C73UC"}
+,{"pd_id":"4528893","brand_name":"Bosch","model_number":"SPE68C***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SPE68C75UC"}
+,{"pd_id":"4528904","brand_name":"KitchenAid","model_number":"KDTS264T***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"KDTS264TPS"}
+,{"pd_id":"4528921","brand_name":"Bertazzoni","model_number":"DW24T31PT/26","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4528922","brand_name":"Bertazzoni","model_number":"DW24T31XT/26","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4529023","brand_name":"Zline","model_number":"DWV-18-A2","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4529024","brand_name":"Zline","model_number":"DWV-24-A2","annual_energy_use_kwh_year":"239","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4529107","brand_name":"Fisher & Paykel","model_number":"DW24U2I3","annual_energy_use_kwh_year":"224","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4529108","brand_name":"Fisher & Paykel","model_number":"DW24UT2I3","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4529333","brand_name":"Midea","model_number":"MDF24P21C**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"Symbol ** denotes cosmetic differences, * could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"4529582","brand_name":"Danby","model_number":"DDW2404EBBB","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4529589","brand_name":"Forno","model_number":"FDWBI8067-24***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"(Symbol *** denotes cosmetic differences, * could be A-Z, a-z, 0-9, - or blank.)"}
+,{"pd_id":"4529590","brand_name":"Forno","model_number":"FDWBI8010-24***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"(Symbol *** denotes cosmetic differences, * could be A-Z, a-z, 0-9, - or blank.)"}
+,{"pd_id":"4529591","brand_name":"Forno","model_number":"FDWBI8041-18***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"(Symbol *** denotes cosmetic differences, * could be A-Z, a-z, 0-9, - or blank.)"}
+,{"pd_id":"4529609","brand_name":"Samsung","model_number":"DW90H89TE**","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4538852","brand_name":"LG SIGNATURE","model_number":"SDNTH981*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4570009","brand_name":"Fisher & Paykel","model_number":"DW24UDT2X4","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4570010","brand_name":"Fisher & Paykel","model_number":"DW24UDT4X4","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4570011","brand_name":"Fisher & Paykel","model_number":"DW24UCT2X4","annual_energy_use_kwh_year":"210","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4570018","brand_name":"Bosch","model_number":"SHV53EM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHV53EM3N"}
+,{"pd_id":"4570019","brand_name":"Bosch","model_number":"SHP53EM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHP53EM2N; SHP53EM5N; SHP53EM6N"}
+,{"pd_id":"4570091","brand_name":"GE Profile","model_number":"PDT72***Z***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4570158","brand_name":"Moffat","model_number":"UDT610HSZ0WW","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"4570159","brand_name":"Moffat","model_number":"UDT610HSZ0BB","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"4570160","brand_name":"Moffat","model_number":"UDT610HSZ0SS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"4572713","brand_name":"Smeg","model_number":"DW8220","annual_energy_use_kwh_year":"235","type":"Standard","markets":"United States, Canada","additional_model_information":"DW8210X; DW8610"}
+,{"pd_id":"4572966","brand_name":"Bosch","model_number":"SHE4AEH**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4572968","brand_name":"Bosch","model_number":"SHX41EB**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4573312","brand_name":"Midea","model_number":"CDF18A2B**","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada","additional_model_information":"Remark: * could be A-Z, a-z, 0-9, - or blank."}
+,{"pd_id":"4573313","brand_name":"Frigidaire","model_number":"FDSH4411****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* could be A-Z, a-z, 0-9, - or blank"}
+,{"pd_id":"4573314","brand_name":"COSMO","model_number":"COS-DWI240TT***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* may be letters or numbers, representing different handle shape and different color"}
+,{"pd_id":"4573315","brand_name":"COSMO","model_number":"COS-DWH240TT***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* may be letters or numbers, representing different handle shape and different color"}
+,{"pd_id":"4573316","brand_name":"COSMO","model_number":"COS-DWN240TT***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"* may be letters or numbers, representing different handle shape and different color"}
+,{"pd_id":"4576735","brand_name":"Monogram","model_number":"ZDT90***Y***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4576736","brand_name":"Monogram","model_number":"ZDT80***Y***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4576971","brand_name":"Hisense","model_number":"HDWH12AB3FR8E","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"4576972","brand_name":"Hisense","model_number":"HDWH12B3FR8E","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"4586270","brand_name":"DREAME","model_number":"DH16-DZ601PQSNA","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4594534","brand_name":"Samsung","model_number":"DW70H83YETR","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4594554","brand_name":"Samsung","model_number":"DW70H83YEUR","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4616154","brand_name":"LG","model_number":"LDWPC12BL","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4621934","brand_name":"Blomberg","model_number":"DWDI56310","annual_energy_use_kwh_year":"229","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4621954","brand_name":"Blomberg","model_number":"DWDT56310X","annual_energy_use_kwh_year":"229","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4622654","brand_name":"Kenmore","model_number":"990.1519****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"(**** maybe letters or numbers, represent different colors and internal control number)"}
+,{"pd_id":"4638754","brand_name":"Forno","model_number":"FDWBI8033-24","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4638774","brand_name":"Forno","model_number":"FDWBI8072-24","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4638794","brand_name":"Forno","model_number":"FDWBI8033-24WHT","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4638814","brand_name":"Forno","model_number":"FDWBI8072-24WHT","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4638854","brand_name":"Forno","model_number":"FDWBI8033-24BLK","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4655734","brand_name":"GE","model_number":"GDT64***Z***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4655735","brand_name":"Cafe","model_number":"CDT858**Z***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4667254","brand_name":"SKS","model_number":"SKSDW2422*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4667255","brand_name":"LG SIGNATURE","model_number":"SDNAH981*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4669174","brand_name":"LG","model_number":"LDWBC22BT","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States","additional_model_information":"LDNPC227B,LDNPC227B; LDNPC227*,LDNPC227*; LDNPC227S,LDNPC227S; LDNPC227W,LDNPC227W; LDNTC327S,LDNTC327S"}
+,{"pd_id":"4674774","brand_name":"GE","model_number":"GDF46***Z***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4674954","brand_name":"THOR KITCHEN","model_number":"DW24X8BAW","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4674974","brand_name":"THOR KITCHEN","model_number":"TDW24C8SLB","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4674994","brand_name":"THOR KITCHEN","model_number":"TDW24C8SLW","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4675234","brand_name":"Hisense","model_number":"HDWS16B3TE6E","annual_energy_use_kwh_year":"240","type":"Standard","markets":"Canada"}
+,{"pd_id":"4680494","brand_name":"Bosch","model_number":"SPE53E****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4680514","brand_name":"Bosch","model_number":"SPE68E****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4680534","brand_name":"Bosch","model_number":"SHP78CF**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"SHP78CF5N"}
+,{"pd_id":"4680554","brand_name":"Bosch","model_number":"SHX78CM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4680574","brand_name":"Bosch","model_number":"SHV78CM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4680594","brand_name":"Bosch","model_number":"SHX9PCM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4680614","brand_name":"Bosch","model_number":"SHV9PCM**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4687534","brand_name":"Avanti","model_number":"AVDWP18W3S","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4687554","brand_name":"Avanti","model_number":"AVDWP18W0W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4687574","brand_name":"Avanti","model_number":"AVDWEH18W3S","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4687594","brand_name":"Avanti","model_number":"AVDWP18W1B","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4696114","brand_name":"Blomberg","model_number":"DWDI57330","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4696134","brand_name":"Blomberg","model_number":"DWDT57330X","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4696174","brand_name":"LG SIGNATURE","model_number":"SDNVH981*","annual_energy_use_kwh_year":"220","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4711494","brand_name":"Frigidaire","model_number":"FDPH43C6****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4711514","brand_name":"Frigidaire","model_number":"FFCD24C3****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4711534","brand_name":"Frigidaire","model_number":"FDPC43C4****","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4715694","brand_name":"Cafe","model_number":"CDD42***T***","annual_energy_use_kwh_year":"155","type":"Compact","markets":"United States"}
+,{"pd_id":"4718614","brand_name":"FDV","model_number":"US500-1277","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States"}
+,{"pd_id":"4719814","brand_name":"KOOLMORE","model_number":"KM-DW-2445-PRA","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States"}
+,{"pd_id":"4719834","brand_name":"Summit","model_number":"DWTT241W","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4719854","brand_name":"Summit","model_number":"DWTT243SS","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4719874","brand_name":"Summit","model_number":"DW18SS6","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4719894","brand_name":"Crosley","model_number":"CDH2445***","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States","additional_model_information":"(* could be A-Z, a-z, 0-9, - or blank.)"}
+,{"pd_id":"4728314","brand_name":"Frigidaire","model_number":"FDSR4501BP**","annual_energy_use_kwh_year":"240","type":"Standard","markets":"United States, Canada","additional_model_information":"(Symbol ** denotes cosmetic differences, * could be A-Z, a-z, 0-9, - or blank.)"}
+,{"pd_id":"4729474","brand_name":"Samsung","model_number":"DW70J83YEUE","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States"}
+,{"pd_id":"4729494","brand_name":"Samsung","model_number":"DW70J83YETE","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States"}
+,{"pd_id":"4729594","brand_name":"Samsung","model_number":"DW70J83YEUR","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4729614","brand_name":"Samsung","model_number":"DW70J83YETR","annual_energy_use_kwh_year":"225","type":"Standard","markets":"United States, Canada"}
+,{"pd_id":"4742054","brand_name":"FDV","model_number":"US500-15241","annual_energy_use_kwh_year":"234","type":"Standard","markets":"United States"}]

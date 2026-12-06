@@ -1,0 +1,421 @@
+[{"pd_id":"2300603","brand_name":"GE","model_number":"GTW490ACJ4WS","annual_energy_use_kwh_year":"133","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2300867","brand_name":"Samsung","model_number":"WV55M96**A***","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2300868","brand_name":"Samsung","model_number":"WV60M99**A***","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2306360","brand_name":"GE","model_number":"GTW470BMM***","annual_energy_use_kwh_year":"160","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2306361","brand_name":"GE","model_number":"GTW485BMM***","annual_energy_use_kwh_year":"160","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2306362","brand_name":"GE","model_number":"GTW680BMM**","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2306363","brand_name":"GE","model_number":"GTW680BMM**","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2308537","brand_name":"LG","model_number":"WT7100C*","annual_energy_use_kwh_year":"220","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2309397","brand_name":"Maytag","model_number":"MVWB965H**","annual_energy_use_kwh_year":"311","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2309900","brand_name":"Asko","model_number":"W2084.W.U","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310325","brand_name":"Maytag","model_number":"MHW3500F**","annual_energy_use_kwh_year":"87","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310326","brand_name":"Whirlpool","model_number":"WFW7540F**","annual_energy_use_kwh_year":"88","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310327","brand_name":"Whirlpool","model_number":"WFW92HEF**","annual_energy_use_kwh_year":"89","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"WFW92HEFW"}
+,{"pd_id":"2310392","brand_name":"Maytag","model_number":"MHW8150E**","annual_energy_use_kwh_year":"79","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310393","brand_name":"Whirlpool","model_number":"WTW8000D*+","annual_energy_use_kwh_year":"196","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310439","brand_name":"Samsung","model_number":"WF56H91**C*","annual_energy_use_kwh_year":"130","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310452","brand_name":"Samsung","model_number":"WW22K680*A*","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310456","brand_name":"Samsung","model_number":"WF45K65**A*","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310460","brand_name":"Samsung","model_number":"WF45M55**A*","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310461","brand_name":"Samsung","model_number":"WA50M74**A*","annual_energy_use_kwh_year":"125","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310462","brand_name":"Samsung","model_number":"WA52M77**A*","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310464","brand_name":"Samsung","model_number":"WA54M87**A*","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310474","brand_name":"LG","model_number":"WM5005H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310475","brand_name":"LG","model_number":"WM5000H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310476","brand_name":"LG","model_number":"WM3180C*","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310477","brand_name":"LG","model_number":"WT7050C*","annual_energy_use_kwh_year":"180","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310479","brand_name":"LG","model_number":"WM9500H*A","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310480","brand_name":"LG","model_number":"WM3085C*","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310481","brand_name":"LG","model_number":"WM8100H*A","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310490","brand_name":"LG","model_number":"WT7600H*A","annual_energy_use_kwh_year":"130","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310491","brand_name":"LG","model_number":"WT7500C*","annual_energy_use_kwh_year":"130","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310492","brand_name":"LG","model_number":"WT7200C*","annual_energy_use_kwh_year":"130","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310493","brand_name":"LG","model_number":"WT1901C*","annual_energy_use_kwh_year":"130","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310494","brand_name":"LG","model_number":"WT1150C*","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310495","brand_name":"LG","model_number":"WT5275C*","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310496","brand_name":"LG","model_number":"WM1388H*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310497","brand_name":"LG","model_number":"WM3670H*A","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310498","brand_name":"LG","model_number":"WM3270C*","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310499","brand_name":"LG","model_number":"WM3275C*","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310501","brand_name":"LG","model_number":"WT5680H*A","annual_energy_use_kwh_year":"135","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310502","brand_name":"LG","model_number":"WT7700H*A","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310503","brand_name":"LG","model_number":"WT1501C*","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310504","brand_name":"LG","model_number":"WM9000H*A","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2310625","brand_name":"GE","model_number":"GTW490ACJ2WS","annual_energy_use_kwh_year":"133","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2310626","brand_name":"GE","model_number":"GTW490ACJ3WS","annual_energy_use_kwh_year":"133","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2310720","brand_name":"GE","model_number":"GTW685B*L***","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States","additional_model_information":"GTW685BPLDG,Color - Diamond Gray, UPC - 084691825739; GTW685BSLWS,Color - White / Silver, UPC - 084691825609"}
+,{"pd_id":"2311005","brand_name":"LG","model_number":"WM1385H*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2318268","brand_name":"LG","model_number":"WM3700H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2319458","brand_name":"LG","model_number":"WM3500C*","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2319462","brand_name":"GE","model_number":"GTW490ACJ5WS","annual_energy_use_kwh_year":"133","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2320405","brand_name":"LG","model_number":"WM3505C*","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2320406","brand_name":"LG","model_number":"WM3095C*","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2320407","brand_name":"LG","model_number":"WT7250C*","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2320408","brand_name":"LG","model_number":"WT7300C*","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2321541","brand_name":"LG","model_number":"WM1399H*A","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2321577","brand_name":"LG","model_number":"WT7900H*A","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2324849","brand_name":"GE","model_number":"GFW148S*M***","annual_energy_use_kwh_year":"97","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"Color: White / White"}
+,{"pd_id":"2328318","brand_name":"LG","model_number":"WM3090C*","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2331678","brand_name":"GE","model_number":"GTW500A*N***","annual_energy_use_kwh_year":"175","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"GTW500ASNWS,Color: White / Silver"}
+,{"pd_id":"2331684","brand_name":"GE","model_number":"GUD27EE*N***","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States","additional_model_information":"GUD27EESNWW,Color: White"}
+,{"pd_id":"2331685","brand_name":"GE","model_number":"GUD27EE*N***","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"Canada","additional_model_information":"GUD27EEMNWW,Color: White"}
+,{"pd_id":"2331686","brand_name":"GE","model_number":"GUD37EE*N***","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"Canada","additional_model_information":"GUD37EEMNDG,Color: Diamond Gray"}
+,{"pd_id":"2331687","brand_name":"GE","model_number":"GUD27GE*N***","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States","additional_model_information":"GUD27GESNWW,Color: White"}
+,{"pd_id":"2331764","brand_name":"Whirlpool","model_number":"WFW560CH**","annual_energy_use_kwh_year":"123","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2331766","brand_name":"Whirlpool","model_number":"WFW5620H**","annual_energy_use_kwh_year":"139","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2331767","brand_name":"Whirlpool","model_number":"WFW6620H**","annual_energy_use_kwh_year":"139","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2331769","brand_name":"Maytag","model_number":"MHW5630H**","annual_energy_use_kwh_year":"128","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2331771","brand_name":"Maytag","model_number":"MHW6630H**","annual_energy_use_kwh_year":"143","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2331772","brand_name":"Maytag","model_number":"MHW8630H**","annual_energy_use_kwh_year":"159","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2331773","brand_name":"Amana","model_number":"NFW5800H**","annual_energy_use_kwh_year":"123","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2331774","brand_name":"Inglis","model_number":"IFW5900H**","annual_energy_use_kwh_year":"123","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2332833","brand_name":"Beko","model_number":"BWM7200X","annual_energy_use_kwh_year":"84","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2332834","brand_name":"Blomberg","model_number":"WM72200W","annual_energy_use_kwh_year":"84","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2333287","brand_name":"GE","model_number":"GTW560BM***","annual_energy_use_kwh_year":"137","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2333288","brand_name":"GE","model_number":"GTW575BM***","annual_energy_use_kwh_year":"137","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2333511","brand_name":"Samsung","model_number":"WA50R54**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2333512","brand_name":"Samsung","model_number":"WA50R52**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2333513","brand_name":"Samsung","model_number":"WF45R63**A*","annual_energy_use_kwh_year":"95","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2333514","brand_name":"Samsung","model_number":"WF45R61**A*","annual_energy_use_kwh_year":"95","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2334257","brand_name":"LG","model_number":"WT7800C*","annual_energy_use_kwh_year":"130","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2335029","brand_name":"Magic Chef","model_number":"MCSFLW27W","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2335213","brand_name":"LG","model_number":"WT7710H*A","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2337191","brand_name":"LG","model_number":"WM3900H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2337192","brand_name":"LG","model_number":"WM3800H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2339489","brand_name":"LG","model_number":"WM3460C*","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2339822","brand_name":"Samsung","model_number":"WA54R76**A*","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2339823","brand_name":"Samsung","model_number":"WA54R72**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2340369","brand_name":"Haier","model_number":"QFW150S*N***","annual_energy_use_kwh_year":"108","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"QFW150SSNWW,Color: White"}
+,{"pd_id":"2340782","brand_name":"GE","model_number":"GTW720B*N***","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"Color: White / Silver; GTW720BPNDG,Color: Diamond Gray; GTW720BSNWS,Color: White / Silver"}
+,{"pd_id":"2341069","brand_name":"Samsung","model_number":"WF50R85**A*","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2341401","brand_name":"LG","model_number":"WT7060C*","annual_energy_use_kwh_year":"220","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2341456","brand_name":"Midea","model_number":"MLH52S7AGS","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2341457","brand_name":"Midea","model_number":"MLH52S7AWW","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2344117","brand_name":"GE Adora","model_number":"GTW495*****","annual_energy_use_kwh_year":"160","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2344732","brand_name":"LG","model_number":"WT7850H*A","annual_energy_use_kwh_year":"130","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2345398","brand_name":"Maytag","model_number":"MVW8230H**","annual_energy_use_kwh_year":"260","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2345404","brand_name":"Maytag","model_number":"MVW7230H**","annual_energy_use_kwh_year":"260","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2345405","brand_name":"Maytag","model_number":"MVW7232H**","annual_energy_use_kwh_year":"270","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2346209","brand_name":"Whirlpool","model_number":"WTW7120H**","annual_energy_use_kwh_year":"263","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2346210","brand_name":"Whirlpool","model_number":"WTW8120H**","annual_energy_use_kwh_year":"260","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2346259","brand_name":"GE","model_number":"GFW650S*N***","annual_energy_use_kwh_year":"158","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"H48F_4_NA,GFW650SPNSN,Color: Nickel; UPC 084691849308; H48F_4_NA,GFW650SSNWW,Color: White; UPC 084691849315"}
+,{"pd_id":"2346625","brand_name":"GE","model_number":"GFW850S*N***","annual_energy_use_kwh_year":"158","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"GFW850SPNDG,Color: Nickel; UPC 084691849360; GFW850SPNRS,Color: Sapphire; UPC 084691849346; GFW850SSNWW,Color: White; UPC 084691849292"}
+,{"pd_id":"2350126","brand_name":"Samsung","model_number":"WA50T74**A*","annual_energy_use_kwh_year":"125","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2350127","brand_name":"Samsung","model_number":"WA52T76**A*","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2350140","brand_name":"GE","model_number":"GFW550S*N***","annual_energy_use_kwh_year":"158","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"GFW550SPNDG,Color: Diamond Gray; UPC 084691849322; GFW550SSNWW,Color: White; UPC 084691849339"}
+,{"pd_id":"2350799","brand_name":"LG","model_number":"WM3400C*","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2351443","brand_name":"GE","model_number":"GFW510S*N***","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"GFW510SCNWW,Color: White; UPC 084691849377"}
+,{"pd_id":"2352574","brand_name":"Samsung","model_number":"WF45T62**A*","annual_energy_use_kwh_year":"95","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2352575","brand_name":"Samsung","model_number":"WA50T53**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2354284","brand_name":"LG","model_number":"WT7880H*A","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2354285","brand_name":"LG","model_number":"WM1455H*A","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2354715","brand_name":"Samsung","model_number":"WF45T60**A*","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2355243","brand_name":"LG","model_number":"WM4500H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2356083","brand_name":"Samsung","model_number":"WF50T85**A*","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2358067","brand_name":"LG","model_number":"WM3600H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2358068","brand_name":"LG","model_number":"WM4000H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2358143","brand_name":"Electrolux","model_number":"ELFW4222***","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2359624","brand_name":"LG","model_number":"WT7150C*","annual_energy_use_kwh_year":"220","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2360586","brand_name":"LG","model_number":"WM4200H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2361588","brand_name":"LG","model_number":"WKEX200H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2361589","brand_name":"LG","model_number":"WKGX201H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2362376","brand_name":"LG","model_number":"WT7305C*","annual_energy_use_kwh_year":"220","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2363886","brand_name":"Bosch","model_number":"WAW285H1UC","annual_energy_use_kwh_year":"84","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2364018","brand_name":"LG","model_number":"WSEX200H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2364019","brand_name":"LG","model_number":"WSGX201H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2365132","brand_name":"LG","model_number":"WM3450C*","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2365391","brand_name":"Midea","model_number":"MLH27N5AWWC","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2367421","brand_name":"LG","model_number":"WM3605H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2367422","brand_name":"LG","model_number":"WM3850H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2367423","brand_name":"LG","model_number":"WM4100H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2369158","brand_name":"Whirlpool","model_number":"WTW8127L**","annual_energy_use_kwh_year":"260","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2370952","brand_name":"GE","model_number":"GTW500A*N***","annual_energy_use_kwh_year":"175","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"GTW500ASNWS"}
+,{"pd_id":"2370953","brand_name":"GE","model_number":"GTW540A*P***","annual_energy_use_kwh_year":"175","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"GTW540ASPWS"}
+,{"pd_id":"2371012","brand_name":"Samsung","model_number":"WF50A88**A*","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2371013","brand_name":"Samsung","model_number":"WF50A86**A*","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2371054","brand_name":"LG","model_number":"WKE100H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2371055","brand_name":"LG","model_number":"WKG101H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2372693","brand_name":"Summit","model_number":"SLW241W","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2372694","brand_name":"Summit","model_number":"LWM24","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2373639","brand_name":"Samsung","model_number":"WA50A54**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2374792","brand_name":"Samsung","model_number":"WF50A85**A*","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2375446","brand_name":"Miele","model_number":"WWD160","annual_energy_use_kwh_year":"116","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2375447","brand_name":"Miele","model_number":"WWD660","annual_energy_use_kwh_year":"116","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2375448","brand_name":"Miele","model_number":"WXD160","annual_energy_use_kwh_year":"116","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2375450","brand_name":"Miele","model_number":"WXF660","annual_energy_use_kwh_year":"116","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2375451","brand_name":"Miele","model_number":"WXI860","annual_energy_use_kwh_year":"116","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2376233","brand_name":"Miele","model_number":"WXR860","annual_energy_use_kwh_year":"116","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2376688","brand_name":"Midea","model_number":"MLH45N1AWW","annual_energy_use_kwh_year":"112","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2376689","brand_name":"Midea","model_number":"MFH180-G1304DS/F01E-US","annual_energy_use_kwh_year":"112","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2378347","brand_name":"Samsung","model_number":"WV60A99**A*","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2378409","brand_name":"Electrolux","model_number":"ELFW7637***","annual_energy_use_kwh_year":"85","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2378410","brand_name":"Electrolux","model_number":"ELFW7537***","annual_energy_use_kwh_year":"85","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2378411","brand_name":"Electrolux","model_number":"ELFW7437***","annual_energy_use_kwh_year":"85","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2378412","brand_name":"Electrolux","model_number":"ELFW7337***","annual_energy_use_kwh_year":"50","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2378430","brand_name":"Samsung","model_number":"WA52A55**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2378431","brand_name":"Samsung","model_number":"WA54A7305A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2378432","brand_name":"Samsung","model_number":"WA55A73**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2378433","brand_name":"Samsung","model_number":"WA55A77**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2378660","brand_name":"Samsung","model_number":"WF45A64**A*","annual_energy_use_kwh_year":"93","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2379536","brand_name":"Whirlpool","model_number":"WFC682CL**","annual_energy_use_kwh_year":"139","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2381136","brand_name":"Speed Queen","model_number":"LWN6ZR**116T***","annual_energy_use_kwh_year":"60","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2382221","brand_name":"Whirlpool","model_number":"WTW500CM** (V22aAf50(3B))","annual_energy_use_kwh_year":"260","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2382907","brand_name":"GE Profile","model_number":"PTW600B*R***","annual_energy_use_kwh_year":"158","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PTW600BPRDG,Color: Diamond Gray; PTW600BSRWS,Color: White"}
+,{"pd_id":"2382908","brand_name":"GE Profile","model_number":"PTW605B*R***","annual_energy_use_kwh_year":"158","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PTW605BPRDG,Color: Diamond Gray; PTW605BSRWS,Color: White"}
+,{"pd_id":"2382973","brand_name":"Midea","model_number":"MLH52N4AWW","annual_energy_use_kwh_year":"180","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2383504","brand_name":"Whirlpool","model_number":"WFW5605M**","annual_energy_use_kwh_year":"130","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2383890","brand_name":"Whirlpool","model_number":"WFW6605M**","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2384329","brand_name":"LG","model_number":"WT7800H*A","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2384708","brand_name":"GE","model_number":"GTW490ACJ6WS","annual_energy_use_kwh_year":"133","intended_market":"Residential","markets":"United States","additional_model_information":"Color: White / Silver"}
+,{"pd_id":"2386142","brand_name":"LG","model_number":"WT7010C*","annual_energy_use_kwh_year":"220","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2388146","brand_name":"Samsung","model_number":"WA52B76**A*","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2389000","brand_name":"GE","model_number":"GFW550S*R***","annual_energy_use_kwh_year":"158","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"GFW550SPRRS,Sapphire Blue"}
+,{"pd_id":"2389042","brand_name":"Midea","model_number":"MLH52N3AWW","annual_energy_use_kwh_year":"112","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2389043","brand_name":"GE Profile","model_number":"PFW950S*T***","annual_energy_use_kwh_year":"158","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PFW950SPTDS,Black Slate"}
+,{"pd_id":"2389052","brand_name":"Samsung","model_number":"WA51A5505A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2389114","brand_name":"Samsung","model_number":"WF45B63**A*","annual_energy_use_kwh_year":"93","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2390058","brand_name":"LG","model_number":"WM8900H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2390059","brand_name":"LG","model_number":"WM8980H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2390418","brand_name":"LG","model_number":"WT7400C*","annual_energy_use_kwh_year":"130","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2390457","brand_name":"GE Profile","model_number":"PTW700B*T***","annual_energy_use_kwh_year":"145","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PTW700BPTDG,Diamond Gray; PTW700BPTRS,Royal Sapphire; PTW700BSTWS,White"}
+,{"pd_id":"2390459","brand_name":"GE Profile","model_number":"PTW900B*T***","annual_energy_use_kwh_year":"145","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PTW900BPTDG,Diamond Gray; PTW900BPTRS,Royal Sapphire; PTW900BSTWS,White"}
+,{"pd_id":"2392619","brand_name":"GE Profile","model_number":"PTW905B*T***","annual_energy_use_kwh_year":"145","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PTW905BPTDG,Diamond Gray; PTW905BPTRS,Sapphire Blue; PTW905BSTWS,White"}
+,{"pd_id":"2392620","brand_name":"GE Profile","model_number":"PTW705B*T***","annual_energy_use_kwh_year":"145","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PTW705BPTDG,Diamond Gray; PTW705BPTRS,Sapphire Blue; PTW705BSTWS,White"}
+,{"pd_id":"2392634","brand_name":"LG","model_number":"WT7405C*","annual_energy_use_kwh_year":"220","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2392843","brand_name":"GE","model_number":"GTW490ACJ7WS","annual_energy_use_kwh_year":"133","intended_market":"Residential","markets":"United States","additional_model_information":"Color: White / Silver"}
+,{"pd_id":"2393063","brand_name":"LG","model_number":"WT7155C*","annual_energy_use_kwh_year":"200","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2393093","brand_name":"Samsung","model_number":"WA49B5205A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2393288","brand_name":"Frigidaire","model_number":"FWFX22D4EW","annual_energy_use_kwh_year":"50","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2393379","brand_name":"Avanti","model_number":"FLW22V0W","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2393561","brand_name":"LG","model_number":"WM4080H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2393618","brand_name":"BLACK DECKER","model_number":"BFLW27MW","annual_energy_use_kwh_year":"101","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2393700","brand_name":"BREDA","model_number":"LUWM91400","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2393701","brand_name":"BREDA","model_number":"LUWM81400","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2393730","brand_name":"Summit","model_number":"LW2427","annual_energy_use_kwh_year":"101","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2393836","brand_name":"Whirlpool","model_number":"WFW4090N**","annual_energy_use_kwh_year":"94","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2394265","brand_name":"LG","model_number":"WKHC202H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2394858","brand_name":"FINLUX","model_number":"WM3220WSB","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2394859","brand_name":"FINLUX","model_number":"WM3225DICH","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2394860","brand_name":"FINLUX","model_number":"WM3228SCH","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2394861","brand_name":"FINLUX","model_number":"WM3225WCH","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2394988","brand_name":"Samsung","model_number":"WW25B68**A*","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2394989","brand_name":"Samsung","model_number":"WW25B69**A*","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2395404","brand_name":"Samsung","model_number":"WF53BB89**A*","annual_energy_use_kwh_year":"103","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2395405","brand_name":"Samsung","model_number":"WF53BB87**A*","annual_energy_use_kwh_year":"103","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2396762","brand_name":"GE","model_number":"GTW690BM***","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2396780","brand_name":"Samsung","model_number":"WF46BG65**A*","annual_energy_use_kwh_year":"95","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2396782","brand_name":"Samsung","model_number":"WF50BG83**A*","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2396783","brand_name":"Samsung","model_number":"WF46BB67**A*","annual_energy_use_kwh_year":"94","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2396858","brand_name":"LG","model_number":"WT7480C*","annual_energy_use_kwh_year":"130","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2396859","brand_name":"LG","model_number":"WT7485C*","annual_energy_use_kwh_year":"220","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2397418","brand_name":"LG","model_number":"WM6700H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2397951","brand_name":"Midea","model_number":"MLH25N7BWW","annual_energy_use_kwh_year":"65","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2398196","brand_name":"Maytag","model_number":"MHW5630M**","annual_energy_use_kwh_year":"86","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2398197","brand_name":"Maytag","model_number":"MHW6630M**","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2399193","brand_name":"GE","model_number":"GUD57EE*T***","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2400443","brand_name":"Blomberg","model_number":"WM98220SX*","annual_energy_use_kwh_year":"106","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2400444","brand_name":"Beko","model_number":"WFTV10733XC*","annual_energy_use_kwh_year":"106","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2403176","brand_name":"KOOLMORE","model_number":"FLW-5CWH","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2403177","brand_name":"KOOLMORE","model_number":"FLW-3CWH","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2403283","brand_name":"Midea","model_number":"MLH27N4AWWC","annual_energy_use_kwh_year":"65","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2403284","brand_name":"Midea","model_number":"MLH52N5AWW","annual_energy_use_kwh_year":"112","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2404735","brand_name":"LG","model_number":"WM6500H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2404736","brand_name":"LG","model_number":"WM5500H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2405711","brand_name":"LG","model_number":"WM3470C*","annual_energy_use_kwh_year":"95","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2406184","brand_name":"LG","model_number":"WKEX300H*A","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2406185","brand_name":"LG","model_number":"WKGX301H*A","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2406186","brand_name":"LG","model_number":"SWWE50*3","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2406187","brand_name":"LG","model_number":"SWWG50*3","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2406486","brand_name":"Equator Advanced Appliances","model_number":"CW 2240**","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2406498","brand_name":"Magic Chef","model_number":"MCSFLW24W1","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2407727","brand_name":"GE Profile","model_number":"PFQ97HS*V***","annual_energy_use_kwh_year":"136","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PFQ97HSPVDS,Carbon Graphite"}
+,{"pd_id":"2428399","brand_name":"Whirlpool","model_number":"WTW6150P**","annual_energy_use_kwh_year":"260","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2447108","brand_name":"Whirlpool","model_number":"WTW6157P**","annual_energy_use_kwh_year":"260","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"V23aAf50(3B)"}
+,{"pd_id":"2453094","brand_name":"Samsung","model_number":"WA53CG7555A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2453095","brand_name":"Samsung","model_number":"WA53CG7155A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2453096","brand_name":"Samsung","model_number":"WA54CG755*A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2453097","brand_name":"Samsung","model_number":"WA54CG715*A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2453098","brand_name":"Samsung","model_number":"WA55CG75**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2453099","brand_name":"Samsung","model_number":"WA55CG71**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2453100","brand_name":"Samsung","model_number":"WA54CG7105A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2453239","brand_name":"FULGOR MILANO","model_number":"FM4WM24W1","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2472838","brand_name":"LG","model_number":"WM5700H*A","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2495045","brand_name":"GE","model_number":"GFW655S*V***","annual_energy_use_kwh_year":"158","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"GFW655SPVDS; GFW655SSVWW"}
+,{"pd_id":"2507862","brand_name":"Electrolux","model_number":"ELTE7300*** -","annual_energy_use_kwh_year":"50","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2507863","brand_name":"Electrolux","model_number":"ELTE730C*** -","annual_energy_use_kwh_year":"50","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2507864","brand_name":"Electrolux","model_number":"ELTG7300*** -","annual_energy_use_kwh_year":"50","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2507865","brand_name":"Electrolux","model_number":"ELTE7600*** -","annual_energy_use_kwh_year":"85","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2507866","brand_name":"Electrolux","model_number":"ELTE760C*** -","annual_energy_use_kwh_year":"85","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2507867","brand_name":"Electrolux","model_number":"ELTG7600***","annual_energy_use_kwh_year":"85","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2508135","brand_name":"GE","model_number":"GFW510S*V***","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"GFW510SCVWW"}
+,{"pd_id":"2545602","brand_name":"AEG","model_number":"W14120","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"2546274","brand_name":"Danby","model_number":"DWM022D1DSDB","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2620679","brand_name":"Samsung","model_number":"WF51CG80**A*","annual_energy_use_kwh_year":"93","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2622876","brand_name":"Crosley","model_number":"CFWMH45125AW","annual_energy_use_kwh_year":"162","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2622877","brand_name":"Crosley","model_number":"CFWMH45125AX","annual_energy_use_kwh_year":"162","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2649557","brand_name":"Kenmore","model_number":"4120#","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2667832","brand_name":"Danby","model_number":"DWM022D3WDB","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2667872","brand_name":"Direct Supply","model_number":"0-36CJ4","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2668214","brand_name":"Smad","model_number":"DWF-12A14LBMU(W)","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"2683756","brand_name":"LG","model_number":"WM6998H*A","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2683790","brand_name":"LG","model_number":"SWWE50*4","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2683791","brand_name":"LG","model_number":"SWWG50*4","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2732560","brand_name":"GE Profile","model_number":"PFW870S*V***","annual_energy_use_kwh_year":"136","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PFW870SPVRS; PFW870SSVWW"}
+,{"pd_id":"2732690","brand_name":"Samsung","model_number":"WA51DG5505A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2732691","brand_name":"Samsung","model_number":"WA52DG55**A*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2740370","brand_name":"LG","model_number":"WKHC252H*A","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2788506","brand_name":"Samsung","model_number":"WH53DBH7**E*","annual_energy_use_kwh_year":"103","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2788507","brand_name":"Samsung","model_number":"WH53DBH7**G*","annual_energy_use_kwh_year":"103","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2788549","brand_name":"Samsung","model_number":"WH46DBH5**G*","annual_energy_use_kwh_year":"95","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2788550","brand_name":"Samsung","model_number":"WH46DBH55*E*","annual_energy_use_kwh_year":"95","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2788551","brand_name":"Samsung","model_number":"WH46DBH50*E*","annual_energy_use_kwh_year":"95","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2788580","brand_name":"Samsung","model_number":"WH46DBH1**E*","annual_energy_use_kwh_year":"94","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2788581","brand_name":"Samsung","model_number":"WH46DBH1**G*","annual_energy_use_kwh_year":"94","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2839399","brand_name":"LG","model_number":"WT8600C*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2839400","brand_name":"LG","model_number":"WT8480C*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"2839401","brand_name":"LG","model_number":"WT8400C*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3187270","brand_name":"LG","model_number":"WT8405C*","annual_energy_use_kwh_year":"210","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3354413","brand_name":"Equator Advanced Appliances","model_number":"CW 2240 T","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3354671","brand_name":"LG","model_number":"WKHC152H*A","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3387646","brand_name":"GE","model_number":"GTW538A*W***","annual_energy_use_kwh_year":"175","intended_market":"Residential","markets":"United States","additional_model_information":"GTW538ASWWS"}
+,{"pd_id":"3387648","brand_name":"GE","model_number":"GTW490ACJ8WS","annual_energy_use_kwh_year":"170","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"3387758","brand_name":"Samsung","model_number":"WD53DBA9**H*","annual_energy_use_kwh_year":"103","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3417535","brand_name":"Maytag","model_number":"MFW7020R**","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3478110","brand_name":"GE Profile","model_number":"PFW955S*W***","annual_energy_use_kwh_year":"136","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PFW955SPWDS; PFW955SPWGN"}
+,{"pd_id":"3531246","brand_name":"Marathon","model_number":"MWM2214W","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"3543490","brand_name":"LG","model_number":"WT8200C*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3543491","brand_name":"LG","model_number":"WT8205C*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3550196","brand_name":"GE Profile","model_number":"PFQ83HSLW***","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PFQ83HSLWWW,White"}
+,{"pd_id":"3550197","brand_name":"GE Profile","model_number":"PFQ83HSHW***","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PFQ83HSHWWW,White"}
+,{"pd_id":"3550202","brand_name":"GE Profile","model_number":"PFQ83HSPW***","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PFQ83HSPWRS,Sapphire Blue"}
+,{"pd_id":"3550203","brand_name":"GE Profile","model_number":"PFQ83HSSW***","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PFQ83HSSWWW,White"}
+,{"pd_id":"3554290","brand_name":"GE Profile","model_number":"PTW800B*W***","annual_energy_use_kwh_year":"145","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PTW800BPWRS,Sapphire Blue"}
+,{"pd_id":"3554315","brand_name":"GE Profile","model_number":"PTW805B*W***","annual_energy_use_kwh_year":"145","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"PTW805BPWRS,Sapphire Blue"}
+,{"pd_id":"3554700","brand_name":"Whirlpool","model_number":"WFW5720R**","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"(base model H24JAL50(3B))"}
+,{"pd_id":"3554701","brand_name":"Whirlpool","model_number":"WFW5220R**","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"(base model H24JAJ50(3B))"}
+,{"pd_id":"3554702","brand_name":"Whirlpool","model_number":"WFW4720R**","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"(base model H24JAJ50(3B))"}
+,{"pd_id":"3555309","brand_name":"Electrolux","model_number":"ELFW7738***","annual_energy_use_kwh_year":"74","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"ELFW7738AA; ELFW7738AW"}
+,{"pd_id":"3555487","brand_name":"Whirlpool","model_number":"WFW6720R**","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"(base model H24JAK50(3B)"}
+,{"pd_id":"3624253","brand_name":"TECHOMEY","model_number":"HWF-180A13LBM","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"3624259","brand_name":"Midea","model_number":"MLHW52S6BGG","annual_energy_use_kwh_year":"112","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"3624410","brand_name":"Crosley","model_number":"ZWW5310R**","annual_energy_use_kwh_year":"260","intended_market":"Residential","markets":"United States","additional_model_information":"V24aEf50(3B)"}
+,{"pd_id":"3626982","brand_name":"LG SIGNATURE","model_number":"WM9900H*A","annual_energy_use_kwh_year":"108","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3705406","brand_name":"Speed Queen","model_number":"LWN6ZR**119T***","annual_energy_use_kwh_year":"60","intended_market":"Residential","markets":"United States","additional_model_information":"Base model R21"}
+,{"pd_id":"3705407","brand_name":"AEG","model_number":"WHP120","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"3722020","brand_name":"Electrolux","model_number":"ELFW7626***","annual_energy_use_kwh_year":"85","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3814888","brand_name":"GE","model_number":"GFW350S*Y***","annual_energy_use_kwh_year":"150","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"GFW350SPYDS; GFW350SSYWW"}
+,{"pd_id":"3815202","brand_name":"Midea","model_number":"MLH52N7AWW","annual_energy_use_kwh_year":"95","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"3844963","brand_name":"Smeg","model_number":"WM24UWH","annual_energy_use_kwh_year":"106","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3891594","brand_name":"Kenmore","model_number":"405.4227##","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3942844","brand_name":"LG SIGNATURE","model_number":"WM9901H*A","annual_energy_use_kwh_year":"108","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3942863","brand_name":"AVIVA","model_number":"ALWF190WH","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"3942864","brand_name":"BREDA","model_number":"BRWM814002","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3942865","brand_name":"BREDA","model_number":"BRWM914002","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3942866","brand_name":"Summit","model_number":"LBW241","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3942867","brand_name":"Summit","model_number":"SLW341","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3942868","brand_name":"Summit","model_number":"LBW243","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3942869","brand_name":"Summit","model_number":"SLW343","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3942870","brand_name":"Gorenje","model_number":"WNPA54U","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3942871","brand_name":"Gorenje","model_number":"WNPA64U","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3998322","brand_name":"Samsung","model_number":"WD90F53*V*","annual_energy_use_kwh_year":"103","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"3998793","brand_name":"Samsung","model_number":"WF90F53*D*","annual_energy_use_kwh_year":"103","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4006640","brand_name":"GE","model_number":"GTW491BMR***","annual_energy_use_kwh_year":"156","intended_market":"Residential","markets":"Canada","additional_model_information":"GTW491BMRDG; GTW491BMRWS"}
+,{"pd_id":"4006641","brand_name":"GE","model_number":"GTW681BMR***","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"Canada","additional_model_information":"GTW681BMRDG; GTW681BMRWS"}
+,{"pd_id":"4009461","brand_name":"Summit","model_number":"LWES247","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4009462","brand_name":"Summit","model_number":"SLWW2403","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4049684","brand_name":"GE","model_number":"GTW690BMY***","annual_energy_use_kwh_year":"165","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4170403","brand_name":"Blomberg","model_number":"BLWM242300SWG","annual_energy_use_kwh_year":"73","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4170404","brand_name":"Beko","model_number":"BWM242300SWW","annual_energy_use_kwh_year":"73","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4439705","brand_name":"BLACK+DECKER","model_number":"BFLW45M","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4470509","brand_name":"Midea","model_number":"MLHW52S7AGG","annual_energy_use_kwh_year":"112","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4470510","brand_name":"Midea","model_number":"MLHW52S7AWW","annual_energy_use_kwh_year":"112","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4480861","brand_name":"Samsung","model_number":"WW25FG6B****","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4480862","brand_name":"Samsung","model_number":"WW25FG5B****","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4481058","brand_name":"LG","model_number":"WM5800H*A","annual_energy_use_kwh_year":"99","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4510106","brand_name":"Midea","model_number":"MLHW27S7BWW","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4510107","brand_name":"Midea","model_number":"MLHW27S7BCG","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4510108","brand_name":"Midea","model_number":"MLHW31S2BB","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4510109","brand_name":"Midea","model_number":"MLHW31S2BWW","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4510110","brand_name":"Midea","model_number":"MLHW31S2BBW","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4510312","brand_name":"TRUARCTIC","model_number":"TAFW2422W","annual_energy_use_kwh_year":"70","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4510517","brand_name":"Whirlpool","model_number":"WGF5727T**","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"T25JAL50(3B)"}
+,{"pd_id":"4510525","brand_name":"Whirlpool","model_number":"WEF5727T**","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"United States","additional_model_information":"T25JAL50(3B)"}
+,{"pd_id":"4510526","brand_name":"Whirlpool","model_number":"YWEF5727T**","annual_energy_use_kwh_year":"140","intended_market":"Residential","markets":"Canada","additional_model_information":"T25JAL50(3B)"}
+,{"pd_id":"4510568","brand_name":"Bosch","model_number":"WGB246AXUC","annual_energy_use_kwh_year":"100","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"WGB24600UC,WGB24600UC"}
+,{"pd_id":"4510571","brand_name":"Bosch","model_number":"WGA12400**","annual_energy_use_kwh_year":"70","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"WGA14400UC,WGA14400UC"}
+,{"pd_id":"4510816","brand_name":"Whirlpool","model_number":"YWFH5424S**","annual_energy_use_kwh_year":"80","intended_market":"Residential","markets":"Canada","additional_model_information":"TH25NAZ50(3B) (First * could be A-Z to represent unit color, second * could be 0-9 or A-Z to represent identify version)"}
+,{"pd_id":"4510817","brand_name":"Whirlpool","model_number":"WFH5424S**","annual_energy_use_kwh_year":"80","intended_market":"Residential","markets":"United States","additional_model_information":"TH25NAZ50(3B) (First * could be A-Z to represent unit color, second * could be 0-9 or A-Z to represent identify version)"}
+,{"pd_id":"4510829","brand_name":"Asko","model_number":"W3W.U","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4510830","brand_name":"Asko","model_number":"W3LW.U","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4510841","brand_name":"Summit","model_number":"LW24W","annual_energy_use_kwh_year":"73","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4510842","brand_name":"Summit","model_number":"SLW24W","annual_energy_use_kwh_year":"73","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4510847","brand_name":"Electrolux","model_number":"ELFW4333AW","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4512636","brand_name":"ELEMENT","model_number":"ECW2224EGW","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4512637","brand_name":"ELEMENT","model_number":"ECW2224EGG","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4513959","brand_name":"LG","model_number":"WM3580C*","annual_energy_use_kwh_year":"105","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4515573","brand_name":"GE","model_number":"GTW686BMY***","annual_energy_use_kwh_year":"156","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4517313","brand_name":"Vesta","model_number":"VWSHongkong27WH","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4520455","brand_name":"LG","model_number":"WM3420C*","annual_energy_use_kwh_year":"80","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4520752","brand_name":"LG SIGNATURE","model_number":"WM9998H*A","annual_energy_use_kwh_year":"108","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4570150","brand_name":"LG SIGNATURE","model_number":"WM9700H*A","annual_energy_use_kwh_year":"108","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4576676","brand_name":"Samsung","model_number":"WD80H53*H*","annual_energy_use_kwh_year":"103","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4587222","brand_name":"Midea","model_number":"MLTW54M5CWW","annual_energy_use_kwh_year":"214","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4587223","brand_name":"Midea","model_number":"MLTW54M7ACG","annual_energy_use_kwh_year":"214","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4587224","brand_name":"Midea","model_number":"MLTW54M5CCG","annual_energy_use_kwh_year":"214","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4587225","brand_name":"Midea","model_number":"MLTW53A5CCG","annual_energy_use_kwh_year":"213","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4587226","brand_name":"Midea","model_number":"MLTW54M5CWWC","annual_energy_use_kwh_year":"214","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4587227","brand_name":"Midea","model_number":"MLTW53A5CWW","annual_energy_use_kwh_year":"213","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4587228","brand_name":"Midea","model_number":"MLTW53A5CWWC","annual_energy_use_kwh_year":"213","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4587234","brand_name":"Midea","model_number":"MLTW61A5CCG","annual_energy_use_kwh_year":"213","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4587235","brand_name":"Midea","model_number":"MLTW61A5CWW","annual_energy_use_kwh_year":"213","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4587236","brand_name":"Midea","model_number":"MLTW62M5CWW","annual_energy_use_kwh_year":"214","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4587237","brand_name":"Midea","model_number":"MLTW62M7ACG","annual_energy_use_kwh_year":"214","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4587238","brand_name":"Midea","model_number":"MLTW62M5CCG","annual_energy_use_kwh_year":"214","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4587255","brand_name":"Hisense","model_number":"WF5S2845BB","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4587256","brand_name":"Hisense","model_number":"WF5S2845BW","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4587257","brand_name":"Hisense","model_number":"WF5S2845BT","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4596094","brand_name":"Miele","model_number":"WXC280","annual_energy_use_kwh_year":"116","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4596095","brand_name":"Miele","model_number":"WXF960","annual_energy_use_kwh_year":"116","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4596096","brand_name":"Miele","model_number":"WXR960","annual_energy_use_kwh_year":"116","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4610874","brand_name":"ELLIPSE","model_number":"ELWF275W","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4623094","brand_name":"GE","model_number":"GTW500BMZWS","annual_energy_use_kwh_year":"164","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4655414","brand_name":"TRUARCTIC","model_number":"TWF3124HST","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4655434","brand_name":"TRUARCTIC","model_number":"TWF3124HSB","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4655454","brand_name":"TRUARCTIC","model_number":"TWF3124HSW","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4655474","brand_name":"Premium Levella","model_number":"PWMF286HS","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4655494","brand_name":"Premium Levella","model_number":"PWMF280HB","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4655514","brand_name":"Premium Levella","model_number":"PWMF280HT","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4655534","brand_name":"Premium Levella","model_number":"PWMF280HW","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4655554","brand_name":"Premium Levella","model_number":"PWMF287HB","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4656774","brand_name":"LG","model_number":"WT8300C*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4667094","brand_name":"Electrolux","model_number":"ELVW7405AW","annual_energy_use_kwh_year":"189","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4668874","brand_name":"Midea","model_number":"MLTW54M5CHG","annual_energy_use_kwh_year":"214","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4680194","brand_name":"AVIVA","model_number":"ALFW2752W","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4686774","brand_name":"Premium Levella","model_number":"PWMF220VW","annual_energy_use_kwh_year":"110","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4689674","brand_name":"Midea","model_number":"MLFW53S7BBC","annual_energy_use_kwh_year":"117","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4689694","brand_name":"Midea","model_number":"MLFW53S4BBW","annual_energy_use_kwh_year":"117","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4689714","brand_name":"Midea","model_number":"MLFW53S4BBC","annual_energy_use_kwh_year":"117","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4689734","brand_name":"Midea","model_number":"MLHW61T4BBW","annual_energy_use_kwh_year":"117","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4689754","brand_name":"Midea","model_number":"MLHW61T7BCG","annual_energy_use_kwh_year":"117","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4689774","brand_name":"Midea","model_number":"MLHW61T4BCG","annual_energy_use_kwh_year":"117","intended_market":"Residential","markets":"Canada"}
+,{"pd_id":"4700814","brand_name":"LG","model_number":"WC6907H*A","annual_energy_use_kwh_year":"102","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4708734","brand_name":"Hisense","model_number":"WFU54635B*","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"* can be replaced by A~Z, represent the color"}
+,{"pd_id":"4708754","brand_name":"Hisense","model_number":"WFU34633B*","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"* can be replaced by A~Z, represent the color"}
+,{"pd_id":"4708774","brand_name":"Hisense","model_number":"WFU54635B*1","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"* can be replaced by A~Z, represent the color"}
+,{"pd_id":"4708794","brand_name":"Hisense","model_number":"WFU34633BW","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"* can be replaced by A~Z, represent the color"}
+,{"pd_id":"4708814","brand_name":"Hisense","model_number":"WFU54635B*2","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"* can be replaced by A~Z, represent the color"}
+,{"pd_id":"4708834","brand_name":"Hisense","model_number":"WFU34633B*1","annual_energy_use_kwh_year":"75","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"* can be replaced by A~Z, represent the color"}
+,{"pd_id":"4713014","brand_name":"LG","model_number":"WT8700C*","annual_energy_use_kwh_year":"120","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4715674","brand_name":"Crown","model_number":"CRNWM280W00","annual_energy_use_kwh_year":"39","intended_market":"Residential","markets":"United States"}
+,{"pd_id":"4718154","brand_name":"Electrolux","model_number":"ELVW7605AW","annual_energy_use_kwh_year":"198","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4718174","brand_name":"Electrolux","model_number":"ELVW7605AB","annual_energy_use_kwh_year":"198","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4718194","brand_name":"Electrolux","model_number":"ELVW7600AB","annual_energy_use_kwh_year":"198","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4718214","brand_name":"Electrolux","model_number":"ELVW7705AW","annual_energy_use_kwh_year":"198","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4718234","brand_name":"Electrolux","model_number":"ELVW7700AB","annual_energy_use_kwh_year":"198","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4718274","brand_name":"Electrolux","model_number":"ELVW7705AB","annual_energy_use_kwh_year":"198","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4718294","brand_name":"Electrolux","model_number":"ELVW7700AW","annual_energy_use_kwh_year":"198","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4718334","brand_name":"Electrolux","model_number":"ELVW7600AW","annual_energy_use_kwh_year":"198","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4719454","brand_name":"LG","model_number":"WM3455C*","annual_energy_use_kwh_year":"80","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4724654","brand_name":"Splendide","model_number":"WFL2500X","annual_energy_use_kwh_year":"156","intended_market":"Residential","markets":"United States, Canada"}
+,{"pd_id":"4724734","brand_name":"Whirlpool","model_number":"WFW4124VJ","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"H26TNAc50(3B)"}
+,{"pd_id":"4724754","brand_name":"Whirlpool","model_number":"WFW4124VW","annual_energy_use_kwh_year":"90","intended_market":"Residential","markets":"United States, Canada","additional_model_information":"H26TNAc50(3B)"}]

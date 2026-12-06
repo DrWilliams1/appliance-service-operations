@@ -1,0 +1,1744 @@
+{
+  "id" : "q8py-6w3f",
+  "name" : "ENERGY STAR Certified Residential Dishwashers",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "category" : "Active Specifications",
+  "createdAt" : 1681158722,
+  "description" : "Certified models meet all ENERGY STAR requirements as listed in the Version 7.0 ENERGY STAR Program Requirements for Residential Dishwashers that are effective as of July 19, 2023. A detailed listing of key efficiency criteria are available at https://www.energystar.gov/products/appliances/dishwashers/key_product_criteria",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 103574,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 39489221,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1681262384,
+  "publicationGroup" : 19121816,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowIdentifierColumnId" : 574250459,
+  "rowsUpdatedAt" : 1796566347,
+  "rowsUpdatedBy" : "guxy-scz5",
+  "tableId" : 19123514,
+  "totalTimesRated" : 0,
+  "viewCount" : 15542,
+  "viewLastModified" : 1739912213,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1684863859,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 5527686,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1684863859,
+    "targetAudience" : "public",
+    "workflowId" : 2125,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1684863860,
+      "failureCount" : 0,
+      "startedAt" : 1684863859,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "t347-um8k",
+      "displayName" : "RHyde"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 574250459,
+    "name" : "ENERGY STAR Unique ID",
+    "dataTypeName" : "number",
+    "description" : "The ENERGY STAR Unique ID (ESUID) is a string of\nseven numbers EPA assigns to an ENERGY STAR model or set of models with unique\nperformance characteristics. This ESUID is unique to both the model and product\nspecification version and is assigned by EPA upon receipt of certification\ninformation from the certification body. Each row within the product list will\nhave a unique ESUID. Developers may wish to use this ESUID to track information\non certified models in their information systems.\n",
+    "fieldName" : "pd_id",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 146488050,
+    "width" : 160,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "4517983",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3994151",
+        "count" : "1"
+      }, {
+        "item" : "4511248",
+        "count" : "1"
+      }, {
+        "item" : "3398254",
+        "count" : "1"
+      }, {
+        "item" : "2408234",
+        "count" : "1"
+      }, {
+        "item" : "3891906",
+        "count" : "1"
+      }, {
+        "item" : "2587148",
+        "count" : "1"
+      }, {
+        "item" : "2679750",
+        "count" : "1"
+      }, {
+        "item" : "2470895",
+        "count" : "1"
+      }, {
+        "item" : "2581761",
+        "count" : "1"
+      }, {
+        "item" : "2557712",
+        "count" : "1"
+      }, {
+        "item" : "4517368",
+        "count" : "1"
+      }, {
+        "item" : "3417413",
+        "count" : "1"
+      }, {
+        "item" : "2544060",
+        "count" : "1"
+      }, {
+        "item" : "2582001",
+        "count" : "1"
+      }, {
+        "item" : "2408242",
+        "count" : "1"
+      }, {
+        "item" : "2507599",
+        "count" : "1"
+      }, {
+        "item" : "2670379",
+        "count" : "1"
+      }, {
+        "item" : "2583305",
+        "count" : "1"
+      }, {
+        "item" : "4479404",
+        "count" : "1"
+      }, {
+        "item" : "3891993",
+        "count" : "1"
+      } ],
+      "smallest" : "2403644",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 574250460,
+    "name" : "Brand Name",
+    "dataTypeName" : "text",
+    "description" : "An identifier assigned by the manufacturer or private labeler to a product or family/series of products for sales and marketing purposes.\n",
+    "fieldName" : "brand_name",
+    "position" : 2,
+    "rdfProperties" : "",
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488051,
+    "width" : 160,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "Zline",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Miele",
+        "count" : "50"
+      }, {
+        "item" : "Bosch",
+        "count" : "40"
+      }, {
+        "item" : "GE",
+        "count" : "39"
+      }, {
+        "item" : "Summit",
+        "count" : "33"
+      }, {
+        "item" : "LG",
+        "count" : "33"
+      }, {
+        "item" : "Beko",
+        "count" : "25"
+      }, {
+        "item" : "Midea",
+        "count" : "22"
+      }, {
+        "item" : "GE Profile",
+        "count" : "21"
+      }, {
+        "item" : "KOSTCH",
+        "count" : "20"
+      }, {
+        "item" : "Samsung",
+        "count" : "19"
+      }, {
+        "item" : "Kenmore",
+        "count" : "18"
+      }, {
+        "item" : "Frigidaire",
+        "count" : "16"
+      }, {
+        "item" : "Sharp",
+        "count" : "15"
+      }, {
+        "item" : "Asko",
+        "count" : "13"
+      }, {
+        "item" : "KitchenAid",
+        "count" : "13"
+      }, {
+        "item" : "FULGOR MILANO",
+        "count" : "12"
+      }, {
+        "item" : "Danby",
+        "count" : "10"
+      }, {
+        "item" : "SPT",
+        "count" : "10"
+      }, {
+        "item" : "Bertazzoni",
+        "count" : "10"
+      }, {
+        "item" : "Fisher & Paykel",
+        "count" : "10"
+      } ],
+      "smallest" : "AEG",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "rdf" : "",
+      "align" : "left"
+    }
+  }, {
+    "id" : 574250461,
+    "name" : "Model Number",
+    "dataTypeName" : "text",
+    "description" : "A distinguishing, alphanumeric identifier, assigned to a product by the manufacturer or private labeler. The model number may include a wildcard that can be replaced by any letter or digit and still accurately capture what is covered by the model’s ENERGY STAR certification; an asterisk symbol (*) represents a letter, and a number symbol (#) a digit.",
+    "fieldName" : "model_number",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488052,
+    "width" : 244,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "ZDW002SL-11-SV",
+      "null" : "0",
+      "top" : [ {
+        "item" : "DWHD661EFP",
+        "count" : "2"
+      }, {
+        "item" : "SHV41DB3N",
+        "count" : "2"
+      }, {
+        "item" : "HBDW1922",
+        "count" : "2"
+      }, {
+        "item" : "SHP65DM**",
+        "count" : "2"
+      }, {
+        "item" : "DWHD640EFP",
+        "count" : "2"
+      }, {
+        "item" : "SHX78DM**",
+        "count" : "2"
+      }, {
+        "item" : "SHP55DM**",
+        "count" : "2"
+      }, {
+        "item" : "SHX78DC**",
+        "count" : "2"
+      }, {
+        "item" : "DWHD660EFP",
+        "count" : "2"
+      }, {
+        "item" : "SHP65DC**",
+        "count" : "2"
+      }, {
+        "item" : "DW8630",
+        "count" : "1"
+      }, {
+        "item" : "DW185SS",
+        "count" : "1"
+      }, {
+        "item" : "TDW24C7",
+        "count" : "1"
+      }, {
+        "item" : "SD-6501**",
+        "count" : "1"
+      }, {
+        "item" : "DW243BADA",
+        "count" : "1"
+      }, {
+        "item" : "G 7366 SCVi",
+        "count" : "1"
+      }, {
+        "item" : "HBDW3208",
+        "count" : "1"
+      }, {
+        "item" : "DWT 52600 ****",
+        "count" : "1"
+      }, {
+        "item" : "GDPP4515***A",
+        "count" : "1"
+      }, {
+        "item" : "GPT22***L***",
+        "count" : "1"
+      } ],
+      "smallest" : "005.876.23",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 574250462,
+    "name" : "Additional Model Information",
+    "dataTypeName" : "text",
+    "description" : "This column includes for the qualified model or family, family members, additional model names, model numbers and other identifying information associated with a  product or family/series of products for sales and marketing purposes. Other identifying information includes, but is not limited to, SKUs, UPC codes, retail numbers, and/or descriptions of models included/not included in the reported Model Family.",
+    "fieldName" : "additional_model_information",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488053,
+    "width" : 436,
+    "cachedContents" : {
+      "non_null" : "159",
+      "largest" : "UBT410SGV0BB; UBT410SGV0WW; UBT410SSV0SS",
+      "null" : "490",
+      "top" : [ {
+        "item" : "Remark: * could be A-Z, a-z, 0-9, - or blank.",
+        "count" : "14"
+      }, {
+        "item" : "Remark: * could be A-Z, a-z, 0-9, - or blank",
+        "count" : "12"
+      }, {
+        "item" : "* indicates a combination of letters, or numbers, or numbers with letters",
+        "count" : "7"
+      }, {
+        "item" : "* could be A-Z, a-z, 0-9, - or blank.",
+        "count" : "6"
+      }, {
+        "item" : "Remark * could be A-Z, a-z, 0-9, - or blank",
+        "count" : "5"
+      }, {
+        "item" : "* could be A-Z, a-z, 0-9, - or blank",
+        "count" : "5"
+      }, {
+        "item" : "(Remark: * could be A-Z, a-z, 0-9, - or blank.)",
+        "count" : "3"
+      }, {
+        "item" : "Remark * could be A-Z, a-z, 0-9, - or blank.",
+        "count" : "3"
+      }, {
+        "item" : "SHP65DP**",
+        "count" : "2"
+      }, {
+        "item" : "SHV41DB**",
+        "count" : "2"
+      }, {
+        "item" : "* denotes cosmetic differences. * could be A-Z, a-z, 0-9, - or blank",
+        "count" : "2"
+      }, {
+        "item" : "Symbol ** denotes cosmetic differences, * could be A-Z, a-z, 0-9, - or blank.",
+        "count" : "2"
+      }, {
+        "item" : "CDBEH351UB; CDBEH351US; CDBEH351UW",
+        "count" : "1"
+      }, {
+        "item" : "* can be A-Z, a-z, 0-9, - or blank.",
+        "count" : "1"
+      }, {
+        "item" : "14672; 14675; 14679",
+        "count" : "1"
+      }, {
+        "item" : "BDDDT49340X,BDDDT49340X; BDDDT49340XIH,BDDDT49340XIH",
+        "count" : "1"
+      }, {
+        "item" : "BDDDT48340EXIH; BDDDT48340X; BDDDT48340XIH",
+        "count" : "1"
+      }, {
+        "item" : "14642; 14645; 14649",
+        "count" : "1"
+      }, {
+        "item" : "14602; 14605; 14609",
+        "count" : "1"
+      }, {
+        "item" : "ADFS2524RB; ADFS2524RS; ADFS2524RW; ADFS2524RZ",
+        "count" : "1"
+      } ],
+      "smallest" : "14582; 14585; 14589",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 574250463,
+    "name" : "UPC",
+    "dataTypeName" : "text",
+    "description" : "UPC codes provided by partners for ENERGY STAR certified products. The brand, model name and model number continue to serve as the identifiers used to establish certification. The UPC code data below is intended to aid in identification of ENERGY STAR models. UPC code data is not provided for all certified models.",
+    "fieldName" : "upc",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488054,
+    "cachedContents" : {
+      "non_null" : "552",
+      "largest" : "90591017",
+      "null" : "97",
+      "top" : [ {
+        "item" : "067638004633",
+        "count" : "2"
+      }, {
+        "item" : "825225975700",
+        "count" : "2"
+      }, {
+        "item" : "825225971498;825225971832;825225972189",
+        "count" : "2"
+      }, {
+        "item" : "825225973225;825225975717;825225975724;825225975830;825225975847",
+        "count" : "2"
+      }, {
+        "item" : "825225971504;825225971849;825225972174",
+        "count" : "2"
+      }, {
+        "item" : "084691848325;084691848332;084691848349",
+        "count" : "2"
+      }, {
+        "item" : "825225982043",
+        "count" : "2"
+      }, {
+        "item" : "8690842556258",
+        "count" : "2"
+      }, {
+        "item" : "825225982036",
+        "count" : "2"
+      }, {
+        "item" : "887276772882;887276772899",
+        "count" : "2"
+      }, {
+        "item" : "825225981978",
+        "count" : "2"
+      }, {
+        "item" : "012505116612",
+        "count" : "2"
+      }, {
+        "item" : "825225975892;825225975908;825225975915;825225980636",
+        "count" : "2"
+      }, {
+        "item" : "825225974086",
+        "count" : "2"
+      }, {
+        "item" : "825225971511;825225971528;825225972181",
+        "count" : "2"
+      }, {
+        "item" : "084691848356;084691848363;084691848455",
+        "count" : "2"
+      }, {
+        "item" : "4002516514282",
+        "count" : "1"
+      }, {
+        "item" : "818502001094",
+        "count" : "1"
+      }, {
+        "item" : "8690842519765",
+        "count" : "1"
+      }, {
+        "item" : "810040944000",
+        "count" : "1"
+      } ],
+      "smallest" : "00587623",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250464,
+    "name" : "Type",
+    "dataTypeName" : "text",
+    "description" : "Type refers to whether the product is considered a standard-sized dishwasher or a compact-sized dishwasher. Standard-sized models can fit at least eight place settings and six serving pieces. Products that cannot fit those amounts are considered compact-sized models.",
+    "fieldName" : "type",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488055,
+    "width" : 148,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "Standard",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Standard",
+        "count" : "618"
+      }, {
+        "item" : "Compact",
+        "count" : "31"
+      } ],
+      "smallest" : "Compact",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 574250465,
+    "name" : "Width (inches)",
+    "dataTypeName" : "number",
+    "description" : "Product width.",
+    "fieldName" : "width_inches",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 146488942,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "59.8",
+      "null" : "0",
+      "top" : [ {
+        "item" : "23.9",
+        "count" : "127"
+      }, {
+        "item" : "23.6",
+        "count" : "121"
+      }, {
+        "item" : "23.8",
+        "count" : "81"
+      }, {
+        "item" : "24",
+        "count" : "79"
+      }, {
+        "item" : "23.5",
+        "count" : "67"
+      }, {
+        "item" : "17.6",
+        "count" : "52"
+      }, {
+        "item" : "59.8",
+        "count" : "38"
+      }, {
+        "item" : "23.7",
+        "count" : "32"
+      }, {
+        "item" : "21.7",
+        "count" : "17"
+      }, {
+        "item" : "18",
+        "count" : "7"
+      }, {
+        "item" : "17.7",
+        "count" : "5"
+      }, {
+        "item" : "44.8",
+        "count" : "4"
+      }, {
+        "item" : "17",
+        "count" : "3"
+      }, {
+        "item" : "17.8",
+        "count" : "3"
+      }, {
+        "item" : "23",
+        "count" : "3"
+      }, {
+        "item" : "32.3",
+        "count" : "2"
+      }, {
+        "item" : "33.9",
+        "count" : "2"
+      }, {
+        "item" : "10.3",
+        "count" : "1"
+      }, {
+        "item" : "24.5",
+        "count" : "1"
+      }, {
+        "item" : "10.1",
+        "count" : "1"
+      } ],
+      "smallest" : "10.1",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250466,
+    "name" : "Depth (inches)",
+    "dataTypeName" : "number",
+    "description" : "Product depth when the door is shut and not including the handle.",
+    "fieldName" : "depth_inches",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 146488941,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "57",
+      "null" : "0",
+      "top" : [ {
+        "item" : "22.6",
+        "count" : "77"
+      }, {
+        "item" : "21.8",
+        "count" : "64"
+      }, {
+        "item" : "24.5",
+        "count" : "57"
+      }, {
+        "item" : "24.6",
+        "count" : "55"
+      }, {
+        "item" : "22.4",
+        "count" : "53"
+      }, {
+        "item" : "24",
+        "count" : "53"
+      }, {
+        "item" : "34",
+        "count" : "37"
+      }, {
+        "item" : "21.7",
+        "count" : "33"
+      }, {
+        "item" : "57",
+        "count" : "30"
+      }, {
+        "item" : "25",
+        "count" : "24"
+      }, {
+        "item" : "24.3",
+        "count" : "19"
+      }, {
+        "item" : "22.7",
+        "count" : "18"
+      }, {
+        "item" : "19.7",
+        "count" : "17"
+      }, {
+        "item" : "23.6",
+        "count" : "12"
+      }, {
+        "item" : "55",
+        "count" : "12"
+      }, {
+        "item" : "22.5",
+        "count" : "11"
+      }, {
+        "item" : "23.7",
+        "count" : "7"
+      }, {
+        "item" : "23.8",
+        "count" : "6"
+      }, {
+        "item" : "21.9",
+        "count" : "6"
+      }, {
+        "item" : "22.2",
+        "count" : "6"
+      } ],
+      "smallest" : "12.5",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250467,
+    "name" : "Capacity - Maximum Number of Place Settings",
+    "dataTypeName" : "number",
+    "description" : "The maximum number of place settings as recommended by the manufacturer.",
+    "fieldName" : "capacity_maximum_number_of_place_settings",
+    "position" : 9,
+    "renderTypeName" : "number",
+    "tableColumnId" : 146488940,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "18",
+      "null" : "0",
+      "top" : [ {
+        "item" : "12",
+        "count" : "146"
+      }, {
+        "item" : "15",
+        "count" : "131"
+      }, {
+        "item" : "16",
+        "count" : "125"
+      }, {
+        "item" : "8",
+        "count" : "74"
+      }, {
+        "item" : "14",
+        "count" : "61"
+      }, {
+        "item" : "10",
+        "count" : "52"
+      }, {
+        "item" : "13",
+        "count" : "21"
+      }, {
+        "item" : "6",
+        "count" : "17"
+      }, {
+        "item" : "7",
+        "count" : "10"
+      }, {
+        "item" : "17",
+        "count" : "6"
+      }, {
+        "item" : "4",
+        "count" : "3"
+      }, {
+        "item" : "18",
+        "count" : "2"
+      }, {
+        "item" : "2",
+        "count" : "1"
+      } ],
+      "smallest" : "2",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250468,
+    "name" : "Soil-Sensing Capability",
+    "dataTypeName" : "text",
+    "description" : "A soil-sensing dishwasher  means a dishwasher that has the ability to adjust any energy-consuming aspect of the normal cycle based on the soil load of the dishes.",
+    "fieldName" : "soil_sensing_capability",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488938,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Yes",
+        "count" : "599"
+      }, {
+        "item" : "No",
+        "count" : "50"
+      } ],
+      "smallest" : "No",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250469,
+    "name" : "Tub Material",
+    "dataTypeName" : "text",
+    "description" : "Tub material(s) could be stainless steel, plastic, hybrid, or other.",
+    "fieldName" : "tub_material",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488936,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "Stainless Steel",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Stainless Steel",
+        "count" : "550"
+      }, {
+        "item" : "Hybrid (Plastic & Steel)",
+        "count" : "63"
+      }, {
+        "item" : "Plastic",
+        "count" : "36"
+      } ],
+      "smallest" : "Hybrid (Plastic & Steel)",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250470,
+    "name" : "Drying Method",
+    "dataTypeName" : "text",
+    "description" : "Drying method(s) applicable to the dishwasher may include air dry, condensation dry, fan-assisted dry, heated dry, mineral dry, and/or automatic door release.",
+    "fieldName" : "drying_method",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488935,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "Turbo Drying",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Heated Dry",
+        "count" : "183"
+      }, {
+        "item" : "Fan-Assisted Dry",
+        "count" : "123"
+      }, {
+        "item" : "Condensation Dry",
+        "count" : "112"
+      }, {
+        "item" : "Automatic Door Release",
+        "count" : "97"
+      }, {
+        "item" : "Air Dry",
+        "count" : "43"
+      }, {
+        "item" : "Automatic Door Release,Condensation Dry,Fan-Assisted Dry",
+        "count" : "41"
+      }, {
+        "item" : "Mineral Dry",
+        "count" : "23"
+      }, {
+        "item" : "Automatic Door Release,Heated Dry",
+        "count" : "13"
+      }, {
+        "item" : "Automatic Door Release,Fan-Assisted Dry,Heated Dry",
+        "count" : "5"
+      }, {
+        "item" : "Turbo Drying",
+        "count" : "4"
+      }, {
+        "item" : "Fan-Assisted Dry,Heated Dry",
+        "count" : "2"
+      }, {
+        "item" : "Condensation Dry,Mineral Dry",
+        "count" : "1"
+      }, {
+        "item" : "Automatic Door Release,Air Dry",
+        "count" : "1"
+      }, {
+        "item" : "None",
+        "count" : "1"
+      } ],
+      "smallest" : "Air Dry",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250471,
+    "name" : "Additional Product Features",
+    "dataTypeName" : "text",
+    "description" : "Features applicable to the dishwasher may include hard food filter, self-cleaning filter, cycle status lights, 3rd rack, top controls, and/or front controls.",
+    "fieldName" : "additional_product_features",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488939,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "Top Controls,Third Rack,Storm Wash",
+      "null" : "0",
+      "top" : [ {
+        "item" : "None",
+        "count" : "158"
+      }, {
+        "item" : "Top Controls",
+        "count" : "149"
+      }, {
+        "item" : "Top Controls,Cycle Status Lights,Third Rack",
+        "count" : "71"
+      }, {
+        "item" : "Front Controls",
+        "count" : "40"
+      }, {
+        "item" : "Cycle Status Lights,Third Rack",
+        "count" : "35"
+      }, {
+        "item" : "Top Controls,Third Rack",
+        "count" : "29"
+      }, {
+        "item" : "Top Controls,Cycle Status Lights,Hard Food Filter,Third Rack",
+        "count" : "21"
+      }, {
+        "item" : "Top Controls,Hard Food Filter,Cycle Status Lights,Third Rack",
+        "count" : "20"
+      }, {
+        "item" : "Hard Food Filter",
+        "count" : "14"
+      }, {
+        "item" : "Front Controls,Cycle Status Lights,Third Rack",
+        "count" : "14"
+      }, {
+        "item" : "Top Controls,Hard Food Filter,Cycle Status Lights",
+        "count" : "12"
+      }, {
+        "item" : "Self-Cleaning Filter",
+        "count" : "12"
+      }, {
+        "item" : "Third Rack",
+        "count" : "10"
+      }, {
+        "item" : "Top Controls,Self-Cleaning Filter,Third Rack",
+        "count" : "8"
+      }, {
+        "item" : "Top Controls,Cycle Status Lights,Third Rack,Pocket Handle",
+        "count" : "5"
+      }, {
+        "item" : "Front Controls,Hard Food Filter,Cycle Status Lights",
+        "count" : "5"
+      }, {
+        "item" : "Front Controls,Third Rack",
+        "count" : "5"
+      }, {
+        "item" : "Top Controls,Cycle Status Lights,Third Rack,Towel Bar",
+        "count" : "3"
+      }, {
+        "item" : "Front Controls,Hard Food Filter",
+        "count" : "3"
+      }, {
+        "item" : "Top Controls,Cycle Status Lights,Third Rack,Bar Handle",
+        "count" : "3"
+      } ],
+      "smallest" : "Cycle Status Lights",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250472,
+    "name" : "Annual Energy Use (kWh/yr)",
+    "dataTypeName" : "number",
+    "description" : "This is the estimated annual energy use of the dishwasher under typical conditions, including the machine energy used by the dishwasher during a dishwashing cycle, any additional energy used by a water heater to heat the water, and the energy used by the dishwasher while in standby mode. It is based on an annual usage of 215 loads per year, or around 4 per week, as referenced by the U.S. Department of Energy test procedure, Code of Federal Regulations, Title 10, Section 430, Subpart B, Appendix C. Actual energy consumption will vary depending on your usage patterns, including how often you run the dishwasher and what cycle you select.",
+    "fieldName" : "annual_energy_use_kwh_year",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 146488056,
+    "width" : 436,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "240",
+      "null" : "0",
+      "top" : [ {
+        "item" : "240",
+        "count" : "295"
+      }, {
+        "item" : "234",
+        "count" : "105"
+      }, {
+        "item" : "239",
+        "count" : "60"
+      }, {
+        "item" : "230",
+        "count" : "42"
+      }, {
+        "item" : "220",
+        "count" : "26"
+      }, {
+        "item" : "238",
+        "count" : "25"
+      }, {
+        "item" : "225",
+        "count" : "24"
+      }, {
+        "item" : "155",
+        "count" : "22"
+      }, {
+        "item" : "210",
+        "count" : "20"
+      }, {
+        "item" : "134",
+        "count" : "6"
+      }, {
+        "item" : "229",
+        "count" : "5"
+      }, {
+        "item" : "213",
+        "count" : "3"
+      }, {
+        "item" : "205",
+        "count" : "2"
+      }, {
+        "item" : "202",
+        "count" : "2"
+      }, {
+        "item" : "224",
+        "count" : "2"
+      }, {
+        "item" : "114",
+        "count" : "2"
+      }, {
+        "item" : "221",
+        "count" : "2"
+      }, {
+        "item" : "215",
+        "count" : "1"
+      }, {
+        "item" : "231",
+        "count" : "1"
+      }, {
+        "item" : "235",
+        "count" : "1"
+      } ],
+      "smallest" : "80",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 574250473,
+    "name" : "US Federal Standard (kWh/yr)",
+    "dataTypeName" : "number",
+    "description" : "The mandatory energy standards for residential dishwashers, established by DOE rulemaking activities and U.S. federal laws.",
+    "fieldName" : "us_federal_standard_kwh_year",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 146488057,
+    "width" : 424,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "307",
+      "null" : "0",
+      "top" : [ {
+        "item" : "307",
+        "count" : "618"
+      }, {
+        "item" : "222",
+        "count" : "31"
+      } ],
+      "smallest" : "222",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 574250474,
+    "name" : "% Better than US Federal Standard (kWh/yr)",
+    "dataTypeName" : "number",
+    "description" : "How much less energy the unit uses per year relative to the U.S. Federal standard, expressed as a percent.\n",
+    "fieldName" : "better_than_us_federal_standard_kwh_year",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 146488058,
+    "width" : 592,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "64",
+      "null" : "0",
+      "top" : [ {
+        "item" : "22",
+        "count" : "380"
+      }, {
+        "item" : "24",
+        "count" : "105"
+      }, {
+        "item" : "25",
+        "count" : "48"
+      }, {
+        "item" : "28",
+        "count" : "28"
+      }, {
+        "item" : "27",
+        "count" : "26"
+      }, {
+        "item" : "30",
+        "count" : "23"
+      }, {
+        "item" : "32",
+        "count" : "20"
+      }, {
+        "item" : "40",
+        "count" : "6"
+      }, {
+        "item" : "31",
+        "count" : "3"
+      }, {
+        "item" : "33",
+        "count" : "2"
+      }, {
+        "item" : "34",
+        "count" : "2"
+      }, {
+        "item" : "49",
+        "count" : "2"
+      }, {
+        "item" : "64",
+        "count" : "1"
+      }, {
+        "item" : "35",
+        "count" : "1"
+      }, {
+        "item" : "29",
+        "count" : "1"
+      }, {
+        "item" : "23",
+        "count" : "1"
+      } ],
+      "smallest" : "22",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 574250475,
+    "name" : "Water Use (gallons/cycle)",
+    "dataTypeName" : "number",
+    "description" : "This is the estimated per cycle water use of the dishwasher under typical conditions, expressed as the number of gallons of water delivered to the machine during one cycle, as measured by the U.S. Department of Energy (DOE) test procedure, Code of Federal Regulations, Title 10, Subpart B, Section 430, Appendix C. Actual water consumption will vary depending on the settings chosen.",
+    "fieldName" : "water_use_gallons_cycle",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 146488060,
+    "width" : 400,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "3.20",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3.20",
+        "count" : "378"
+      }, {
+        "item" : "3.00",
+        "count" : "73"
+      }, {
+        "item" : "3.10",
+        "count" : "52"
+      }, {
+        "item" : "2.90",
+        "count" : "43"
+      }, {
+        "item" : "2.00",
+        "count" : "22"
+      }, {
+        "item" : "2.45",
+        "count" : "12"
+      }, {
+        "item" : "2.66",
+        "count" : "12"
+      }, {
+        "item" : "2.37",
+        "count" : "9"
+      }, {
+        "item" : "2.30",
+        "count" : "8"
+      }, {
+        "item" : "2.35",
+        "count" : "8"
+      }, {
+        "item" : "2.36",
+        "count" : "7"
+      }, {
+        "item" : "1.90",
+        "count" : "6"
+      }, {
+        "item" : "3.02",
+        "count" : "4"
+      }, {
+        "item" : "2.40",
+        "count" : "4"
+      }, {
+        "item" : "3.18",
+        "count" : "3"
+      }, {
+        "item" : "1.59",
+        "count" : "2"
+      }, {
+        "item" : "2.60",
+        "count" : "2"
+      }, {
+        "item" : "2.59",
+        "count" : "2"
+      }, {
+        "item" : "1.00",
+        "count" : "1"
+      }, {
+        "item" : "2.57",
+        "count" : "1"
+      } ],
+      "smallest" : "1.00",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 574250476,
+    "name" : "US Federal Standard (gallons/cycle)",
+    "dataTypeName" : "number",
+    "description" : "The mandatory water efficiency standards for residential dishwashers, established by DOE rulemaking activities and U.S. federal laws.",
+    "fieldName" : "us_federal_standard_gallons_cycle",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 146488061,
+    "width" : 269,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "5",
+      "null" : "0",
+      "top" : [ {
+        "item" : "5",
+        "count" : "618"
+      }, {
+        "item" : "3.5",
+        "count" : "31"
+      } ],
+      "smallest" : "3.5",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 574250477,
+    "name" : "% Better than US Federal Standard (gallons/cycle)",
+    "dataTypeName" : "number",
+    "description" : "How much less water the unit uses per cycle relative to the U.S. Federal standard, expressed as a percent.",
+    "fieldName" : "better_than_us_federal_standard_gallons_cycle",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 146488062,
+    "width" : 362,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "71",
+      "null" : "0",
+      "top" : [ {
+        "item" : "36",
+        "count" : "381"
+      }, {
+        "item" : "40",
+        "count" : "77"
+      }, {
+        "item" : "38",
+        "count" : "52"
+      }, {
+        "item" : "42",
+        "count" : "43"
+      }, {
+        "item" : "53",
+        "count" : "24"
+      }, {
+        "item" : "43",
+        "count" : "22"
+      }, {
+        "item" : "47",
+        "count" : "12"
+      }, {
+        "item" : "51",
+        "count" : "12"
+      }, {
+        "item" : "54",
+        "count" : "8"
+      }, {
+        "item" : "46",
+        "count" : "6"
+      }, {
+        "item" : "52",
+        "count" : "4"
+      }, {
+        "item" : "48",
+        "count" : "4"
+      }, {
+        "item" : "55",
+        "count" : "2"
+      }, {
+        "item" : "49",
+        "count" : "1"
+      }, {
+        "item" : "71",
+        "count" : "1"
+      } ],
+      "smallest" : "36",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 574250478,
+    "name" : "Connected Capable",
+    "dataTypeName" : "text",
+    "description" : "Indicates whether the model meets optional connected criteria as defined in the specification, which may include functions helpful to the electrical grid (standardized signals and responses to manage energy use) and those helpful to consumers, such as scheduling and energy reporting.",
+    "fieldName" : "connected_capable",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488063,
+    "width" : 250,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "636"
+      }, {
+        "item" : "Yes",
+        "count" : "13"
+      } ],
+      "smallest" : "No",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 574250479,
+    "name" : "Connects Using",
+    "dataTypeName" : "text",
+    "description" : "Provides guidance about what you need in your home to enable connected capabilities like smart phone control, e.g. ‘WiFi’ or Zigbee.",
+    "fieldName" : "connects_using",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488064,
+    "width" : 184,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "649",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250480,
+    "name" : "Communication Hardware Architecture",
+    "dataTypeName" : "text",
+    "description" : "The Hardware Architecture describes the type of module/device within or external to the system needed for connection.",
+    "fieldName" : "communication_hardware_architecture",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146508093,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "649",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250481,
+    "name" : "DR Protocol",
+    "dataTypeName" : "text",
+    "description" : "Indicates which standardized protocol is used to send load management messages to the unit.",
+    "fieldName" : "dr_protocol",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488065,
+    "width" : 336,
+    "cachedContents" : {
+      "non_null" : "10",
+      "largest" : "Wifi Communication",
+      "null" : "639",
+      "top" : [ {
+        "item" : "Wifi",
+        "count" : "4"
+      }, {
+        "item" : "Wifi Communication",
+        "count" : "3"
+      }, {
+        "item" : "Wifi,Application",
+        "count" : "2"
+      }, {
+        "item" : "wifi",
+        "count" : "1"
+      } ],
+      "smallest" : "wifi",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : { }
+  }, {
+    "id" : 574250482,
+    "name" : "Direct on-premises Open-standard Based Interconnection",
+    "dataTypeName" : "text",
+    "description" : "Connected appliances may or may not enable open-standards connectivity in the home. Consider the following illustrative examples: \"Yes\" An appliance that can directly communicate using Wi-Fi and OpenADR, or wired Ethernet and SEP 2.x; \"No\" An appliance that uses proprietary communications to/from the cloud, and is capable of supporting open-standards communications only in the cloud.",
+    "fieldName" : "direct_on_premises_open_standard_based_interconnection",
+    "position" : 24,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488066,
+    "width" : 404,
+    "cachedContents" : {
+      "non_null" : "0",
+      "null" : "649",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  }, {
+    "id" : 574250483,
+    "name" : "Date Available On Market",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date that the model is available for purchase.\n",
+    "fieldName" : "date_available_on_market",
+    "position" : 25,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 146488067,
+    "width" : 388,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "2025-12-17T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2023-04-01T00:00:00.000",
+        "count" : "28"
+      }, {
+        "item" : "2024-01-01T00:00:00.000",
+        "count" : "23"
+      }, {
+        "item" : "2023-02-27T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2024-05-01T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2024-12-31T00:00:00.000",
+        "count" : "20"
+      }, {
+        "item" : "2023-12-01T00:00:00.000",
+        "count" : "19"
+      }, {
+        "item" : "2023-09-01T00:00:00.000",
+        "count" : "19"
+      }, {
+        "item" : "2024-02-16T00:00:00.000",
+        "count" : "16"
+      }, {
+        "item" : "2023-06-01T00:00:00.000",
+        "count" : "15"
+      }, {
+        "item" : "2023-05-18T00:00:00.000",
+        "count" : "14"
+      }, {
+        "item" : "2020-04-01T00:00:00.000",
+        "count" : "13"
+      }, {
+        "item" : "2017-11-15T00:00:00.000",
+        "count" : "13"
+      }, {
+        "item" : "2021-02-01T00:00:00.000",
+        "count" : "13"
+      }, {
+        "item" : "2023-02-01T00:00:00.000",
+        "count" : "13"
+      }, {
+        "item" : "2025-07-19T00:00:00.000",
+        "count" : "12"
+      }, {
+        "item" : "2025-11-01T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2023-03-01T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2023-08-15T00:00:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2024-03-01T00:00:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2024-04-01T00:00:00.000",
+        "count" : "9"
+      } ],
+      "smallest" : "2016-12-18T00:00:00.000",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "left"
+    }
+  }, {
+    "id" : 574250484,
+    "name" : " Date Certified",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date on which the product was confirmed to meet the ENERGY STAR specification.\n",
+    "fieldName" : "date_certified",
+    "position" : 26,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 146488068,
+    "width" : 293,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "2025-12-10T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2023-07-18T00:00:00.000",
+        "count" : "36"
+      }, {
+        "item" : "2023-10-03T00:00:00.000",
+        "count" : "32"
+      }, {
+        "item" : "2023-06-15T00:00:00.000",
+        "count" : "32"
+      }, {
+        "item" : "2023-02-16T00:00:00.000",
+        "count" : "22"
+      }, {
+        "item" : "2024-12-31T00:00:00.000",
+        "count" : "20"
+      }, {
+        "item" : "2023-10-10T00:00:00.000",
+        "count" : "18"
+      }, {
+        "item" : "2023-04-14T00:00:00.000",
+        "count" : "17"
+      }, {
+        "item" : "2024-02-15T00:00:00.000",
+        "count" : "16"
+      }, {
+        "item" : "2023-07-19T00:00:00.000",
+        "count" : "13"
+      }, {
+        "item" : "2023-05-16T00:00:00.000",
+        "count" : "12"
+      }, {
+        "item" : "2023-08-23T00:00:00.000",
+        "count" : "12"
+      }, {
+        "item" : "2025-07-21T00:00:00.000",
+        "count" : "12"
+      }, {
+        "item" : "2022-10-21T00:00:00.000",
+        "count" : "11"
+      }, {
+        "item" : "2023-04-11T00:00:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2023-04-27T00:00:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2024-02-12T00:00:00.000",
+        "count" : "10"
+      }, {
+        "item" : "2023-12-15T00:00:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2023-06-13T00:00:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2023-02-03T00:00:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2023-05-03T00:00:00.000",
+        "count" : "8"
+      } ],
+      "smallest" : "2022-10-21T00:00:00.000",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "left"
+    }
+  }, {
+    "id" : 574250485,
+    "name" : "Markets",
+    "dataTypeName" : "text",
+    "description" : "Includes products sold in the U.S. and/or Canada and other ENERGY STAR partner countries.",
+    "fieldName" : "markets",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488069,
+    "width" : 121,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "United States, Canada",
+      "null" : "0",
+      "top" : [ {
+        "item" : "United States, Canada",
+        "count" : "543"
+      }, {
+        "item" : "United States",
+        "count" : "72"
+      }, {
+        "item" : "Canada",
+        "count" : "34"
+      } ],
+      "smallest" : "Canada",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 574250486,
+    "name" : "CB Model Identifier",
+    "dataTypeName" : "text",
+    "description" : "A unique string of characters assigned by certification\nbodies (CBs) to identify a model or set of models with the same performance\ncharacteristics. This identifier should remain the same for a model even if it\nis recertified to a new version of an ENERGY STAR specification. This string of\ncharacters is determined by CBs and is not the ENERGY STAR Unique ID assigned\nby EPA.\n",
+    "fieldName" : "energy_star_model_identifier",
+    "position" : 28,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488070,
+    "width" : 314,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "ES_92282_LDW24WA_041120211516998_6134143",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ES_1021080_GDSH4735**_060920251700525_1419373",
+        "count" : "1"
+      }, {
+        "item" : "ES_1142511_FDWBI8011-24_120120250203432_8068836",
+        "count" : "1"
+      }, {
+        "item" : "ES_1062598_CDW7TCM*_081320240219344_3261182",
+        "count" : "1"
+      }, {
+        "item" : "ES_1036108_DDS25842***_06112019181450_6890212",
+        "count" : "1"
+      }, {
+        "item" : "ES_92282_LDW18NTA_100220231710352_7175937",
+        "count" : "1"
+      }, {
+        "item" : "ES_31649_SGX78C55UC_07242023133525_7466699",
+        "count" : "1"
+      }, {
+        "item" : "ES_1132323_HDS24SS_051620230534869_4705203",
+        "count" : "1"
+      }, {
+        "item" : "ES_40188_BBT 2440_082220220240688_8903470",
+        "count" : "1"
+      }, {
+        "item" : "ES_0031629_G 7966 SCVi_06152023121128_80173476",
+        "count" : "1"
+      }, {
+        "item" : "ES_1141774_NP-6F1FFHCA_02062024102512_80199320",
+        "count" : "1"
+      }, {
+        "item" : "ES_1145034_ENB5322HE**_122820230705627_1322568",
+        "count" : "1"
+      }, {
+        "item" : "ES_1133661_DW24T3IPV_071720231431922_1398888",
+        "count" : "1"
+      }, {
+        "item" : "ES_1023593_DW80CG4021**_051620230349124_2844214",
+        "count" : "1"
+      }, {
+        "item" : "ES_92257_DWT18V3S_012820251939333_4885484",
+        "count" : "1"
+      }, {
+        "item" : "ES_1030337_MDT24P5A**_06132023022817_3603480",
+        "count" : "1"
+      }, {
+        "item" : "ES_1136869_F6DWT24SS2_06042019210302_2182192",
+        "count" : "1"
+      }, {
+        "item" : "ES_22856_KDTF324PPA_080920231956492_8763627",
+        "count" : "1"
+      }, {
+        "item" : "ES_1150089_WQP14-W652S_072920240106475_6721709",
+        "count" : "1"
+      }, {
+        "item" : "ES_15649_1462#_082120230217729_4939869",
+        "count" : "1"
+      }, {
+        "item" : "ES_1152389_ZDW002GY-11-HM_072120250910693_9686213",
+        "count" : "1"
+      } ],
+      "smallest" : "ES_0031629_G 5006 SCU_06152023121128_80173476",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 574250487,
+    "name" : "Meets ENERGY STAR Most Efficient 2025 Criteria",
+    "dataTypeName" : "text",
+    "description" : "Indicates models meeting the Most Efficient criteria. The ENERGY STAR Most Efficient criteria recognizes the most efficient products among those that qualify for the ENERGY STAR. These exceptional products represent the leading edge in energy efficient products this year. For more information, please visit www.energystar.gov/mostefficient",
+    "fieldName" : "meets_most_efficient_criteria",
+    "position" : 29,
+    "renderTypeName" : "text",
+    "tableColumnId" : 146488071,
+    "width" : 349,
+    "cachedContents" : {
+      "non_null" : "649",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "565"
+      }, {
+        "item" : "Yes",
+        "count" : "84"
+      } ],
+      "smallest" : "No",
+      "count" : "649",
+      "cardinality" : "649"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain"
+  },
+  "metadata" : {
+    "rdfSubject" : "0",
+    "rdfClass" : "",
+    "custom_fields" : {
+      "Common Core" : {
+        "Contact Email" : "certification@energystar.gov",
+        "Contact Name" : "EPA ENERGY STAR program",
+        "License" : "https://edg.epa.gov/EPA_Data_License.html",
+        "Program Code" : "020:033",
+        "Publisher" : "U.S. Environmental Protection Agency",
+        "Bureau Code" : "020:00"
+      }
+    },
+    "rowIdentifier" : 574250459,
+    "rowLabel" : "Row",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "guxy-scz5",
+    "displayName" : "ESddas",
+    "screenName" : "ESddas",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "guxy-scz5",
+    "displayName" : "ESddas",
+    "screenName" : "ESddas",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "residential dishwashers", "dishwashers" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

@@ -1,0 +1,2181 @@
+{
+  "id" : "bghd-e2wd",
+  "name" : "ENERGY STAR Certified Residential Clothes Washers",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "category" : "Active Specifications",
+  "createdAt" : 1422895548,
+  "description" : "Certified models meet all ENERGY STAR requirements as listed in the Version 8.0 and Version 8.1 ENERGY STAR Program Requirements for Clothes Washers that are effective as of February 5, 2018. A detailed listing of key efficiency criteria are available at https://www.energystar.gov/products/appliances/clothes_washers/key_product_criteria",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 838677,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 37281724,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1623071472,
+  "publicationGroup" : 2184405,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowIdentifierColumnId" : 541972225,
+  "rowsUpdatedAt" : 1796566906,
+  "rowsUpdatedBy" : "guxy-scz5",
+  "tableId" : 18340676,
+  "totalTimesRated" : 0,
+  "viewCount" : 99612,
+  "viewLastModified" : 1739912065,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1517786444,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 3696184,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1517786444,
+    "targetAudience" : "public",
+    "workflowId" : 2125,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "guxy-scz5",
+      "displayName" : "ESddas"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 541972225,
+    "name" : "ENERGY STAR Unique ID",
+    "dataTypeName" : "number",
+    "description" : "The ENERGY STAR Unique ID (ESUID) is a string of\nseven numbers EPA assigns to an ENERGY STAR model or set of models with unique\nperformance characteristics. This ESUID is unique to both the model and product\nspecification version and is assigned by EPA upon receipt of certification\ninformation from the certification body. Each row within the product list will\nhave a unique ESUID. Developers may wish to use this ESUID to track information\non certified models in their information systems.\n",
+    "fieldName" : "pd_id",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 24372582,
+    "width" : 113,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "4724754",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2403283",
+        "count" : "1"
+      }, {
+        "item" : "2668214",
+        "count" : "1"
+      }, {
+        "item" : "4655494",
+        "count" : "1"
+      }, {
+        "item" : "4510526",
+        "count" : "1"
+      }, {
+        "item" : "2683756",
+        "count" : "1"
+      }, {
+        "item" : "2403177",
+        "count" : "1"
+      }, {
+        "item" : "3354413",
+        "count" : "1"
+      }, {
+        "item" : "3705407",
+        "count" : "1"
+      }, {
+        "item" : "3942870",
+        "count" : "1"
+      }, {
+        "item" : "4708834",
+        "count" : "1"
+      }, {
+        "item" : "3942864",
+        "count" : "1"
+      }, {
+        "item" : "2382907",
+        "count" : "1"
+      }, {
+        "item" : "2788551",
+        "count" : "1"
+      }, {
+        "item" : "2331685",
+        "count" : "1"
+      }, {
+        "item" : "2405711",
+        "count" : "1"
+      }, {
+        "item" : "2383890",
+        "count" : "1"
+      }, {
+        "item" : "2320408",
+        "count" : "1"
+      }, {
+        "item" : "4517313",
+        "count" : "1"
+      }, {
+        "item" : "2378412",
+        "count" : "1"
+      }, {
+        "item" : "2310495",
+        "count" : "1"
+      } ],
+      "smallest" : "2300603",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972226,
+    "name" : "Brand Name",
+    "dataTypeName" : "text",
+    "description" : "An identifier assigned by the manufacturer or private labeler to a product or family/series of products for sales and marketing purposes.",
+    "fieldName" : "brand_name",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372583,
+    "width" : 220,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "Whirlpool",
+      "null" : "0",
+      "top" : [ {
+        "item" : "LG",
+        "count" : "96"
+      }, {
+        "item" : "Samsung",
+        "count" : "66"
+      }, {
+        "item" : "GE",
+        "count" : "39"
+      }, {
+        "item" : "Midea",
+        "count" : "38"
+      }, {
+        "item" : "Whirlpool",
+        "count" : "27"
+      }, {
+        "item" : "Electrolux",
+        "count" : "23"
+      }, {
+        "item" : "GE Profile",
+        "count" : "16"
+      }, {
+        "item" : "Maytag",
+        "count" : "12"
+      }, {
+        "item" : "Summit",
+        "count" : "11"
+      }, {
+        "item" : "Miele",
+        "count" : "9"
+      }, {
+        "item" : "Hisense",
+        "count" : "9"
+      }, {
+        "item" : "Premium Levella",
+        "count" : "6"
+      }, {
+        "item" : "TRUARCTIC",
+        "count" : "4"
+      }, {
+        "item" : "FINLUX",
+        "count" : "4"
+      }, {
+        "item" : "LG SIGNATURE",
+        "count" : "4"
+      }, {
+        "item" : "BREDA",
+        "count" : "4"
+      }, {
+        "item" : "Crosley",
+        "count" : "3"
+      }, {
+        "item" : "Bosch",
+        "count" : "3"
+      }, {
+        "item" : "Blomberg",
+        "count" : "3"
+      }, {
+        "item" : "Asko",
+        "count" : "3"
+      } ],
+      "smallest" : "AEG",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972227,
+    "name" : "Model Number",
+    "dataTypeName" : "text",
+    "description" : "A distinguishing identifier, usually alphanumeric, assigned to a product by the manufacturer or private labeler.",
+    "fieldName" : "model_number",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372584,
+    "width" : 265,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "ZWW5310R**",
+      "null" : "0",
+      "top" : [ {
+        "item" : "GUD27EE*N***",
+        "count" : "2"
+      }, {
+        "item" : "GTW680BMM**",
+        "count" : "2"
+      }, {
+        "item" : "GTW500A*N***",
+        "count" : "2"
+      }, {
+        "item" : "WT8480C*",
+        "count" : "1"
+      }, {
+        "item" : "WF46BG65**A*",
+        "count" : "1"
+      }, {
+        "item" : "WT7250C*",
+        "count" : "1"
+      }, {
+        "item" : "WM1455H*A",
+        "count" : "1"
+      }, {
+        "item" : "WFW6720R**",
+        "count" : "1"
+      }, {
+        "item" : "MHW8150E**",
+        "count" : "1"
+      }, {
+        "item" : "WT7880H*A",
+        "count" : "1"
+      }, {
+        "item" : "WM98220SX*",
+        "count" : "1"
+      }, {
+        "item" : "WFU34633B*1",
+        "count" : "1"
+      }, {
+        "item" : "MCSFLW24W1",
+        "count" : "1"
+      }, {
+        "item" : "MHW5630M**",
+        "count" : "1"
+      }, {
+        "item" : "WAW285H1UC",
+        "count" : "1"
+      }, {
+        "item" : "WF5S2845BB",
+        "count" : "1"
+      }, {
+        "item" : "WTW500CM** (V22aAf50(3B))",
+        "count" : "1"
+      }, {
+        "item" : "ELVW7405AW",
+        "count" : "1"
+      }, {
+        "item" : "PTW900B*T***",
+        "count" : "1"
+      }, {
+        "item" : "PFQ83HSLW***",
+        "count" : "1"
+      } ],
+      "smallest" : "0-36CJ4",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972228,
+    "name" : "Additional Model Information",
+    "dataTypeName" : "text",
+    "description" : "This column includes for the qualified model or family, family members, additional model names, model numbers and other identifying information associated with a product or family/series of products for sales and marketing purposes. Other identifying information includes, but is not limited to, SKUs, UPC codes, retail numbers, and/or descriptions of models included/not included in the reported Model Family.",
+    "fieldName" : "additional_model_information",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372585,
+    "width" : 239,
+    "cachedContents" : {
+      "non_null" : "64",
+      "largest" : "WGB24600UC,WGB24600UC",
+      "null" : "357",
+      "top" : [ {
+        "item" : "* can be replaced by A~Z, represent the color",
+        "count" : "6"
+      }, {
+        "item" : "T25JAL50(3B)",
+        "count" : "3"
+      }, {
+        "item" : "TH25NAZ50(3B) (First * could be A-Z to represent unit color, second * could be 0-9 or A-Z to represent identify version)",
+        "count" : "2"
+      }, {
+        "item" : "Color: White / Silver",
+        "count" : "2"
+      }, {
+        "item" : "H26TNAc50(3B)",
+        "count" : "2"
+      }, {
+        "item" : "(base model H24JAJ50(3B))",
+        "count" : "2"
+      }, {
+        "item" : "Color: White / Silver; GTW720BPNDG,Color: Diamond Gray; GTW720BSNWS,Color: White / Silver",
+        "count" : "1"
+      }, {
+        "item" : "GFW510SCVWW",
+        "count" : "1"
+      }, {
+        "item" : "(base model H24JAL50(3B))",
+        "count" : "1"
+      }, {
+        "item" : "GFW510SCNWW,Color: White; UPC 084691849377",
+        "count" : "1"
+      }, {
+        "item" : "GTW538ASWWS",
+        "count" : "1"
+      }, {
+        "item" : "GFW550SPNDG,Color: Diamond Gray; UPC 084691849322; GFW550SSNWW,Color: White; UPC 084691849339",
+        "count" : "1"
+      }, {
+        "item" : "GFW550SPRRS,Sapphire Blue",
+        "count" : "1"
+      }, {
+        "item" : "GFW655SPVDS; GFW655SSVWW",
+        "count" : "1"
+      }, {
+        "item" : "GFW350SPYDS; GFW350SSYWW",
+        "count" : "1"
+      }, {
+        "item" : "GTW500ASNWS,Color: White / Silver",
+        "count" : "1"
+      }, {
+        "item" : "GTW500ASNWS",
+        "count" : "1"
+      }, {
+        "item" : "ELFW7738AA; ELFW7738AW",
+        "count" : "1"
+      }, {
+        "item" : "GTW491BMRDG; GTW491BMRWS",
+        "count" : "1"
+      }, {
+        "item" : "GFW850SPNDG,Color: Nickel; UPC 084691849360; GFW850SPNRS,Color: Sapphire; UPC 084691849346; GFW850SSNWW,Color: White; UPC 084691849292",
+        "count" : "1"
+      } ],
+      "smallest" : "(base model H24JAJ50(3B))",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972229,
+    "name" : "UPC",
+    "dataTypeName" : "text",
+    "description" : "UPC codes provided by partners for ENERGY STAR certified products. The brand, model name and model number continue to serve as the identifiers used to establish certification. The UPC code data below is intended to aid in identification of ENERGY STAR models. UPC code data is not provided for all certified models.",
+    "fieldName" : "upc",
+    "position" : 5,
+    "rdfProperties" : "",
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372586,
+    "width" : 136,
+    "cachedContents" : {
+      "non_null" : "335",
+      "largest" : "910064690716",
+      "null" : "86",
+      "top" : [ {
+        "item" : "084691815884",
+        "count" : "4"
+      }, {
+        "item" : "883049692814",
+        "count" : "3"
+      }, {
+        "item" : "84691815884",
+        "count" : "3"
+      }, {
+        "item" : "084691845638",
+        "count" : "2"
+      }, {
+        "item" : "12505375026",
+        "count" : "2"
+      }, {
+        "item" : "8690842162633",
+        "count" : "2"
+      }, {
+        "item" : "761101152615",
+        "count" : "1"
+      }, {
+        "item" : "084691844181",
+        "count" : "1"
+      }, {
+        "item" : "887276814520",
+        "count" : "1"
+      }, {
+        "item" : "887276751221",
+        "count" : "1"
+      }, {
+        "item" : "4002516376804",
+        "count" : "1"
+      }, {
+        "item" : "887276518992",
+        "count" : "1"
+      }, {
+        "item" : "883049938837",
+        "count" : "1"
+      }, {
+        "item" : "198957228766",
+        "count" : "1"
+      }, {
+        "item" : "854812000013",
+        "count" : "1"
+      }, {
+        "item" : "048231016636;048231020671",
+        "count" : "1"
+      }, {
+        "item" : "887276785295",
+        "count" : "1"
+      }, {
+        "item" : "887276824949",
+        "count" : "1"
+      }, {
+        "item" : "048231015462;048231015479;048231025522;195174026618",
+        "count" : "1"
+      }, {
+        "item" : "012505388781",
+        "count" : "1"
+      } ],
+      "smallest" : "012505386442",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "rdf" : "",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 541972230,
+    "name" : "Load Configuration",
+    "dataTypeName" : "text",
+    "description" : "Type refers to whether the product is a front-loading washer or a top-loading washer.",
+    "fieldName" : "load_configuration",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372587,
+    "width" : 190,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "Top Load",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Front Load",
+        "count" : "283"
+      }, {
+        "item" : "Top Load",
+        "count" : "138"
+      } ],
+      "smallest" : "Front Load",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972231,
+    "name" : "Special Type",
+    "dataTypeName" : "text",
+    "description" : "This refers to whether the product is a combination all-in-one washer-dryer or laundry center. \n",
+    "fieldName" : "special_type",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216739,
+    "cachedContents" : {
+      "non_null" : "45",
+      "largest" : "Laundry Center",
+      "null" : "376",
+      "top" : [ {
+        "item" : "Laundry Center",
+        "count" : "33"
+      }, {
+        "item" : "Combination All-in-One Washer/Dryer",
+        "count" : "12"
+      } ],
+      "smallest" : "Combination All-in-One Washer/Dryer",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972232,
+    "name" : "Additional Washer Features",
+    "dataTypeName" : "text",
+    "description" : "Features applicable to the clothes washer may include Steam Cycle, Anti-Wrinkle, Gentle Cycle, Delayed Start, Sanitize Option, Hand Wash Cycle, and Supplementary Wash System.",
+    "fieldName" : "additional_washer_features",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 47668283,
+    "width" : 178,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "Wrinkle Control, Delicates, Delayed Start, Sanitize w/oxi",
+      "null" : "0",
+      "top" : [ {
+        "item" : "None",
+        "count" : "156"
+      }, {
+        "item" : "Sanitize Option",
+        "count" : "22"
+      }, {
+        "item" : "Gentle Cycle",
+        "count" : "19"
+      }, {
+        "item" : "Delayed Start",
+        "count" : "19"
+      }, {
+        "item" : "Steam Cycle",
+        "count" : "17"
+      }, {
+        "item" : "Steam Cycle,Gentle Cycle,Delicates",
+        "count" : "15"
+      }, {
+        "item" : "Steam Cycle,Sanitize Option",
+        "count" : "14"
+      }, {
+        "item" : "Impeller",
+        "count" : "11"
+      }, {
+        "item" : "Anti-Wrinkle",
+        "count" : "9"
+      }, {
+        "item" : "Delayed Start,Hand Wash Cycle,Anti-Wrinkle",
+        "count" : "9"
+      }, {
+        "item" : "Agitator",
+        "count" : "7"
+      }, {
+        "item" : "Delayed Start,Steam Cycle,Sanitize Option,Gentle Cycle",
+        "count" : "5"
+      }, {
+        "item" : "Steam Cycle,Pre Soak, Super Speed, Delay End, Auto Temperature Control",
+        "count" : "5"
+      }, {
+        "item" : "Steam Cycle,Delayed Start,Sanitize Option,Gentle Cycle",
+        "count" : "5"
+      }, {
+        "item" : "Pre Soak, Fabric Softner, Deep Fill, Super Speed, Active Waterjet, Delay End, Auto Temperature Control",
+        "count" : "4"
+      }, {
+        "item" : "Hand Wash Cycle,Steam Cycle,Sanitize Option,Drum Clean",
+        "count" : "4"
+      }, {
+        "item" : "Wrinkle Control, Delicate Cycle, Sanitize w/Oxi, Delayed Start",
+        "count" : "4"
+      }, {
+        "item" : "Gentle Cycle,Other",
+        "count" : "4"
+      }, {
+        "item" : "Delayed Start,Sanitize Option,Gentle Cycle",
+        "count" : "4"
+      }, {
+        "item" : "Steam Cycle,Gentle Cycle",
+        "count" : "4"
+      } ],
+      "smallest" : "activewash, Steam, Smart Care, Mist Shower",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972233,
+    "name" : "Intended Market",
+    "dataTypeName" : "text",
+    "description" : "This refers to whether the product is intended to be sold in the residential market, the commercial/multi-family housing/coin laundry market, or both.",
+    "fieldName" : "intended_market",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372588,
+    "width" : 169,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "Residential",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Residential",
+        "count" : "421"
+      } ],
+      "smallest" : "Residential",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972234,
+    "name" : "Volume (cu. ft.)",
+    "dataTypeName" : "number",
+    "description" : "This is the tub capacity of the clothes washer in cubic feet, as measured by the U.S. Department of Energy (DOE) test procedure, Code of Federal Regulations, Title 10, Section 430, Appendix J2.",
+    "fieldName" : "volume_cubic_feet",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 24372589,
+    "width" : 173,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "6.00",
+      "null" : "0",
+      "top" : [ {
+        "item" : "4.50",
+        "count" : "85"
+      }, {
+        "item" : "5.00",
+        "count" : "47"
+      }, {
+        "item" : "5.30",
+        "count" : "41"
+      }, {
+        "item" : "4.60",
+        "count" : "35"
+      }, {
+        "item" : "2.30",
+        "count" : "29"
+      }, {
+        "item" : "5.40",
+        "count" : "22"
+      }, {
+        "item" : "2.20",
+        "count" : "21"
+      }, {
+        "item" : "5.20",
+        "count" : "17"
+      }, {
+        "item" : "2.80",
+        "count" : "16"
+      }, {
+        "item" : "5.50",
+        "count" : "15"
+      }, {
+        "item" : "2.70",
+        "count" : "14"
+      }, {
+        "item" : "4.40",
+        "count" : "14"
+      }, {
+        "item" : "4.80",
+        "count" : "10"
+      }, {
+        "item" : "1.90",
+        "count" : "7"
+      }, {
+        "item" : "2.40",
+        "count" : "7"
+      }, {
+        "item" : "4.30",
+        "count" : "6"
+      }, {
+        "item" : "2.50",
+        "count" : "6"
+      }, {
+        "item" : "3.90",
+        "count" : "5"
+      }, {
+        "item" : "5.80",
+        "count" : "5"
+      }, {
+        "item" : "5.10",
+        "count" : "3"
+      } ],
+      "smallest" : "1.90",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 541972235,
+    "name" : "Height (inches)",
+    "dataTypeName" : "text",
+    "description" : "The height of the product.\n",
+    "fieldName" : "height_inches",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216738,
+    "cachedContents" : {
+      "non_null" : "109",
+      "largest" : "75.70",
+      "null" : "312",
+      "top" : [ {
+        "item" : "33.25",
+        "count" : "19"
+      }, {
+        "item" : "45.80",
+        "count" : "9"
+      }, {
+        "item" : "38.70",
+        "count" : "7"
+      }, {
+        "item" : "74.40",
+        "count" : "7"
+      }, {
+        "item" : "39.00",
+        "count" : "6"
+      }, {
+        "item" : "43.90",
+        "count" : "6"
+      }, {
+        "item" : "43.00",
+        "count" : "6"
+      }, {
+        "item" : "46.70",
+        "count" : "5"
+      }, {
+        "item" : "38.00",
+        "count" : "5"
+      }, {
+        "item" : "44.60",
+        "count" : "5"
+      }, {
+        "item" : "33.20",
+        "count" : "4"
+      }, {
+        "item" : "44.00",
+        "count" : "4"
+      }, {
+        "item" : "39.80",
+        "count" : "4"
+      }, {
+        "item" : "33.50",
+        "count" : "4"
+      }, {
+        "item" : "33.10",
+        "count" : "3"
+      }, {
+        "item" : "39.75",
+        "count" : "3"
+      }, {
+        "item" : "43.70",
+        "count" : "3"
+      }, {
+        "item" : "56.00",
+        "count" : "2"
+      }, {
+        "item" : "75.70",
+        "count" : "1"
+      }, {
+        "item" : "33.00",
+        "count" : "1"
+      } ],
+      "smallest" : "0.01",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972236,
+    "name" : "Width (inches)",
+    "dataTypeName" : "text",
+    "description" : "The width of the product.\n",
+    "fieldName" : "width_inches",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216737,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "34.2",
+      "null" : "0",
+      "top" : [ {
+        "item" : "27.0",
+        "count" : "211"
+      }, {
+        "item" : "23.4",
+        "count" : "52"
+      }, {
+        "item" : "23.5",
+        "count" : "28"
+      }, {
+        "item" : "28.0",
+        "count" : "22"
+      }, {
+        "item" : "27.6",
+        "count" : "21"
+      }, {
+        "item" : "27.5",
+        "count" : "16"
+      }, {
+        "item" : "23.6",
+        "count" : "11"
+      }, {
+        "item" : "29.0",
+        "count" : "11"
+      }, {
+        "item" : "26.8",
+        "count" : "11"
+      }, {
+        "item" : "26.9",
+        "count" : "8"
+      }, {
+        "item" : "24.0",
+        "count" : "8"
+      }, {
+        "item" : "27.9",
+        "count" : "8"
+      }, {
+        "item" : "27.1",
+        "count" : "3"
+      }, {
+        "item" : "34.2",
+        "count" : "2"
+      }, {
+        "item" : "23.7",
+        "count" : "2"
+      }, {
+        "item" : "25.6",
+        "count" : "2"
+      }, {
+        "item" : "27",
+        "count" : "1"
+      }, {
+        "item" : "26.0",
+        "count" : "1"
+      }, {
+        "item" : "23.0",
+        "count" : "1"
+      }, {
+        "item" : "26.2",
+        "count" : "1"
+      } ],
+      "smallest" : "23.0",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972237,
+    "name" : "Depth (inches)",
+    "dataTypeName" : "text",
+    "description" : "The depth of the product.",
+    "fieldName" : "depth_inches",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216736,
+    "cachedContents" : {
+      "non_null" : "118",
+      "largest" : "44.10",
+      "null" : "303",
+      "top" : [ {
+        "item" : "32.00",
+        "count" : "29"
+      }, {
+        "item" : "23.50",
+        "count" : "19"
+      }, {
+        "item" : "29.40",
+        "count" : "16"
+      }, {
+        "item" : "28.00",
+        "count" : "9"
+      }, {
+        "item" : "34.40",
+        "count" : "8"
+      }, {
+        "item" : "22.80",
+        "count" : "7"
+      }, {
+        "item" : "31.30",
+        "count" : "7"
+      }, {
+        "item" : "27.00",
+        "count" : "6"
+      }, {
+        "item" : "34.00",
+        "count" : "3"
+      }, {
+        "item" : "23.20",
+        "count" : "3"
+      }, {
+        "item" : "26.80",
+        "count" : "2"
+      }, {
+        "item" : "44.10",
+        "count" : "2"
+      }, {
+        "item" : "33.50",
+        "count" : "2"
+      }, {
+        "item" : "33.13",
+        "count" : "1"
+      }, {
+        "item" : "26.00",
+        "count" : "1"
+      }, {
+        "item" : "30.85",
+        "count" : "1"
+      }, {
+        "item" : "23.40",
+        "count" : "1"
+      }, {
+        "item" : "23.25",
+        "count" : "1"
+      } ],
+      "smallest" : "22.80",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972238,
+    "name" : "Integrated Modified Energy Factor (IMEF)",
+    "dataTypeName" : "number",
+    "description" : "IMEF is the energy performance metric for ENERGY STAR certified clothes washers. The higher the IMEF, the more energy efficient the clothes washer. The metric has units: ft3/kWh/cycle, and is calculated as the quotient of the capacity of the clothes container divided by the total clothes washer energy consumption per cycle, with such energy consumption expressed as the sum of the machine electrical energy consumption, the hot water energy consumption, the energy required for removal of the remaining moisture in the wash load, and the combined low-power mode energy consumption. For example, if a clothes washer has a tub volume of 4.0 cubic feet and a total clothes washer energy consumption per cycle of 10 kWh/cycle, then the IMEF is 2.5.",
+    "fieldName" : "integrated_modified_energy_factor_imef",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 24372590,
+    "width" : 301,
+    "cachedContents" : {
+      "non_null" : "402",
+      "largest" : "3.2",
+      "null" : "19",
+      "top" : [ {
+        "item" : "2.76",
+        "count" : "103"
+      }, {
+        "item" : "2.06",
+        "count" : "91"
+      }, {
+        "item" : "2.92",
+        "count" : "80"
+      }, {
+        "item" : "2.07",
+        "count" : "36"
+      }, {
+        "item" : "3.1",
+        "count" : "29"
+      }, {
+        "item" : "2.3",
+        "count" : "11"
+      }, {
+        "item" : "2.38",
+        "count" : "10"
+      }, {
+        "item" : "2.13",
+        "count" : "6"
+      }, {
+        "item" : "3.2",
+        "count" : "6"
+      }, {
+        "item" : "2.25",
+        "count" : "5"
+      }, {
+        "item" : "2.24",
+        "count" : "4"
+      }, {
+        "item" : "2.2",
+        "count" : "4"
+      }, {
+        "item" : "2.1",
+        "count" : "3"
+      }, {
+        "item" : "2.16",
+        "count" : "3"
+      }, {
+        "item" : "2.15",
+        "count" : "3"
+      }, {
+        "item" : "2.8",
+        "count" : "2"
+      }, {
+        "item" : "2.31",
+        "count" : "1"
+      }, {
+        "item" : "2.62",
+        "count" : "1"
+      }, {
+        "item" : "2.95",
+        "count" : "1"
+      }, {
+        "item" : "2.08",
+        "count" : "1"
+      } ],
+      "smallest" : "2.06",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 541972239,
+    "name" : "US Federal Standard (IMEF)",
+    "dataTypeName" : "number",
+    "description" : "The mandatory energy efficiency standards for clothes washers, established by DOE rulemaking activities and federal laws.",
+    "fieldName" : "us_federal_standard_imef",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 24372591,
+    "width" : 229,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "1.84",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1.84",
+        "count" : "283"
+      }, {
+        "item" : "1.57",
+        "count" : "138"
+      } ],
+      "smallest" : "1.57",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 541972240,
+    "name" : "Annual Energy Use (kWh/yr)",
+    "dataTypeName" : "number",
+    "description" : "This is the estimated annual energy use of the clothes washer under typical conditions, including the energy used by the washer and the energy needed to heat the water used by the clothes washer with an electric water heater. Unlike IMEF, the estimated annual energy use does not address how effective the washer is at removing moisture from the wash load and thus reducing the energy needed to fully dry a load in the clothes dryer. It is based on an annual usage of 295 loads per year, or around 6 loads per week, as referenced by the U.S. Department of Energy (DOE) test procedure, Code of Federal Regulations, Title 10, Section 430, Appendix J2. Actual energy consumption will vary depending on various factors such as the amount of laundry done, the size of the loads, and the settings chosen.",
+    "fieldName" : "annual_energy_use_kwh_year",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 24372592,
+    "width" : 247,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "311",
+      "null" : "0",
+      "top" : [ {
+        "item" : "120",
+        "count" : "34"
+      }, {
+        "item" : "110",
+        "count" : "33"
+      }, {
+        "item" : "105",
+        "count" : "30"
+      }, {
+        "item" : "100",
+        "count" : "25"
+      }, {
+        "item" : "75",
+        "count" : "21"
+      }, {
+        "item" : "140",
+        "count" : "16"
+      }, {
+        "item" : "90",
+        "count" : "14"
+      }, {
+        "item" : "150",
+        "count" : "14"
+      }, {
+        "item" : "99",
+        "count" : "12"
+      }, {
+        "item" : "39",
+        "count" : "12"
+      }, {
+        "item" : "165",
+        "count" : "11"
+      }, {
+        "item" : "130",
+        "count" : "10"
+      }, {
+        "item" : "95",
+        "count" : "9"
+      }, {
+        "item" : "116",
+        "count" : "9"
+      }, {
+        "item" : "103",
+        "count" : "8"
+      }, {
+        "item" : "198",
+        "count" : "8"
+      }, {
+        "item" : "214",
+        "count" : "8"
+      }, {
+        "item" : "158",
+        "count" : "8"
+      }, {
+        "item" : "260",
+        "count" : "8"
+      }, {
+        "item" : "85",
+        "count" : "7"
+      } ],
+      "smallest" : "39",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 541972241,
+    "name" : "Integrated Water Factor (IWF)",
+    "dataTypeName" : "number",
+    "description" : "Integrated Water Factor (IWF) is a measure of water efficiency that considers gallons of water consumed per cubic foot of capacity. The lower the IWF, the more water efficient the clothes washer.",
+    "fieldName" : "integrated_water_factor_iwf",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 24372593,
+    "width" : 242,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "4.3",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3.2",
+        "count" : "121"
+      }, {
+        "item" : "4.3",
+        "count" : "89"
+      }, {
+        "item" : "2.9",
+        "count" : "73"
+      }, {
+        "item" : "3.7",
+        "count" : "33"
+      }, {
+        "item" : "4.2",
+        "count" : "27"
+      }, {
+        "item" : "3",
+        "count" : "21"
+      }, {
+        "item" : "4",
+        "count" : "13"
+      }, {
+        "item" : "3.8",
+        "count" : "12"
+      }, {
+        "item" : "4.1",
+        "count" : "7"
+      }, {
+        "item" : "2.6",
+        "count" : "6"
+      }, {
+        "item" : "3.5",
+        "count" : "5"
+      }, {
+        "item" : "3.4",
+        "count" : "4"
+      }, {
+        "item" : "2.8",
+        "count" : "3"
+      }, {
+        "item" : "3.1",
+        "count" : "2"
+      }, {
+        "item" : "3.6",
+        "count" : "2"
+      }, {
+        "item" : "3.9",
+        "count" : "2"
+      }, {
+        "item" : "2.7",
+        "count" : "1"
+      } ],
+      "smallest" : "2.6",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 541972242,
+    "name" : "US Federal Standard (IWF)",
+    "dataTypeName" : "number",
+    "description" : "The mandatory water efficiency standards for clothes washers, established by DOE rule-making activities and federal laws.",
+    "fieldName" : "us_federal_standard_iwf",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 24372594,
+    "width" : 264,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "6.5",
+      "null" : "0",
+      "top" : [ {
+        "item" : "4.7",
+        "count" : "283"
+      }, {
+        "item" : "6.5",
+        "count" : "138"
+      } ],
+      "smallest" : "4.7",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 541972243,
+    "name" : "Annual Water Use (gallons/yr)",
+    "dataTypeName" : "number",
+    "description" : "This is the estimated annual water use of the washer under typical conditions. It is based on an annual usage of 295 loads per year, or around 6 loads per week, as referenced by the U.S. Department of Energy (DOE) test procedure, Code of Federal Regulations, Title 10, Section 430, Appendix J2. Actual water consumption will vary depending on the amount of laundry done.",
+    "fieldName" : "annual_water_use_gallons_year",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 24372595,
+    "width" : 244,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "7636",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2713",
+        "count" : "19"
+      }, {
+        "item" : "3841",
+        "count" : "17"
+      }, {
+        "item" : "4248",
+        "count" : "16"
+      }, {
+        "item" : "2549",
+        "count" : "14"
+      }, {
+        "item" : "4278",
+        "count" : "12"
+      }, {
+        "item" : "2615",
+        "count" : "12"
+      }, {
+        "item" : "6799",
+        "count" : "11"
+      }, {
+        "item" : "4267",
+        "count" : "8"
+      }, {
+        "item" : "4235",
+        "count" : "8"
+      }, {
+        "item" : "3893",
+        "count" : "7"
+      }, {
+        "item" : "2467",
+        "count" : "7"
+      }, {
+        "item" : "4305",
+        "count" : "7"
+      }, {
+        "item" : "5003",
+        "count" : "6"
+      }, {
+        "item" : "3807",
+        "count" : "6"
+      }, {
+        "item" : "4720",
+        "count" : "6"
+      }, {
+        "item" : "2510",
+        "count" : "6"
+      }, {
+        "item" : "4342",
+        "count" : "6"
+      }, {
+        "item" : "2254",
+        "count" : "5"
+      }, {
+        "item" : "6850",
+        "count" : "5"
+      }, {
+        "item" : "4220",
+        "count" : "5"
+      } ],
+      "smallest" : "1728",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 541972244,
+    "name" : "Drum Capacity for the dryer in a Combination All-in-One Washer-Dryer",
+    "dataTypeName" : "text",
+    "description" : "For combination all-in-one washer-dryers, this is the drum capacity of the clothes dryers in cubic feet as measured by the U.S. Department of Energy test procedure, Code of Federal Regulations, Title 10, Section 430, Subpart B, Appendix D2. Products with a drum capacity less than 4.4 cubic feet are considered compact.\n",
+    "fieldName" : "drum_capacity_for_the_dryer_in_a_combination_all_in_one_washer_dryer",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216735,
+    "cachedContents" : {
+      "non_null" : "16",
+      "largest" : "7.2",
+      "null" : "405",
+      "top" : [ {
+        "item" : "4.6",
+        "count" : "4"
+      }, {
+        "item" : "5.3",
+        "count" : "3"
+      }, {
+        "item" : "4.3",
+        "count" : "2"
+      }, {
+        "item" : "5.0",
+        "count" : "1"
+      }, {
+        "item" : "5.5",
+        "count" : "1"
+      }, {
+        "item" : "5.8",
+        "count" : "1"
+      }, {
+        "item" : "3.0",
+        "count" : "1"
+      }, {
+        "item" : "7.2",
+        "count" : "1"
+      }, {
+        "item" : "4.5",
+        "count" : "1"
+      }, {
+        "item" : "4.8",
+        "count" : "1"
+      } ],
+      "smallest" : "3.0",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972245,
+    "name" : "Heat Pump Technology for the dryer in a Combination All-in-One Washer-Dryer",
+    "dataTypeName" : "text",
+    "description" : "Highly energy efficient heat pump technology typically heats, dehumidifies and circulates air in the dryer drum, so no vent is required. A Heat Pump model solely uses heat pump technology to dry clothes, while a Hybrid Heat Pump model uses a combination of heat pump technology and traditional electric resistance heating technology.\n",
+    "fieldName" : "heat_pump_technology_for_the_dryer_in_a_combination_all_in_one_washer_dryer",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216734,
+    "cachedContents" : {
+      "non_null" : "8",
+      "largest" : "Heat Pump",
+      "null" : "413",
+      "top" : [ {
+        "item" : "Heat Pump",
+        "count" : "8"
+      } ],
+      "smallest" : "Heat Pump",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972246,
+    "name" : "Combined Energy Factor (CEF) for the dryer in a Combination All-in-One Washer-Dryer",
+    "dataTypeName" : "text",
+    "description" : "CEF is the energy performance metric for ENERGY STAR clothes dryers; the higher the CEF the more efficient the clothes dryer. The metric has units lbs/kWh and is calculated by dividing the weight of the test load by the sum of the per cycle standby and off mode energy consumption and either the total per-cycle electricity dryer energy consumption or the total per-cycle gas dryer energy consumption expressed in kilowatt hours (kWh).\n",
+    "fieldName" : "combined_energy_factor_cef_for_the_dryer_in_a_combination_all_in_one_washer_dryer",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216733,
+    "cachedContents" : {
+      "non_null" : "13",
+      "largest" : "8.00",
+      "null" : "408",
+      "top" : [ {
+        "item" : "6.00",
+        "count" : "5"
+      }, {
+        "item" : "7.50",
+        "count" : "2"
+      }, {
+        "item" : "3.93",
+        "count" : "2"
+      }, {
+        "item" : "8.00",
+        "count" : "1"
+      }, {
+        "item" : "6.30",
+        "count" : "1"
+      }, {
+        "item" : "3.94",
+        "count" : "1"
+      }, {
+        "item" : "7.60",
+        "count" : "1"
+      } ],
+      "smallest" : "3.93",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972247,
+    "name" : "Estimated Annual Energy Use (kWh/yr) for the dryer in a Combination All-in-One Washer-Dryer",
+    "dataTypeName" : "text",
+    "description" : "For combination all-in-one washer-dryers, the estimated annual energy use is based on the Combined Energy Factor and an annual usage of 283 cycles per year, as referenced by the U.S. Department of Energy test procedure, Code of Federal Regulations, Title 10, Section 430, Subpart B, Appendix D2. Actual energy consumption will vary on your usage patterns, including how often your run the dryer, what cycle you select, and load size. NOTE: For gas dryers the estimated annual energy use is expressed in kilowatt hours to allow for comparison, and represents the equivalent multi-source energy use of the product (e.g., natural gas or propane typically expressed in British thermal units (Btu)).\n",
+    "fieldName" : "estimated_annual_energy_use_kwh_yr_for_the_dryer_in_a_combination_all_in_one_washer_dryer",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216732,
+    "cachedContents" : {
+      "non_null" : "13",
+      "largest" : "608",
+      "null" : "408",
+      "top" : [ {
+        "item" : "399",
+        "count" : "5"
+      }, {
+        "item" : "319",
+        "count" : "2"
+      }, {
+        "item" : "608",
+        "count" : "2"
+      }, {
+        "item" : "607",
+        "count" : "1"
+      }, {
+        "item" : "380",
+        "count" : "1"
+      }, {
+        "item" : "315",
+        "count" : "1"
+      }, {
+        "item" : "299",
+        "count" : "1"
+      } ],
+      "smallest" : "299",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972248,
+    "name" : "Estimated Energy Test Cycle Time (min) for the dryer in a Combination All-in-One Washer-Dryer",
+    "dataTypeName" : "text",
+    "description" : "For combination all-in-one washer-dryers, the estimated energy test cycle time is the time taken to complete the test cycle necessary for ENERGY STAR certification. Products must complete the energy test cycle in less than 80 minutes in order to be certified as ENERGY STAR. The estimated test cycle time does not reflect actual consumer cycle times which vary as a result of load size, dampness, and composition.\n",
+    "fieldName" : "estimated_energy_test_cycle_time_min_for_the_dryer_in_a_combination_all_in_one_washer_dryer",
+    "position" : 24,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216731,
+    "cachedContents" : {
+      "non_null" : "1",
+      "largest" : "80",
+      "null" : "420",
+      "top" : [ {
+        "item" : "80",
+        "count" : "1"
+      } ],
+      "smallest" : "80",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972249,
+    "name" : "Energy Test Cycle Information for the dryer in a Combination All-in-One Washer-Dryer",
+    "dataTypeName" : "text",
+    "description" : "For combination all-in-one washer-dryers, the cycle selection and settings (temperature and dryness where separately selectable) as defined in the U.S. Department of Energy test procedure, Code of Federal Regulations, Title 10, Section 430, Subpart B, Appendix D2, Section 3.3, used for certification to ENERGY STAR.\n",
+    "fieldName" : "energy_test_cycle_information_for_the_dryer_in_a_combination_all_in_one_washer_dryer",
+    "position" : 25,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216730,
+    "cachedContents" : {
+      "non_null" : "11",
+      "largest" : "Regular + Dry Only",
+      "null" : "410",
+      "top" : [ {
+        "item" : "Normal DRY (Sensor Dry Only) Eco Dry defaut off",
+        "count" : "4"
+      }, {
+        "item" : "Dry Only, Normal",
+        "count" : "3"
+      }, {
+        "item" : "Normal cycle, Dryness level 3",
+        "count" : "1"
+      }, {
+        "item" : "Normal cycle / Normal dryness level / Option: Eco Dry Default \"On\"",
+        "count" : "1"
+      }, {
+        "item" : "Normal (default) cycle / Dryness level: 3 / Option: None",
+        "count" : "1"
+      }, {
+        "item" : "Regular + Dry Only",
+        "count" : "1"
+      } ],
+      "smallest" : "Dry Only, Normal",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972250,
+    "name" : "Calculated Combined Energy Factor - Max Dryness Setting (lbs/kWh) for the dryer in a Combination All-in-One Washer-Dryer",
+    "dataTypeName" : "text",
+    "description" : "For combination all-in-one washer-dryers, the Calculated CEF – Max Dry is a measure of the dryer’s energy performance in a more energy consumptive setting, namely the normal cycle with the highest dryness setting as defined in the ENERGY STAR Most Efficient 2017 criteria. The Calculated CEF – Max Dry should not be directly compared to the CEF field, which is tested using the medium dryness setting, and represents a rated rather than measured value. The CEF metric has units lbs/kWh and is calculated by dividing the weight of the test load by the sum of the per cycle standby and off mode energy consumption and either the total per-cycle electricity dryer energy consumption or the total per-cycle gas dryer energy consumption expressed in kilowatt hours (kWh).",
+    "fieldName" : "calculated_combined_energy_factor_max_dryness_setting_lbs_kwh_for_the_dryer_in_a_combination_all_in_one_washer_dryer",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216729,
+    "cachedContents" : {
+      "non_null" : "5",
+      "largest" : "9.51",
+      "null" : "416",
+      "top" : [ {
+        "item" : "8.18",
+        "count" : "2"
+      }, {
+        "item" : "5.92",
+        "count" : "1"
+      }, {
+        "item" : "8.16",
+        "count" : "1"
+      }, {
+        "item" : "9.51",
+        "count" : "1"
+      } ],
+      "smallest" : "5.92",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972251,
+    "name" : "Additional Dryer Features for the dryer in a Combination All-in-One Washer-Dryer",
+    "dataTypeName" : "text",
+    "description" : "For combination all-in-one washer-dryers, features applicable to the clothes dryer may include drum light, wrinkle prevention option, steam cycle, sanitization cycle, filter cleaning indicator, energy monitor/indicator, time remaining display, and supplementary drying system.\n",
+    "fieldName" : "additional_dryer_features_for_the_dryer_in_a_combination_all_in_one_washer_dryer",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138216728,
+    "cachedContents" : {
+      "non_null" : "45",
+      "largest" : "Wrinkle prevention option",
+      "null" : "376",
+      "top" : [ {
+        "item" : "None",
+        "count" : "30"
+      }, {
+        "item" : "Sanitization cycle,Filter cleaning indicator,Drum light,Wrinkle prevention option,Time remaining display,Energy monitor/indicator",
+        "count" : "4"
+      }, {
+        "item" : "Wrinkle prevention option",
+        "count" : "4"
+      }, {
+        "item" : "Combo with Ventless Heat Pump Technology Washer/Dryer",
+        "count" : "4"
+      }, {
+        "item" : "Sanitization cycle,Filter cleaning indicator,Drum light,Time remaining display,Wrinkle prevention option,Energy monitor/indicator",
+        "count" : "1"
+      }, {
+        "item" : "Drum light",
+        "count" : "1"
+      }, {
+        "item" : "Ventless",
+        "count" : "1"
+      } ],
+      "smallest" : "Combo with Ventless Heat Pump Technology Washer/Dryer",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972252,
+    "name" : "Connected",
+    "dataTypeName" : "text",
+    "description" : "Indicates whether the model offers advanced controls and increased functionality such as sending notifications when the washer is done or allowing for a service center to remotely diagnose problems. Clothes washers with connected functionality are smart grid ready; if linked with your energy provider or an energy management system these products can dynamically adjust their energy use, potentially lowering your electric bill. For combination all-in-one washer-dryer products the washer and dryer must meet connected criteria.",
+    "fieldName" : "connected",
+    "position" : 28,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372596,
+    "width" : 208,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "412"
+      }, {
+        "item" : "Yes",
+        "count" : "9"
+      } ],
+      "smallest" : "No",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972253,
+    "name" : "Connects Using",
+    "dataTypeName" : "text",
+    "description" : "Provides guidance about what you need in your home to enable connected capabilities like smart phone control, e.g. ‘WiFi’ or Zigbee.",
+    "fieldName" : "connects_using",
+    "position" : 29,
+    "renderTypeName" : "text",
+    "tableColumnId" : 38015936,
+    "width" : 204,
+    "cachedContents" : {
+      "non_null" : "8",
+      "largest" : "Wi-Fi",
+      "null" : "413",
+      "top" : [ {
+        "item" : "Wi-Fi",
+        "count" : "8"
+      } ],
+      "smallest" : "Wi-Fi",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972254,
+    "name" : "Communication Standard Application Layer",
+    "dataTypeName" : "text",
+    "description" : "Open Standard - Application Layer include SEP 1.x, SEP2.x, OpenADR, etc.",
+    "fieldName" : "communication_standard_application_layer",
+    "position" : 30,
+    "renderTypeName" : "text",
+    "tableColumnId" : 38015938,
+    "width" : 244,
+    "cachedContents" : {
+      "non_null" : "7",
+      "largest" : "Smart Energy Profile (SEP) 2.x",
+      "null" : "414",
+      "top" : [ {
+        "item" : "Smart Energy Profile (SEP) 2.x",
+        "count" : "5"
+      }, {
+        "item" : "Cloud Rest API",
+        "count" : "1"
+      }, {
+        "item" : "MQTT (Message Queuing Telemetry Transport).",
+        "count" : "1"
+      } ],
+      "smallest" : "Cloud Rest API",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972255,
+    "name" : "Direct on-premises Open-standard Based Interconnection",
+    "dataTypeName" : "text",
+    "description" : "Connected appliances may or may not enable open-standards connectivity in the home. Consider the following illustrative examples: \"Yes\" An appliance that can directly communicate using Wi-Fi and OpenADR, or wired Ethernet and SEP 2.x; \"No\" An appliance that uses proprietary communications to/from the cloud, and is capable of supporting open-standards communications only in the cloud.",
+    "fieldName" : "direct_on_premises_open_standard_based_interconnection",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 38016139,
+    "width" : 303,
+    "cachedContents" : {
+      "non_null" : "8",
+      "largest" : "No",
+      "null" : "413",
+      "top" : [ {
+        "item" : "No",
+        "count" : "8"
+      } ],
+      "smallest" : "No",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : { }
+  }, {
+    "id" : 541972256,
+    "name" : "Paired ENERGY STAR Clothes Dryer Available",
+    "dataTypeName" : "text",
+    "description" : "Indicates if the clothes washer is being marketed as a matched pair with an ENERGY STAR Clothes Dryer.",
+    "fieldName" : "paired_energy_star_clothes_dryer_available",
+    "position" : 32,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372597,
+    "width" : 347,
+    "cachedContents" : {
+      "non_null" : "320",
+      "largest" : "Yes",
+      "null" : "101",
+      "top" : [ {
+        "item" : "No",
+        "count" : "188"
+      }, {
+        "item" : "Yes",
+        "count" : "132"
+      } ],
+      "smallest" : "No",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972257,
+    "name" : "Paired ENERGY STAR Clothes Dryer ENERGY STAR Model Identifier",
+    "dataTypeName" : "text",
+    "description" : "Paired clothes dryer ENERGY STAR Model Identifier.",
+    "fieldName" : "paired_energy_star_clothes_dryer_energy_star_model_identifier",
+    "position" : 33,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372598,
+    "width" : 472,
+    "cachedContents" : {
+      "non_null" : "131",
+      "largest" : "SLDC2404",
+      "null" : "290",
+      "top" : [ {
+        "item" : "ES_1023593_DVE52DG5505*3_07292024112405_80220005",
+        "count" : "2"
+      }, {
+        "item" : "ES_1142648_DR4405WCH_030920221337128_3199057",
+        "count" : "2"
+      }, {
+        "item" : "ES_1023593_DVE45R63***_02042019015349_70211037",
+        "count" : "2"
+      }, {
+        "item" : "ES_1023593_DVE50T74***_11132019035850_80023422",
+        "count" : "2"
+      }, {
+        "item" : "ES_1123206_PTD90GB*T***_020820220836249_9336129",
+        "count" : "2"
+      }, {
+        "item" : "ES_1023593_DVE55A73***_05142021031426_80078534, ES_1023593_DVG55A73***_05142021031426_80078534",
+        "count" : "2"
+      }, {
+        "item" : "ES_22856_MED7230H**_08242019192040_4440596, ES_22856_MGD7230H**_08242019192953_4993100",
+        "count" : "2"
+      }, {
+        "item" : "ES_1123206_PTD80GB*T***_072220251541199_3623832",
+        "count" : "2"
+      }, {
+        "item" : "ES_1023593_DVE50R85***_06142019045223_80005221, ES_1023593_DVG50R85***_06142019045223_80005221",
+        "count" : "1"
+      }, {
+        "item" : "ES_1118034_WKEX300H*A_12232022024145_80153533",
+        "count" : "1"
+      }, {
+        "item" : "ES_0092282_LDHP24_01282021074825_80069867",
+        "count" : "1"
+      }, {
+        "item" : "ES_1123206_PTW605B*R***_08032021101799_6106607",
+        "count" : "1"
+      }, {
+        "item" : "ES_31649_WTG86403UC_090920250140192_8263813",
+        "count" : "1"
+      }, {
+        "item" : "ES_1023593_DVE52T76***_11132019035850_80023422",
+        "count" : "1"
+      }, {
+        "item" : "ES_1023593_DV25FG50*0**_08032025115642_80264334",
+        "count" : "1"
+      }, {
+        "item" : "ES_1023593_DV25B69**H*_07222022082624_80135522",
+        "count" : "1"
+      }, {
+        "item" : "ES_1021080_ELFE7437***_062820211816942_5919809",
+        "count" : "1"
+      }, {
+        "item" : "ES_0031629_TWD160WP_03022021122513_80072802",
+        "count" : "1"
+      }, {
+        "item" : "ES_1129244_WED6620H**_10142018194427_6267487, ES_1129244_WGD6620H**_10142018203415_9255137",
+        "count" : "1"
+      }, {
+        "item" : "ES_1023593_DVE45B6305*_02172022061128_80114931,ES_1023593_DVG45B6305*_02172022061128_80114931",
+        "count" : "1"
+      } ],
+      "smallest" : "ES_0031629_TWD160WP_03022021122513_80072802",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972258,
+    "name" : "Date Available On Market",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date that the model is available for purchase.",
+    "fieldName" : "date_available_on_market",
+    "position" : 34,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 24372599,
+    "width" : 226,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "2026-10-23T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2026-03-28T00:00:00.000",
+        "count" : "12"
+      }, {
+        "item" : "2025-04-02T00:00:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2026-10-12T00:00:00.000",
+        "count" : "8"
+      }, {
+        "item" : "2018-12-03T00:00:00.000",
+        "count" : "8"
+      }, {
+        "item" : "2026-06-05T00:00:00.000",
+        "count" : "8"
+      }, {
+        "item" : "2022-03-01T00:00:00.000",
+        "count" : "7"
+      }, {
+        "item" : "2023-12-30T00:00:00.000",
+        "count" : "7"
+      }, {
+        "item" : "2023-07-14T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2026-09-20T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2021-04-26T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2019-02-01T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2016-06-01T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2021-06-11T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2021-07-01T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2026-07-01T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2025-09-11T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2020-01-01T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2018-05-18T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2024-07-08T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2026-07-30T00:00:00.000",
+        "count" : "4"
+      } ],
+      "smallest" : "2014-10-15T00:00:00.000",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972259,
+    "name" : "Date Certified",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date on which the product was confirmed to meet the ENERGY STAR specification.",
+    "fieldName" : "date_qualified",
+    "position" : 35,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 24372600,
+    "width" : 194,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "2026-11-17T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2018-02-09T00:00:00.000",
+        "count" : "14"
+      }, {
+        "item" : "2026-04-21T00:00:00.000",
+        "count" : "12"
+      }, {
+        "item" : "2025-01-14T00:00:00.000",
+        "count" : "9"
+      }, {
+        "item" : "2026-10-22T00:00:00.000",
+        "count" : "8"
+      }, {
+        "item" : "2018-08-24T00:00:00.000",
+        "count" : "8"
+      }, {
+        "item" : "2026-06-23T00:00:00.000",
+        "count" : "8"
+      }, {
+        "item" : "2023-04-05T00:00:00.000",
+        "count" : "7"
+      }, {
+        "item" : "2018-02-08T00:00:00.000",
+        "count" : "7"
+      }, {
+        "item" : "2023-11-21T00:00:00.000",
+        "count" : "7"
+      }, {
+        "item" : "2023-06-01T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2026-09-24T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2026-08-14T00:00:00.000",
+        "count" : "6"
+      }, {
+        "item" : "2018-02-05T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2021-03-15T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2025-09-24T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2021-05-21T00:00:00.000",
+        "count" : "5"
+      }, {
+        "item" : "2020-12-18T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2021-05-19T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2022-12-20T00:00:00.000",
+        "count" : "4"
+      }, {
+        "item" : "2018-05-16T00:00:00.000",
+        "count" : "4"
+      } ],
+      "smallest" : "2014-09-25T00:00:00.000",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972260,
+    "name" : "Markets",
+    "dataTypeName" : "text",
+    "description" : "Includes products sold in the U.S. and/or Canada and other ENERGY STAR partner countries.",
+    "fieldName" : "markets",
+    "position" : 36,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372601,
+    "width" : 182,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "United States, Canada",
+      "null" : "0",
+      "top" : [ {
+        "item" : "United States, Canada",
+        "count" : "314"
+      }, {
+        "item" : "United States",
+        "count" : "56"
+      }, {
+        "item" : "Canada",
+        "count" : "51"
+      } ],
+      "smallest" : "Canada",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972261,
+    "name" : "ENERGY STAR Model Identifier",
+    "dataTypeName" : "text",
+    "description" : "A unique string of characters used to identify models with the same performance characteristics. This sequence is generated by certification bodies and is reported as a single row of data on the lists of certified products.",
+    "fieldName" : "energy_star_model_identifier",
+    "position" : 37,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372602,
+    "width" : 387,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "ES_Equator Appliances_CW 2240 W_121420221552744_6961679",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ES_1021080_ELTG7600***_050920232051387_6672941",
+        "count" : "1"
+      }, {
+        "item" : "ES_1123206_QFW150S*N***_06262019192419_7059687",
+        "count" : "1"
+      }, {
+        "item" : "ES_22856_MHW6630M**_062320221618590_4508742",
+        "count" : "1"
+      }, {
+        "item" : "ES_1145034_ECW2224EGW_101420251506269_6568697",
+        "count" : "1"
+      }, {
+        "item" : "ES_1118034_WM3850H*A_10142020051525_80059014",
+        "count" : "1"
+      }, {
+        "item" : "ES_1023593_WA55CG75**A*3_04102023110059_80163534",
+        "count" : "1"
+      }, {
+        "item" : "ES_1118034_WKGX201H*A_06122020035054_80046328",
+        "count" : "1"
+      }, {
+        "item" : "ES_1118034_WM3800H*A_04242019014737_80001963",
+        "count" : "1"
+      }, {
+        "item" : "ES_1107227_MCSFLW27W_03142019050934_0174124",
+        "count" : "1"
+      }, {
+        "item" : "ES_1152481_TAFW2422W_092620250625173_9587536",
+        "count" : "1"
+      }, {
+        "item" : "ES_1105859_WXI860 WCS_03252021114453_80074358",
+        "count" : "1"
+      }, {
+        "item" : "ES_1137295_MWM2214W_052420241841589_5743943",
+        "count" : "1"
+      }, {
+        "item" : "ES_1147102_LBW241_01142025104445_80240418",
+        "count" : "1"
+      }, {
+        "item" : "ES_1030337_MLTW61A5CCG_042120260233638_7312430",
+        "count" : "1"
+      }, {
+        "item" : "ES_1118034_WM3670H*A_02092018060252_70172585",
+        "count" : "1"
+      }, {
+        "item" : "ES_15649_WFW5620H**_10142018184621_2781148",
+        "count" : "1"
+      }, {
+        "item" : "ES_1118034_WM3500C*_05072018024107_70182073",
+        "count" : "1"
+      }, {
+        "item" : "ES_1023593_WA50A54**A*_02082021053834_80071059",
+        "count" : "1"
+      }, {
+        "item" : "ES_1030337_MLHW27S7BCG_092420250233676_9457913",
+        "count" : "1"
+      }, {
+        "item" : "ES_1118034_WM4200H*A_05252020115847_80043606",
+        "count" : "1"
+      } ],
+      "smallest" : "ES_0031629_WXC280_05042026111038_80294797",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 541972262,
+    "name" : "Meets ENERGY STAR Most Efficient 2025 Criteria",
+    "dataTypeName" : "text",
+    "description" : "Indicates models meeting the Most Efficient criteria. The ENERGY STAR Most Efficient criteria recognizes the most efficient products among those that qualify for the ENERGY STAR. These exceptional products represent the leading edge in energy efficient products this year. For more information, please visit www.energystar.gov/mostefficient",
+    "fieldName" : "meets_most_efficient_criteria",
+    "position" : 38,
+    "renderTypeName" : "text",
+    "tableColumnId" : 24372603,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "382"
+      }, {
+        "item" : "Yes",
+        "count" : "39"
+      } ],
+      "smallest" : "No",
+      "count" : "421",
+      "cardinality" : "421"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "rdfSubject" : "0",
+    "rdfClass" : "",
+    "custom_fields" : {
+      "Common Core" : {
+        "Contact Email" : "certification@energystar.gov",
+        "Contact Name" : "EPA ENERGY STAR program",
+        "License" : "https://edg.epa.gov/EPA_Data_License.html",
+        "Program Code" : "020:033",
+        "Publisher" : "U.S. Environmental Protection Agency",
+        "Bureau Code" : "020:00"
+      }
+    },
+    "rowIdentifier" : 541972225,
+    "rowLabel" : "Row",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "guxy-scz5",
+    "displayName" : "ESddas",
+    "screenName" : "ESddas",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "guxy-scz5",
+    "displayName" : "ESddas",
+    "screenName" : "ESddas",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "residential clothes washers" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

@@ -1,0 +1,1926 @@
+{
+  "id" : "p5st-her9",
+  "name" : "ENERGY STAR Certified Residential Refrigerators",
+  "assetType" : "dataset",
+  "averageRating" : 0,
+  "category" : "Active Specifications",
+  "createdAt" : 1407430742,
+  "description" : "Certified models meet all ENERGY STAR requirements as listed in the Version 5.0 ENERGY STAR Program Requirements for Residential Refrigerators and Freezers that are effective as of September 15, 2014 or the Version 5.1 Program Requirements that are effective as of August 5, 2021. A detailed listing of key efficiency criteria are available at https://www.energystar.gov/products/appliances/refrigerators/key_product_criteria",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 909459,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 37988143,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1638805136,
+  "publicationGroup" : 1675783,
+  "publicationStage" : "published",
+  "rowIdentifierColumnId" : 552627789,
+  "rowsUpdatedAt" : 1796567334,
+  "rowsUpdatedBy" : "guxy-scz5",
+  "tableId" : 18524358,
+  "totalTimesRated" : 0,
+  "viewCount" : 81960,
+  "viewLastModified" : 1739912067,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1514388526,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 4266419,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1514388526,
+    "targetAudience" : "public",
+    "workflowId" : 2125,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "guxy-scz5",
+      "displayName" : "ESddas"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 552627789,
+    "name" : "ENERGY STAR Unique ID",
+    "dataTypeName" : "number",
+    "description" : "The ENERGY STAR Unique ID (ESUID) is a string of\nseven numbers EPA assigns to an ENERGY STAR model or set of models with unique\nperformance characteristics. This ESUID is unique to both the model and product\nspecification version and is assigned by EPA upon receipt of certification\ninformation from the certification body. Each row within the product list will\nhave a unique ESUID. Developers may wish to use this ESUID to track information\non certified models in their information systems.\n",
+    "fieldName" : "pd_id",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 21264288,
+    "width" : 115,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "4742219",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2453167",
+        "count" : "1"
+      }, {
+        "item" : "2209869",
+        "count" : "1"
+      }, {
+        "item" : "3419035",
+        "count" : "1"
+      }, {
+        "item" : "4708295",
+        "count" : "1"
+      }, {
+        "item" : "2399065",
+        "count" : "1"
+      }, {
+        "item" : "2380711",
+        "count" : "1"
+      }, {
+        "item" : "3629280",
+        "count" : "1"
+      }, {
+        "item" : "2380757",
+        "count" : "1"
+      }, {
+        "item" : "2372946",
+        "count" : "1"
+      }, {
+        "item" : "4682864",
+        "count" : "1"
+      }, {
+        "item" : "4702214",
+        "count" : "1"
+      }, {
+        "item" : "2231596",
+        "count" : "1"
+      }, {
+        "item" : "2324560",
+        "count" : "1"
+      }, {
+        "item" : "4675454",
+        "count" : "1"
+      }, {
+        "item" : "4480572",
+        "count" : "1"
+      }, {
+        "item" : "4714900",
+        "count" : "1"
+      }, {
+        "item" : "3531095",
+        "count" : "1"
+      }, {
+        "item" : "2470811",
+        "count" : "1"
+      }, {
+        "item" : "3530769",
+        "count" : "1"
+      }, {
+        "item" : "4517321",
+        "count" : "1"
+      } ],
+      "smallest" : "2206033",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 552627790,
+    "name" : "Brand Name",
+    "dataTypeName" : "text",
+    "description" : "An identifier assigned by the manufacturer or private labeler to a product or family/series of products for sales and marketing purposes.",
+    "fieldName" : "brand_name",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264289,
+    "width" : 220,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "ZLINE, HALLMAN, SAVALO",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Frigidaire",
+        "count" : "314"
+      }, {
+        "item" : "Midea",
+        "count" : "172"
+      }, {
+        "item" : "Whirlpool",
+        "count" : "159"
+      }, {
+        "item" : "Summit",
+        "count" : "148"
+      }, {
+        "item" : "LG",
+        "count" : "138"
+      }, {
+        "item" : "GE",
+        "count" : "131"
+      }, {
+        "item" : "Magic Chef",
+        "count" : "122"
+      }, {
+        "item" : "Galanz",
+        "count" : "115"
+      }, {
+        "item" : "upstreman",
+        "count" : "115"
+      }, {
+        "item" : "Vissani",
+        "count" : "113"
+      }, {
+        "item" : "Kenmore",
+        "count" : "106"
+      }, {
+        "item" : "Insignia",
+        "count" : "101"
+      }, {
+        "item" : "Samsung",
+        "count" : "101"
+      }, {
+        "item" : "KitchenAid",
+        "count" : "100"
+      }, {
+        "item" : "Hisense",
+        "count" : "93"
+      }, {
+        "item" : "VITARA",
+        "count" : "87"
+      }, {
+        "item" : "Marvel",
+        "count" : "80"
+      }, {
+        "item" : "Avanti",
+        "count" : "80"
+      }, {
+        "item" : "Thermador",
+        "count" : "77"
+      }, {
+        "item" : "Liebherr",
+        "count" : "75"
+      } ],
+      "smallest" : "ABL",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627791,
+    "name" : "Model Number",
+    "dataTypeName" : "text",
+    "description" : "A distinguishing, alphanumeric identifier, assigned to a product by the manufacturer or private labeler. The model number may include a wildcard that can be replaced by any letter or digit and still accurately capture what is covered by the model’s ENERGY STAR certification; an asterisk symbol (*) represents a letter, and a number symbol (#) a digit.",
+    "fieldName" : "model_number",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264290,
+    "width" : 244,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "ZWE23PSN****",
+      "null" : "0",
+      "top" : [ {
+        "item" : "PRRFD24C2AS",
+        "count" : "4"
+      }, {
+        "item" : "PRRFD24C2AS-OD",
+        "count" : "4"
+      }, {
+        "item" : "PRRFD24C2AP",
+        "count" : "4"
+      }, {
+        "item" : "CRSEH237A*",
+        "count" : "3"
+      }, {
+        "item" : "EFR323",
+        "count" : "3"
+      }, {
+        "item" : "RF004-175ASI-USZX",
+        "count" : "3"
+      }, {
+        "item" : "46-75625",
+        "count" : "3"
+      }, {
+        "item" : "93007",
+        "count" : "3"
+      }, {
+        "item" : "EFR180",
+        "count" : "3"
+      }, {
+        "item" : "BVIREF18W",
+        "count" : "3"
+      }, {
+        "item" : "CRSEH267A*",
+        "count" : "3"
+      }, {
+        "item" : "405.7562#42#",
+        "count" : "3"
+      }, {
+        "item" : "VTFR1804EBE",
+        "count" : "2"
+      }, {
+        "item" : "FFHT2045V*",
+        "count" : "2"
+      }, {
+        "item" : "WHD-113FSS1",
+        "count" : "2"
+      }, {
+        "item" : "MDBF18SS",
+        "count" : "2"
+      }, {
+        "item" : "RT180N3S*EH",
+        "count" : "2"
+      }, {
+        "item" : "MFF184W",
+        "count" : "2"
+      }, {
+        "item" : "CRNREF18BK-01",
+        "count" : "2"
+      }, {
+        "item" : "ARM17A5ABBT",
+        "count" : "2"
+      } ],
+      "smallest" : "0-3F6GK",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627792,
+    "name" : "Additional Model Information",
+    "dataTypeName" : "text",
+    "description" : "This column includes for the qualified model or family, family members, additional model names, model numbers and other identifying information associated with a product or family/series of products for sales and marketing purposes. Other identifying information includes, but is not limited to, SKUs, UPC codes, retail numbers, and/or descriptions of models included/not included in the reported Model Family.",
+    "fieldName" : "additional_model_information",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264291,
+    "width" : 306,
+    "cachedContents" : {
+      "non_null" : "689",
+      "largest" : "(Without Icemaker)",
+      "null" : "4322",
+      "top" : [ {
+        "item" : "*: Suffix could be from 0 to 9 or A to Z or blank to represent different unit color",
+        "count" : "20"
+      }, {
+        "item" : "* Suffix could be from 0 to 9 or A to Z or blank to represent different unit color",
+        "count" : "13"
+      }, {
+        "item" : "Icemaker-Ready Product (without icemaker)",
+        "count" : "9"
+      }, {
+        "item" : "Network Communication",
+        "count" : "9"
+      }, {
+        "item" : "Icemaker-Ready Product (with icemaker)",
+        "count" : "9"
+      }, {
+        "item" : "(Without icemaker)",
+        "count" : "7"
+      }, {
+        "item" : "*: Suffix could be from 0 to 9 or from A to Z or blank to represent different unit color.",
+        "count" : "7"
+      }, {
+        "item" : "Brand Name: Whirlpool",
+        "count" : "6"
+      }, {
+        "item" : "IceMaker-Ready Product (without icemaker)",
+        "count" : "6"
+      }, {
+        "item" : "IceMaker-Ready Product (with icemaker)",
+        "count" : "6"
+      }, {
+        "item" : "* Suffix could be from 0 to 9 or from A to Z or blank to represent different unit color.",
+        "count" : "6"
+      }, {
+        "item" : "with compressor B35C5B",
+        "count" : "5"
+      }, {
+        "item" : "with compressor VDK070SY",
+        "count" : "5"
+      }, {
+        "item" : "Employ compressor VFA090CY1",
+        "count" : "5"
+      }, {
+        "item" : "The symbols * may be replaced by A, B, C to Z, or blank, it means the color of enclosure.",
+        "count" : "5"
+      }, {
+        "item" : "with compressor VFA090CY1",
+        "count" : "5"
+      }, {
+        "item" : "Brand: Hisense (The symbols * may be replaced by A, B, C to Z, it means the color of enclosure.) (IceMaker-Ready Product (without icemaker))",
+        "count" : "4"
+      }, {
+        "item" : "# refer to color",
+        "count" : "4"
+      }, {
+        "item" : "* can be replaced by A to Z or 1 to 9 denotes products with features, which do not have an effect on energy performance",
+        "count" : "4"
+      }, {
+        "item" : "Brand: Hisense (The symbols * may be replaced by A, B, C to Z, it means the color of enclosure.) (IceMaker-Ready Product (with icemaker))",
+        "count" : "4"
+      } ],
+      "smallest" : "1st # refer to color, 2nd # is a revision number",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627793,
+    "name" : "UPC",
+    "dataTypeName" : "text",
+    "description" : "UPC codes provided by partners for ENERGY STAR certified products. The brand, model name and model number continue to serve as the identifiers used to establish certification. The UPC code data below is intended to aid in identification of ENERGY STAR models. UPC code data is not provided for all certified models.",
+    "fieldName" : "upc",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 139291382,
+    "cachedContents" : {
+      "non_null" : "2811",
+      "largest" : "990312562894",
+      "null" : "2200",
+      "top" : [ {
+        "item" : "084691869214;084691869221;084691869238",
+        "count" : "16"
+      }, {
+        "item" : "739608614356",
+        "count" : "14"
+      }, {
+        "item" : "739608614349",
+        "count" : "10"
+      }, {
+        "item" : "634562714848",
+        "count" : "9"
+      }, {
+        "item" : "084691869184",
+        "count" : "8"
+      }, {
+        "item" : "843086123771",
+        "count" : "6"
+      }, {
+        "item" : "084691869207",
+        "count" : "5"
+      }, {
+        "item" : "6951220000000",
+        "count" : "5"
+      }, {
+        "item" : "850084215889",
+        "count" : "4"
+      }, {
+        "item" : "646328013218",
+        "count" : "4"
+      }, {
+        "item" : "850084215872",
+        "count" : "4"
+      }, {
+        "item" : "860005414734",
+        "count" : "4"
+      }, {
+        "item" : "646328013003",
+        "count" : "4"
+      }, {
+        "item" : "6951220000000;6975400000000",
+        "count" : "4"
+      }, {
+        "item" : "822733449037",
+        "count" : "4"
+      }, {
+        "item" : "58465808778",
+        "count" : "4"
+      }, {
+        "item" : "190873013648",
+        "count" : "4"
+      }, {
+        "item" : "646328013010",
+        "count" : "4"
+      }, {
+        "item" : "850084215865",
+        "count" : "4"
+      }, {
+        "item" : "7315090000000",
+        "count" : "3"
+      } ],
+      "smallest" : "00850072738192;00850072738208;00850072738215",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : { }
+  }, {
+    "id" : 552627794,
+    "name" : "Type",
+    "dataTypeName" : "text",
+    "description" : "This shows the configuration of the refrigerator or cooler.",
+    "fieldName" : "type",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264292,
+    "width" : 148,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "Upright Freezer",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Compact Refrigerator",
+        "count" : "1787"
+      }, {
+        "item" : "Bottom Freezer",
+        "count" : "1732"
+      }, {
+        "item" : "Top Freezer",
+        "count" : "852"
+      }, {
+        "item" : "Freezerless and Single Door",
+        "count" : "316"
+      }, {
+        "item" : "Compact Cooler",
+        "count" : "131"
+      }, {
+        "item" : "Side-by-Side",
+        "count" : "128"
+      }, {
+        "item" : "Cooler",
+        "count" : "60"
+      }, {
+        "item" : "Upright Freezer",
+        "count" : "4"
+      }, {
+        "item" : "Chest Freezer",
+        "count" : "1"
+      } ],
+      "smallest" : "Bottom Freezer",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627795,
+    "name" : "Product Class",
+    "dataTypeName" : "text",
+    "description" : "Classification of products by the type of energy used or by capacity or other performance-related features that affect efficiency. Different ENERGY STAR levels may apply to different product classes.",
+    "fieldName" : "product_class",
+    "position" : 7,
+    "renderTypeName" : "text",
+    "tableColumnId" : 38485436,
+    "width" : 100,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "9I-BI - Built-In upright freezers with automatic defrost with an automatic icemaker",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3 - Refrigerator-freezers - automatic defrost with top-mounted freezer without an automatic ice maker",
+        "count" : "704"
+      }, {
+        "item" : "13A - Compact All-Refrigerators - automatic defrost",
+        "count" : "653"
+      }, {
+        "item" : "5I - Refrigerator-freezers - automatic defrost with bottom-mounted freezer with an automatic icemaker without through-the-door ice service",
+        "count" : "642"
+      }, {
+        "item" : "11A - Compact All-Refrigerator - manual defrost",
+        "count" : "638"
+      }, {
+        "item" : "5 - Refrigerator-freezers - automatic defrost with bottom-mounted freezer without an automatic ice maker",
+        "count" : "460"
+      }, {
+        "item" : "12 - Compact Refrigerator-Freezer - partial automatic defrost",
+        "count" : "419"
+      }, {
+        "item" : "5A - Refrigerator-freezers - automatic defrost with bottom-mounted freezer with through-the-door ice service",
+        "count" : "336"
+      }, {
+        "item" : "5I-BI - Built-In Refrigerator-freezers - automatic defrost with bottom-mounted freezer with an automatic icemaker without through-the-door ice service",
+        "count" : "253"
+      }, {
+        "item" : "3A - All-Refrigerators - automatic defrost",
+        "count" : "171"
+      }, {
+        "item" : "3I - Refrigerator-freezer - automatic defrost with op-mounted freezer with automatic icemaker without through-the-door ice",
+        "count" : "148"
+      }, {
+        "item" : "3A-BI - Built-In All-Refrigerators - automatic defrost",
+        "count" : "136"
+      }, {
+        "item" : "3 - Freestanding Compact Cooler",
+        "count" : "89"
+      }, {
+        "item" : "7 - Refrigerator-freezers - automatic defrost with side-mounted freezer with through-the-door ice service",
+        "count" : "75"
+      }, {
+        "item" : "1 - Built-in Compact Cooler",
+        "count" : "42"
+      }, {
+        "item" : "5-BI - Built-In Refrigerator-freezers - automatic defrost with bottom-mounted freezer without an automatic icemaker",
+        "count" : "41"
+      }, {
+        "item" : "2 - Built-in Cooler",
+        "count" : "38"
+      }, {
+        "item" : "11 - Compact Refrigerator and Refrigerator-Freezer other than All-Refrigerator - manual defrost",
+        "count" : "28"
+      }, {
+        "item" : "13 - Compact refrigerator-freezers - automatic defrost with top-mounted freezer",
+        "count" : "26"
+      }, {
+        "item" : "7-BI -Built-in refrigerator-freezers - automatic defrost with side-mounted freezer with through-the-door ice service",
+        "count" : "25"
+      }, {
+        "item" : "4 - Freestanding Cooler",
+        "count" : "22"
+      } ],
+      "smallest" : "11A - Compact All-Refrigerator - manual defrost",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : { }
+  }, {
+    "id" : 552627796,
+    "name" : "Defrost Type",
+    "dataTypeName" : "text",
+    "description" : "This is the type of defrost function. Automatic, manual, and partial automatic are the standard defrost types.",
+    "fieldName" : "defrost_type",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264293,
+    "width" : 161,
+    "cachedContents" : {
+      "non_null" : "4820",
+      "largest" : "Manual",
+      "null" : "191",
+      "top" : [ {
+        "item" : "Automatic",
+        "count" : "4146"
+      }, {
+        "item" : "Manual",
+        "count" : "674"
+      } ],
+      "smallest" : "Automatic",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627797,
+    "name" : "Compact",
+    "dataTypeName" : "text",
+    "description" : "Designation for refrigerators, refrigerator-freezers, and coolers with a total volume of less than 7.75 cubic feet and 36 inches or less in height.",
+    "fieldName" : "compact",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264294,
+    "width" : 150,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "3089"
+      }, {
+        "item" : "Yes",
+        "count" : "1922"
+      } ],
+      "smallest" : "No",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627798,
+    "name" : "Built-in",
+    "dataTypeName" : "text",
+    "description" : "Built-in refrigerators are designed to be installed totally encased by kitchen cabinets.",
+    "fieldName" : "built_in",
+    "position" : 10,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264295,
+    "width" : 141,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "4470"
+      }, {
+        "item" : "Yes",
+        "count" : "541"
+      } ],
+      "smallest" : "No",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627799,
+    "name" : "Thru the Door Dispenser",
+    "dataTypeName" : "text",
+    "description" : "Allows access to ice and/or water through an exterior dispenser. Automatic icemakers and through the door dispensers offer convenience but they can increase energy use by 14-20%.",
+    "fieldName" : "thru_the_door_dispenser",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264296,
+    "width" : 225,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "4574"
+      }, {
+        "item" : "Yes",
+        "count" : "437"
+      } ],
+      "smallest" : "No",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627800,
+    "name" : "Ice Maker",
+    "dataTypeName" : "text",
+    "description" : "Included in some refrigerators for making ice cubes.",
+    "fieldName" : "ice_maker",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264297,
+    "width" : 152,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "3507"
+      }, {
+        "item" : "Yes",
+        "count" : "1504"
+      } ],
+      "smallest" : "No",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627801,
+    "name" : "Counter Depth",
+    "dataTypeName" : "text",
+    "description" : "This refrigerator or cooler design is approximately 24 inches deep without the door, making them nearly flush with standard kitchen cabinets. With the doors, they are generally 27-29 inches deep.",
+    "fieldName" : "standard_or_counter_depth",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264298,
+    "width" : 238,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "3964"
+      }, {
+        "item" : "Yes",
+        "count" : "1047"
+      } ],
+      "smallest" : "No",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627802,
+    "name" : "Height (in)",
+    "dataTypeName" : "number",
+    "description" : "Measured from the floor to top of hinge.",
+    "fieldName" : "height_in",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 21264299,
+    "width" : 141,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "85",
+      "null" : "0",
+      "top" : [ {
+        "item" : "70.1",
+        "count" : "222"
+      }, {
+        "item" : "70",
+        "count" : "210"
+      }, {
+        "item" : "66.6",
+        "count" : "160"
+      }, {
+        "item" : "69.9",
+        "count" : "148"
+      }, {
+        "item" : "34",
+        "count" : "148"
+      }, {
+        "item" : "70.3",
+        "count" : "126"
+      }, {
+        "item" : "84",
+        "count" : "111"
+      }, {
+        "item" : "34.1",
+        "count" : "110"
+      }, {
+        "item" : "83.6",
+        "count" : "94"
+      }, {
+        "item" : "33.9",
+        "count" : "93"
+      }, {
+        "item" : "67",
+        "count" : "89"
+      }, {
+        "item" : "19",
+        "count" : "86"
+      }, {
+        "item" : "32.7",
+        "count" : "83"
+      }, {
+        "item" : "33",
+        "count" : "78"
+      }, {
+        "item" : "33.5",
+        "count" : "74"
+      }, {
+        "item" : "83.7",
+        "count" : "73"
+      }, {
+        "item" : "66.5",
+        "count" : "72"
+      }, {
+        "item" : "59.8",
+        "count" : "69"
+      }, {
+        "item" : "66.4",
+        "count" : "68"
+      }, {
+        "item" : "69",
+        "count" : "68"
+      } ],
+      "smallest" : "14",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 552627803,
+    "name" : "Width (in)",
+    "dataTypeName" : "number",
+    "description" : "Measured from side to side.",
+    "fieldName" : "width_in",
+    "position" : 15,
+    "renderTypeName" : "number",
+    "tableColumnId" : 21264300,
+    "width" : 135,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "73.2",
+      "null" : "0",
+      "top" : [ {
+        "item" : "35.8",
+        "count" : "341"
+      }, {
+        "item" : "36",
+        "count" : "287"
+      }, {
+        "item" : "24",
+        "count" : "208"
+      }, {
+        "item" : "23.8",
+        "count" : "192"
+      }, {
+        "item" : "18.5",
+        "count" : "190"
+      }, {
+        "item" : "29.5",
+        "count" : "179"
+      }, {
+        "item" : "28",
+        "count" : "167"
+      }, {
+        "item" : "30",
+        "count" : "165"
+      }, {
+        "item" : "29.7",
+        "count" : "165"
+      }, {
+        "item" : "17.8",
+        "count" : "130"
+      }, {
+        "item" : "18.6",
+        "count" : "120"
+      }, {
+        "item" : "23.4",
+        "count" : "119"
+      }, {
+        "item" : "35.9",
+        "count" : "118"
+      }, {
+        "item" : "23.6",
+        "count" : "118"
+      }, {
+        "item" : "17.5",
+        "count" : "108"
+      }, {
+        "item" : "18.7",
+        "count" : "101"
+      }, {
+        "item" : "19",
+        "count" : "101"
+      }, {
+        "item" : "29.9",
+        "count" : "94"
+      }, {
+        "item" : "29.8",
+        "count" : "87"
+      }, {
+        "item" : "32.7",
+        "count" : "80"
+      } ],
+      "smallest" : "14.8",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 552627804,
+    "name" : "Capacity (Total Volume) (ft3)",
+    "dataTypeName" : "number",
+    "description" : "The total interior volume of the refrigerator, including both the refrigerator and freezer compartments. Generally, the larger the refrigerator, the greater the energy consumption.",
+    "fieldName" : "capacity_total_volume_ft3",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 21264301,
+    "width" : 188,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "31.7",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3.2",
+        "count" : "250"
+      }, {
+        "item" : "1.6",
+        "count" : "142"
+      }, {
+        "item" : "3.1",
+        "count" : "134"
+      }, {
+        "item" : "4.4",
+        "count" : "122"
+      }, {
+        "item" : "1.7",
+        "count" : "118"
+      }, {
+        "item" : "3.3",
+        "count" : "116"
+      }, {
+        "item" : "18.0",
+        "count" : "113"
+      }, {
+        "item" : "18.1",
+        "count" : "109"
+      }, {
+        "item" : "4.5",
+        "count" : "90"
+      }, {
+        "item" : "18.7",
+        "count" : "74"
+      }, {
+        "item" : "17.5",
+        "count" : "73"
+      }, {
+        "item" : "18.2",
+        "count" : "68"
+      }, {
+        "item" : "5.1",
+        "count" : "61"
+      }, {
+        "item" : "2.7",
+        "count" : "58"
+      }, {
+        "item" : "10.1",
+        "count" : "56"
+      }, {
+        "item" : "11.5",
+        "count" : "54"
+      }, {
+        "item" : "3.0",
+        "count" : "51"
+      }, {
+        "item" : "7.5",
+        "count" : "50"
+      }, {
+        "item" : "2.6",
+        "count" : "49"
+      }, {
+        "item" : "22.5",
+        "count" : "47"
+      } ],
+      "smallest" : "1.0",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 552627805,
+    "name" : "Adjusted Volume (ft3)",
+    "dataTypeName" : "number",
+    "description" : "This is a figure accounting for the fact that freezers require more energy than refrigerators per unit of actual volume, because they are colder. The adjusted volume is the sum of the fresh food compartment volume, the cooler compartment volume, and the product of an adjustment factor and the net freezer compartment volume in cubic feet. It is used to determine the federal energy conservation standards for refrigerators, freezers, and coolers. Adjusted Volume = Fresh Food Volume + Cooler Volume + (1.76 x Freezer Volume).",
+    "fieldName" : "adjusted_volume_ft3",
+    "position" : 17,
+    "renderTypeName" : "number",
+    "tableColumnId" : 21264302,
+    "width" : 219,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "39.5",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3.2",
+        "count" : "208"
+      }, {
+        "item" : "1.6",
+        "count" : "140"
+      }, {
+        "item" : "4.4",
+        "count" : "124"
+      }, {
+        "item" : "3.3",
+        "count" : "121"
+      }, {
+        "item" : "1.7",
+        "count" : "114"
+      }, {
+        "item" : "3.8",
+        "count" : "112"
+      }, {
+        "item" : "21.1",
+        "count" : "90"
+      }, {
+        "item" : "21.7",
+        "count" : "85"
+      }, {
+        "item" : "5.4",
+        "count" : "75"
+      }, {
+        "item" : "22.0",
+        "count" : "73"
+      }, {
+        "item" : "25.0",
+        "count" : "70"
+      }, {
+        "item" : "23.0",
+        "count" : "68"
+      }, {
+        "item" : "5.1",
+        "count" : "68"
+      }, {
+        "item" : "21.8",
+        "count" : "65"
+      }, {
+        "item" : "17.0",
+        "count" : "62"
+      }, {
+        "item" : "14.0",
+        "count" : "59"
+      }, {
+        "item" : "2.7",
+        "count" : "58"
+      }, {
+        "item" : "21.0",
+        "count" : "58"
+      }, {
+        "item" : "22.7",
+        "count" : "56"
+      }, {
+        "item" : "5.2",
+        "count" : "55"
+      } ],
+      "smallest" : "1.0",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 552627806,
+    "name" : "Annual Energy Use (kWh/yr)",
+    "dataTypeName" : "number",
+    "description" : "This number is the estimated annual energy use in kWh/year of the refrigerator or cooler under typical conditions. Your actual energy consumption will vary depending on how you use your refrigerator or cooler, such as frequency of opening and closing, surrounding room temperature, and how full the unit is kept. This figure is calculated according to U.S. Department of Energy test procedures.",
+    "fieldName" : "annual_energy_use_kwh_yr",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 21264303,
+    "width" : 250,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "805",
+      "null" : "0",
+      "top" : [ {
+        "item" : "218",
+        "count" : "89"
+      }, {
+        "item" : "320",
+        "count" : "87"
+      }, {
+        "item" : "208",
+        "count" : "80"
+      }, {
+        "item" : "220",
+        "count" : "69"
+      }, {
+        "item" : "228",
+        "count" : "66"
+      }, {
+        "item" : "362",
+        "count" : "61"
+      }, {
+        "item" : "297",
+        "count" : "58"
+      }, {
+        "item" : "270",
+        "count" : "58"
+      }, {
+        "item" : "206",
+        "count" : "53"
+      }, {
+        "item" : "333",
+        "count" : "53"
+      }, {
+        "item" : "215",
+        "count" : "53"
+      }, {
+        "item" : "345",
+        "count" : "52"
+      }, {
+        "item" : "344",
+        "count" : "49"
+      }, {
+        "item" : "347",
+        "count" : "48"
+      }, {
+        "item" : "259",
+        "count" : "48"
+      }, {
+        "item" : "260",
+        "count" : "46"
+      }, {
+        "item" : "245",
+        "count" : "44"
+      }, {
+        "item" : "367",
+        "count" : "43"
+      }, {
+        "item" : "269",
+        "count" : "42"
+      }, {
+        "item" : "197",
+        "count" : "41"
+      } ],
+      "smallest" : "42",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 552627807,
+    "name" : "US Federal Standard (kWh/yr)",
+    "dataTypeName" : "number",
+    "description" : "The U.S. federal standard is the maximum energy consumption in kWh/year allowed by the U.S. Department of Energy for a refrigerator or cooler of this particular configuration and size.",
+    "fieldName" : "us_federal_standard_kwh_yr",
+    "position" : 19,
+    "renderTypeName" : "number",
+    "tableColumnId" : 21264304,
+    "width" : 265,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "885",
+      "null" : "0",
+      "top" : [ {
+        "item" : "232",
+        "count" : "177"
+      }, {
+        "item" : "244",
+        "count" : "154"
+      }, {
+        "item" : "358",
+        "count" : "116"
+      }, {
+        "item" : "254",
+        "count" : "92"
+      }, {
+        "item" : "275",
+        "count" : "66"
+      }, {
+        "item" : "290",
+        "count" : "63"
+      }, {
+        "item" : "385",
+        "count" : "57"
+      }, {
+        "item" : "300",
+        "count" : "56"
+      }, {
+        "item" : "245",
+        "count" : "53"
+      }, {
+        "item" : "289",
+        "count" : "53"
+      }, {
+        "item" : "404",
+        "count" : "51"
+      }, {
+        "item" : "403",
+        "count" : "51"
+      }, {
+        "item" : "306",
+        "count" : "50"
+      }, {
+        "item" : "284",
+        "count" : "49"
+      }, {
+        "item" : "239",
+        "count" : "49"
+      }, {
+        "item" : "332",
+        "count" : "47"
+      }, {
+        "item" : "371",
+        "count" : "46"
+      }, {
+        "item" : "444",
+        "count" : "46"
+      }, {
+        "item" : "368",
+        "count" : "46"
+      }, {
+        "item" : "409",
+        "count" : "46"
+      } ],
+      "smallest" : "168",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 552627808,
+    "name" : "Percent Less Energy Use than US Federal Standard",
+    "dataTypeName" : "number",
+    "description" : "ENERGY STAR certified refrigerators and coolers must generally exceed the U.S. federal standard by at least 10%. This column tells you by how much each model exceeds the standard.",
+    "fieldName" : "percent_less_energy_use_than_us_federal_standard",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 21264305,
+    "width" : 387,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "78",
+      "null" : "0",
+      "top" : [ {
+        "item" : "10",
+        "count" : "2287"
+      }, {
+        "item" : "11",
+        "count" : "1228"
+      }, {
+        "item" : "5",
+        "count" : "190"
+      }, {
+        "item" : "15",
+        "count" : "160"
+      }, {
+        "item" : "12",
+        "count" : "131"
+      }, {
+        "item" : "14",
+        "count" : "96"
+      }, {
+        "item" : "13",
+        "count" : "85"
+      }, {
+        "item" : "21",
+        "count" : "81"
+      }, {
+        "item" : "19",
+        "count" : "75"
+      }, {
+        "item" : "20",
+        "count" : "67"
+      }, {
+        "item" : "28",
+        "count" : "59"
+      }, {
+        "item" : "32",
+        "count" : "59"
+      }, {
+        "item" : "25",
+        "count" : "45"
+      }, {
+        "item" : "16",
+        "count" : "39"
+      }, {
+        "item" : "22",
+        "count" : "35"
+      }, {
+        "item" : "30",
+        "count" : "31"
+      }, {
+        "item" : "26",
+        "count" : "29"
+      }, {
+        "item" : "24",
+        "count" : "24"
+      }, {
+        "item" : "29",
+        "count" : "24"
+      }, {
+        "item" : "31",
+        "count" : "22"
+      } ],
+      "smallest" : "-14",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "precisionStyle" : "percentage",
+      "percentScale" : "100",
+      "view" : "percent_bar_and_text",
+      "noCommas" : "false",
+      "align" : "right"
+    }
+  }, {
+    "id" : 552627809,
+    "name" : "Refrigerant Type",
+    "dataTypeName" : "text",
+    "description" : "Indicates the type of refrigerant used in the model.",
+    "fieldName" : "refrigerant_type",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 109552984,
+    "cachedContents" : {
+      "non_null" : "1614",
+      "largest" : "R-600a,R600a/20g(0.705 ounces)",
+      "null" : "3397",
+      "top" : [ {
+        "item" : "R-600a",
+        "count" : "1498"
+      }, {
+        "item" : "R-600a,R600a/20g(0.705 ounces)",
+        "count" : "29"
+      }, {
+        "item" : "R-600a,R600a/0.634(oz)",
+        "count" : "26"
+      }, {
+        "item" : "R-600a,GWP:3 | Lower GWP",
+        "count" : "16"
+      }, {
+        "item" : "R600a/1.411(oz)",
+        "count" : "12"
+      }, {
+        "item" : "R600a/0.600(oz)",
+        "count" : "8"
+      }, {
+        "item" : "R-600a,2.12",
+        "count" : "7"
+      }, {
+        "item" : "R-134a",
+        "count" : "6"
+      }, {
+        "item" : "R600a/0.705 (oz)",
+        "count" : "6"
+      }, {
+        "item" : "R-600a,1.9",
+        "count" : "3"
+      }, {
+        "item" : "R-600a,2.29",
+        "count" : "1"
+      }, {
+        "item" : "R-600a,2.26",
+        "count" : "1"
+      }, {
+        "item" : "R600a",
+        "count" : "1"
+      } ],
+      "smallest" : "R-134a",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : { }
+  }, {
+    "id" : 552627820,
+    "name" : "Refrigerant with GWP",
+    "dataTypeName" : "text",
+    "description" : "Refrigerants are substances that cool or heat and are often used in refrigeration and HVAC equipment. Many refrigerants are harmful atmospheric pollutants that have a high global warming potential (GWP). Lower-GWP alternative refrigerant options for residential refrigerators include R-600a and R-441A.",
+    "fieldName" : "refrigerant_with_gwp",
+    "position" : 22,
+    "renderTypeName" : "text",
+    "tableColumnId" : 140214069,
+    "cachedContents" : {
+      "non_null" : "1614",
+      "largest" : "R-600a (GWP:3 | Lower GWP), R-600a (GWP:3 | Lower GWP)",
+      "null" : "3397",
+      "top" : [ {
+        "item" : "R-600a (GWP:3 | Lower GWP)",
+        "count" : "1553"
+      }, {
+        "item" : "R-600a (GWP:3 | Lower GWP), R-600a (GWP:3 | Lower GWP)",
+        "count" : "55"
+      }, {
+        "item" : "R-134a (GWP:1430)",
+        "count" : "6"
+      } ],
+      "smallest" : "R-134a (GWP:1430)",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : { }
+  }, {
+    "id" : 552627810,
+    "name" : "Connected Functionality",
+    "dataTypeName" : "text",
+    "description" : "Indicates whether the model offers advanced controls and increased functionality such as sending notifications when the refrigerator or cooler door is not closed or allowing for a service center to remotely diagnose problems. Refrigerators or coolers with connected functionality are smart grid ready; if linked with your energy provider or an energy management system these products can dynamically adjust their energy use, potentially lowering your electric bill.",
+    "fieldName" : "connected_functionality",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264306,
+    "width" : 163,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "4724"
+      }, {
+        "item" : "Yes",
+        "count" : "287"
+      } ],
+      "smallest" : "No",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627811,
+    "name" : "Connects Using",
+    "dataTypeName" : "text",
+    "description" : "Provides guidance about what you need in your home to enable connected capabilities like smart phone control, e.g. ‘WiFi’ or Zigbee.",
+    "fieldName" : "connects_using",
+    "position" : 24,
+    "renderTypeName" : "text",
+    "tableColumnId" : 35409346,
+    "width" : 189,
+    "cachedContents" : {
+      "non_null" : "277",
+      "largest" : "Wi-Fi,2.4 / 5GHz IEEE 802.11abgn",
+      "null" : "4734",
+      "top" : [ {
+        "item" : "Wi-Fi",
+        "count" : "276"
+      }, {
+        "item" : "Wi-Fi,2.4 / 5GHz IEEE 802.11abgn",
+        "count" : "1"
+      } ],
+      "smallest" : "Wi-Fi",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : { }
+  }, {
+    "id" : 552627812,
+    "name" : "Connected Functionality Tested",
+    "dataTypeName" : "text",
+    "description" : "Refrigerator models listed with Connected Functionality must be tested using the ENERGY STAR Test Method to Validate Demand Response to verify the model’s Demand Response (DR) Functionality. Coolers are not required to be tested. \n",
+    "fieldName" : "connected_functionality_tested",
+    "position" : 25,
+    "renderTypeName" : "text",
+    "tableColumnId" : 138966282,
+    "cachedContents" : {
+      "non_null" : "421",
+      "largest" : "Yes",
+      "null" : "4590",
+      "top" : [ {
+        "item" : "Yes",
+        "count" : "263"
+      }, {
+        "item" : "No",
+        "count" : "158"
+      } ],
+      "smallest" : "No",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : { }
+  }, {
+    "id" : 552627813,
+    "name" : "Communication Standard Application Layer",
+    "dataTypeName" : "text",
+    "description" : "Open Standard - Application Layer include SEP 1.x, SEP2.x, OpenADR, etc.",
+    "fieldName" : "communication_standard_application_layer",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 35409424,
+    "width" : 331,
+    "cachedContents" : {
+      "non_null" : "265",
+      "largest" : "XMPP https://tools.ietf.org/html/rfc6120 TLS https://tools.ietf.org/html/rfc5246",
+      "null" : "4746",
+      "top" : [ {
+        "item" : "ThinQ",
+        "count" : "105"
+      }, {
+        "item" : "Smart Energy Profile (SEP) 2.x",
+        "count" : "87"
+      }, {
+        "item" : "XMPP https://tools.ietf.org/html/rfc6120 TLS https://tools.ietf.org/html/rfc5246",
+        "count" : "54"
+      }, {
+        "item" : "OpenADR",
+        "count" : "18"
+      }, {
+        "item" : "MQTT over IPV4",
+        "count" : "1"
+      } ],
+      "smallest" : "MQTT over IPV4",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : { }
+  }, {
+    "id" : 552627814,
+    "name" : "Direct on-premises Open-standard Based Interconnection",
+    "dataTypeName" : "text",
+    "description" : "Connected appliances may or may not enable open-standards connectivity in the home. Consider the following illustrative examples: \"Yes\" An appliance that can directly communicate using Wi-Fi and OpenADR, or wired Ethernet and SEP 2.x; \"No\" An appliance that uses proprietary communications to/from the cloud, and is capable of supporting open-standards communications only in the cloud.",
+    "fieldName" : "direct_on_premises_open_standard_based_interconnection",
+    "position" : 27,
+    "renderTypeName" : "text",
+    "tableColumnId" : 35409431,
+    "width" : 414,
+    "cachedContents" : {
+      "non_null" : "270",
+      "largest" : "Yes",
+      "null" : "4741",
+      "top" : [ {
+        "item" : "Yes",
+        "count" : "208"
+      }, {
+        "item" : "No",
+        "count" : "62"
+      } ],
+      "smallest" : "No",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : { }
+  }, {
+    "id" : 552627815,
+    "name" : "Date Available On Market",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date that the model is available for purchase.",
+    "fieldName" : "date_available_on_market",
+    "position" : 28,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 21264308,
+    "width" : 232,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "2026-12-05T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2021-03-22T00:00:00.000",
+        "count" : "88"
+      }, {
+        "item" : "2025-05-15T00:00:00.000",
+        "count" : "49"
+      }, {
+        "item" : "2021-01-04T00:00:00.000",
+        "count" : "46"
+      }, {
+        "item" : "2025-09-01T00:00:00.000",
+        "count" : "42"
+      }, {
+        "item" : "2026-07-15T00:00:00.000",
+        "count" : "39"
+      }, {
+        "item" : "2024-09-15T00:00:00.000",
+        "count" : "37"
+      }, {
+        "item" : "2022-05-27T00:00:00.000",
+        "count" : "37"
+      }, {
+        "item" : "2023-06-20T00:00:00.000",
+        "count" : "35"
+      }, {
+        "item" : "2025-05-19T00:00:00.000",
+        "count" : "34"
+      }, {
+        "item" : "2024-06-03T00:00:00.000",
+        "count" : "34"
+      }, {
+        "item" : "2025-01-01T00:00:00.000",
+        "count" : "33"
+      }, {
+        "item" : "2026-02-12T00:00:00.000",
+        "count" : "33"
+      }, {
+        "item" : "2026-08-01T00:00:00.000",
+        "count" : "33"
+      }, {
+        "item" : "2022-09-29T00:00:00.000",
+        "count" : "33"
+      }, {
+        "item" : "2023-07-25T00:00:00.000",
+        "count" : "32"
+      }, {
+        "item" : "2019-09-01T00:00:00.000",
+        "count" : "31"
+      }, {
+        "item" : "2024-05-11T00:00:00.000",
+        "count" : "31"
+      }, {
+        "item" : "2026-11-01T00:00:00.000",
+        "count" : "31"
+      }, {
+        "item" : "2018-01-22T00:00:00.000",
+        "count" : "29"
+      }, {
+        "item" : "2025-03-01T00:00:00.000",
+        "count" : "28"
+      } ],
+      "smallest" : "2012-05-10T00:00:00.000",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627816,
+    "name" : "Date Certified",
+    "dataTypeName" : "calendar_date",
+    "description" : "The date on which the product was confirmed to meet the ENERGY STAR specification.",
+    "fieldName" : "date_qualified",
+    "position" : 29,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 21264309,
+    "width" : 174,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "2026-12-02T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2021-06-23T00:00:00.000",
+        "count" : "86"
+      }, {
+        "item" : "2026-01-07T00:00:00.000",
+        "count" : "60"
+      }, {
+        "item" : "2025-05-15T00:00:00.000",
+        "count" : "52"
+      }, {
+        "item" : "2021-01-20T00:00:00.000",
+        "count" : "46"
+      }, {
+        "item" : "2024-06-03T00:00:00.000",
+        "count" : "39"
+      }, {
+        "item" : "2026-07-27T00:00:00.000",
+        "count" : "38"
+      }, {
+        "item" : "2022-02-16T00:00:00.000",
+        "count" : "37"
+      }, {
+        "item" : "2024-09-12T00:00:00.000",
+        "count" : "37"
+      }, {
+        "item" : "2025-08-13T00:00:00.000",
+        "count" : "36"
+      }, {
+        "item" : "2022-11-10T00:00:00.000",
+        "count" : "35"
+      }, {
+        "item" : "2025-05-21T00:00:00.000",
+        "count" : "30"
+      }, {
+        "item" : "2026-02-12T00:00:00.000",
+        "count" : "30"
+      }, {
+        "item" : "2024-08-20T00:00:00.000",
+        "count" : "29"
+      }, {
+        "item" : "2019-08-07T00:00:00.000",
+        "count" : "29"
+      }, {
+        "item" : "2025-12-08T00:00:00.000",
+        "count" : "27"
+      }, {
+        "item" : "2025-02-21T00:00:00.000",
+        "count" : "27"
+      }, {
+        "item" : "2022-08-08T00:00:00.000",
+        "count" : "27"
+      }, {
+        "item" : "2023-05-25T00:00:00.000",
+        "count" : "26"
+      }, {
+        "item" : "2024-12-12T00:00:00.000",
+        "count" : "26"
+      }, {
+        "item" : "2018-12-20T00:00:00.000",
+        "count" : "24"
+      } ],
+      "smallest" : "2014-03-07T00:00:00.000",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "view" : "date",
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627817,
+    "name" : "Markets",
+    "dataTypeName" : "text",
+    "description" : "Includes products sold in the U.S. and/or Canada and other ENERGY STAR partner countries.",
+    "fieldName" : "markets",
+    "position" : 30,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264310,
+    "width" : 184,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "United States, Canada",
+      "null" : "0",
+      "top" : [ {
+        "item" : "United States, Canada",
+        "count" : "4077"
+      }, {
+        "item" : "United States",
+        "count" : "589"
+      }, {
+        "item" : "Canada",
+        "count" : "345"
+      } ],
+      "smallest" : "Canada",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627818,
+    "name" : "CB Model Identifier",
+    "dataTypeName" : "text",
+    "description" : "A unique string of characters assigned by certification\nbodies (CBs) to identify a model or set of models with the same performance\ncharacteristics. This identifier should remain the same for a model even if it\nis recertified to a new version of an ENERGY STAR specification. This string of\ncharacters is determined by CBs and is not the ENERGY STAR Unique ID assigned\nby EPA.\n",
+    "fieldName" : "energy_star_model_identifier",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264311,
+    "width" : 384,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "WCN311942G",
+      "null" : "0",
+      "top" : [ {
+        "item" : "ES_31708_RS2474S3**#_021620232242244_2166008",
+        "count" : "1"
+      }, {
+        "item" : "ES_1123206_GTE18NSW****_05292024144106_80212180",
+        "count" : "1"
+      }, {
+        "item" : "ES_Marvel Refrigeration_LN24REF*_061120211417667_1043036",
+        "count" : "1"
+      }, {
+        "item" : "ES_1108549_GLR40T**E_09302020052229_80056439",
+        "count" : "1"
+      }, {
+        "item" : "ES_1144488_FR17B_08082022101727_2004309",
+        "count" : "1"
+      }, {
+        "item" : "ES_1110877_RB15N6A*E_02022019123401_70210553",
+        "count" : "1"
+      }, {
+        "item" : "ES_1117600_PRN7105HW_05292024162948_80209409",
+        "count" : "1"
+      }, {
+        "item" : "ES_0031682_DPF074B2BSLDB-6_02242021014610_80069657",
+        "count" : "1"
+      }, {
+        "item" : "ES_0092282_LRF1087B_05152023120911_80168474",
+        "count" : "1"
+      }, {
+        "item" : "ES_1110877_RB11N6C*E_04132022024123_80099703",
+        "count" : "1"
+      }, {
+        "item" : "ES_1118034_LF24C8200*_12112024112104_80230927",
+        "count" : "1"
+      }, {
+        "item" : "ES_1147715_KM-RER36-SWPR_03222025103751_5871850",
+        "count" : "1"
+      }, {
+        "item" : "ES_1147781_MR421S_07212022084352_80127033",
+        "count" : "1"
+      }, {
+        "item" : "ES_0031682_DFF180BT1SLDBR_08282026095628_80311627",
+        "count" : "1"
+      }, {
+        "item" : "ES_1126481_BRF1600GIMB7_01282025112751_80237436",
+        "count" : "1"
+      }, {
+        "item" : "ES_0092257_WB0440ARB**_02192025093147_80175842",
+        "count" : "1"
+      }, {
+        "item" : "CER_1021080_GRTE2055A*_12112024125705",
+        "count" : "1"
+      }, {
+        "item" : "ES_1147033_EA24F_11092023103500_0000001",
+        "count" : "1"
+      }, {
+        "item" : "ES_1142511_FFFFD1738-28BLK-RS_02132026103099_80261190",
+        "count" : "1"
+      }, {
+        "item" : "ES_1145374_GCCF-B26LA0-1_08282025054110_7689157",
+        "count" : "1"
+      } ],
+      "smallest" : "C5250",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "align" : "left"
+    }
+  }, {
+    "id" : 552627819,
+    "name" : "Meets ENERGY STAR Most Efficient 2025 Criteria",
+    "dataTypeName" : "text",
+    "description" : "Indicates models meeting the Most Efficient criteria. The ENERGY STAR Most Efficient criteria recognizes the most efficient products among those that qualify for the ENERGY STAR. These exceptional products represent the leading edge in energy efficient products this year. For more information, please visit www.energystar.gov/mostefficient",
+    "fieldName" : "meets_most_efficient_criteria",
+    "position" : 32,
+    "renderTypeName" : "text",
+    "tableColumnId" : 21264312,
+    "width" : 302,
+    "cachedContents" : {
+      "non_null" : "5011",
+      "largest" : "Yes",
+      "null" : "0",
+      "top" : [ {
+        "item" : "No",
+        "count" : "4004"
+      }, {
+        "item" : "Yes",
+        "count" : "1007"
+      } ],
+      "smallest" : "No",
+      "count" : "5011",
+      "cardinality" : "5011"
+    },
+    "format" : {
+      "displayStyle" : "plain",
+      "align" : "left"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "custom_fields" : {
+      "Common Core" : {
+        "Contact Email" : "certification@energystar.gov",
+        "Contact Name" : "EPA ENERGY STAR program",
+        "License" : "https://edg.epa.gov/EPA_Data_License.html",
+        "Program Code" : "020:033",
+        "Publisher" : "U.S. Environmental Protection Agency",
+        "Bureau Code" : "020:00"
+      }
+    },
+    "rowIdentifier" : 552627789,
+    "rowLabel" : "Row",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "guxy-scz5",
+    "displayName" : "ESddas",
+    "screenName" : "ESddas",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "guxy-scz5",
+    "displayName" : "ESddas",
+    "screenName" : "ESddas",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "residential refrigerators", "refrigerators", "consumer refrigeration" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}
