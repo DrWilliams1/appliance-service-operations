@@ -1,0 +1,395 @@
+{
+  "report_version": 1,
+  "scenario_type": "synthetic service activity linked to real EPA product references",
+  "real_world_data": {
+    "source": "U.S. EPA ENERGY STAR product datasets",
+    "file": "data/models.csv",
+    "sha256": "eabb49d5d4c9baf72289cd5f4dd83259a3eec1ae83a94ee750b6f4999af607e3",
+    "model_count": 5990,
+    "category_counts": {
+      "dishwasher": 754,
+      "refrigerator": 4815,
+      "washer": 421
+    },
+    "note": "Product reference records are real. No repair observation, reliability claim, price, or customer history is supplied by these datasets."
+  },
+  "simulation": {
+    "appointment_timezone": "America/New_York",
+    "scenario_date": "2026-12-07",
+    "currency": "USD",
+    "job_count": 5,
+    "job_status_counts": {
+      "approved": 1,
+      "cancelled": 1,
+      "invoiced": 2,
+      "new": 1
+    },
+    "estimate_count": 5,
+    "invoice_count": 2,
+    "mock_paid_cents": 12500,
+    "unpaid_invoice_cents": 6000,
+    "stock_movements": 5,
+    "audit_events": 30,
+    "parts": [
+      {
+        "id": 1,
+        "code": "DEMO-REF",
+        "on_hand": 13,
+        "reserved": 0,
+        "available": 13
+      },
+      {
+        "id": 2,
+        "code": "DEMO-DISH",
+        "on_hand": 15,
+        "reserved": 0,
+        "available": 15
+      },
+      {
+        "id": 3,
+        "code": "DEMO-WASH",
+        "on_hand": 20,
+        "reserved": 16,
+        "available": 4
+      }
+    ]
+  },
+  "verification": {
+    "passed": 31,
+    "failed": 0,
+    "checks": [
+      {
+        "name": "Real catalogue imported without losing rows",
+        "passed": true,
+        "observed": 5990
+      },
+      {
+        "name": "All three service categories are represented",
+        "passed": true
+      },
+      {
+        "name": "Overlapping appointment rejected without side effects",
+        "passed": true
+      },
+      {
+        "name": "Technician skill mismatch rejected without side effects",
+        "passed": true
+      },
+      {
+        "name": "Adjacent appointment accepted",
+        "passed": true
+      },
+      {
+        "name": "Estimate equals labor plus snapshotted part prices",
+        "passed": true,
+        "observed": 12500
+      },
+      {
+        "name": "Approved estimate cannot be edited",
+        "passed": true
+      },
+      {
+        "name": "Repair cannot consume parts before reservation",
+        "passed": true
+      },
+      {
+        "name": "Reservation holds stock without consuming it",
+        "passed": true,
+        "observed": {
+          "on_hand": 15,
+          "reserved": 2,
+          "available": 13
+        }
+      },
+      {
+        "name": "Completion consumes reserved stock once",
+        "passed": true,
+        "observed": 13
+      },
+      {
+        "name": "Invoice preserves the approved estimate total",
+        "passed": true,
+        "observed": 12500
+      },
+      {
+        "name": "Exact payment retry returns the original result",
+        "passed": true
+      },
+      {
+        "name": "Payment retry creates no duplicate audit event",
+        "passed": true
+      },
+      {
+        "name": "Mock payment marks invoice paid",
+        "passed": true
+      },
+      {
+        "name": "Invoiced work cannot be cancelled",
+        "passed": true
+      },
+      {
+        "name": "Prior estimate retained as superseded",
+        "passed": true
+      },
+      {
+        "name": "Revised estimate receives the next version",
+        "passed": true
+      },
+      {
+        "name": "Stale estimate approval rejected",
+        "passed": true
+      },
+      {
+        "name": "Second job temporarily reduces available stock",
+        "passed": true
+      },
+      {
+        "name": "Cancellation releases the hold without changing on-hand stock",
+        "passed": true
+      },
+      {
+        "name": "Labor-only completion creates no stock movements",
+        "passed": true
+      },
+      {
+        "name": "Unpaid invoice remains issued",
+        "passed": true
+      },
+      {
+        "name": "Insufficient available stock blocks reservation atomically",
+        "passed": true
+      },
+      {
+        "name": "Stock-receipt retry is idempotent",
+        "passed": true
+      },
+      {
+        "name": "Replenishment makes the requested reservation possible",
+        "passed": true
+      },
+      {
+        "name": "Inventory role cannot invoice jobs",
+        "passed": true
+      },
+      {
+        "name": "Unassigned technician cannot complete another technician's job",
+        "passed": true
+      },
+      {
+        "name": "New owned asset references a real catalogue model",
+        "passed": true
+      },
+      {
+        "name": "New intake remains unassigned until scheduling",
+        "passed": true
+      },
+      {
+        "name": "Technician view excludes other technicians' and unassigned jobs",
+        "passed": true,
+        "observed": [
+          1,
+          2
+        ]
+      },
+      {
+        "name": "Final stock, reservation, and invoice reconciliation passes",
+        "passed": true,
+        "observed": {
+          "ok": true,
+          "errors": []
+        }
+      }
+    ],
+    "blocked_scenarios": [
+      {
+        "scenario": "Overlapping appointment rejected without side effects",
+        "message": "The technician or appliance already has an overlapping appointment."
+      },
+      {
+        "scenario": "Technician skill mismatch rejected without side effects",
+        "message": "Choose an active technician qualified for this appliance category."
+      },
+      {
+        "scenario": "Approved estimate cannot be edited",
+        "message": "Job is approved; this action requires scheduled, awaiting_approval."
+      },
+      {
+        "scenario": "Repair cannot consume parts before reservation",
+        "message": "Reserve every part on the approved estimate before completing the repair."
+      },
+      {
+        "scenario": "Invoiced work cannot be cancelled",
+        "message": "Job is invoiced; this action requires new, scheduled, awaiting_approval, approved."
+      },
+      {
+        "scenario": "Stale estimate approval rejected",
+        "message": "Only this job's latest proposed estimate can be approved."
+      },
+      {
+        "scenario": "Insufficient available stock blocks reservation atomically",
+        "message": "Insufficient unreserved stock; no parts were reserved."
+      },
+      {
+        "scenario": "Inventory role cannot invoice jobs",
+        "message": "Your staff role cannot perform this action."
+      },
+      {
+        "scenario": "Unassigned technician cannot complete another technician's job",
+        "message": "Technicians may act only on their assigned jobs."
+      }
+    ],
+    "reconciliation": {
+      "ok": true,
+      "errors": []
+    }
+  },
+  "workflow_checkpoints": [
+    {
+      "step": "Scheduled an eligible technician",
+      "job_id": 1,
+      "status": "scheduled",
+      "parts": [
+        {
+          "id": 1,
+          "code": "DEMO-REF",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15
+        },
+        {
+          "id": 2,
+          "code": "DEMO-DISH",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15
+        },
+        {
+          "id": 3,
+          "code": "DEMO-WASH",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15
+        }
+      ]
+    },
+    {
+      "step": "Reserved the approved quantities",
+      "job_id": 1,
+      "status": "approved",
+      "parts": [
+        {
+          "id": 1,
+          "code": "DEMO-REF",
+          "on_hand": 15,
+          "reserved": 2,
+          "available": 13
+        },
+        {
+          "id": 2,
+          "code": "DEMO-DISH",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15
+        },
+        {
+          "id": 3,
+          "code": "DEMO-WASH",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15
+        }
+      ]
+    },
+    {
+      "step": "Invoiced and recorded a mock payment",
+      "job_id": 1,
+      "status": "invoiced",
+      "parts": [
+        {
+          "id": 1,
+          "code": "DEMO-REF",
+          "on_hand": 13,
+          "reserved": 0,
+          "available": 13
+        },
+        {
+          "id": 2,
+          "code": "DEMO-DISH",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15
+        },
+        {
+          "id": 3,
+          "code": "DEMO-WASH",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15
+        }
+      ]
+    },
+    {
+      "step": "Cancelled a job and released its reservation",
+      "job_id": 2,
+      "status": "cancelled",
+      "parts": [
+        {
+          "id": 1,
+          "code": "DEMO-REF",
+          "on_hand": 13,
+          "reserved": 0,
+          "available": 13
+        },
+        {
+          "id": 2,
+          "code": "DEMO-DISH",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15
+        },
+        {
+          "id": 3,
+          "code": "DEMO-WASH",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15
+        }
+      ]
+    },
+    {
+      "step": "Reserved stock after replenishment; repair still pending",
+      "job_id": 4,
+      "status": "approved",
+      "parts": [
+        {
+          "id": 1,
+          "code": "DEMO-REF",
+          "on_hand": 13,
+          "reserved": 0,
+          "available": 13
+        },
+        {
+          "id": 2,
+          "code": "DEMO-DISH",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15
+        },
+        {
+          "id": 3,
+          "code": "DEMO-WASH",
+          "on_hand": 20,
+          "reserved": 16,
+          "available": 4
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "This is a deterministic demonstration, not a measurement of repair success, customer satisfaction, technician productivity, or return on investment.",
+    "Customers, owned assets, serial numbers, staff, skills, appointments, parts, prices, approvals, service outcomes, and payments are synthetic.",
+    "Parts categories are demonstration routing constraints, not verified manufacturer compatibility.",
+    "Mock payment records do not move money or contact a payment provider.",
+    "Every run uses a fresh temporary database; the application's operational database is untouched."
+  ]
+}
